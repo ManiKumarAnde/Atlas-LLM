@@ -1,0 +1,80 @@
+# ==============================================================================
+# ATLAS .gitignore
+# ==============================================================================
+
+# Python bytecode and compiled extensions
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.so
+*.dll
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Distribution, packaging, and builds
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# Testing and code quality caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.xml
+.coverage.*
+
+# Model checkpoints and weights (MUST NEVER BE COMMITTED)
+checkpoints/*
+!checkpoints/.gitkeep
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.gguf
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE and editor artifacts
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+
+# Operating system artifacts
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*.ipynb
+
+# Logs and runtime traces
+*.log
+logs/
+*.trace

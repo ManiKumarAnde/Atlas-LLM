@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ATLAS AI — Navigate Knowledge</title>
+  <meta name="description" content="Atlas AI — A serious knowledge navigation and intelligence platform inspired by cartography, compass geometry, and deep world exploration.">
+  
+  <!-- Google Fonts: Cormorant Garamond & Cinzel for editorial display, Plus Jakarta Sans for UI -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css?v=5.0">
+</head>
+<body>
+  <div class="atlas-app-container" id="app">
+    
+    <!-- ============================================================ -->
+    <!-- 1. LEFT SIDEBAR: DARK NAVY & GOLD VINTAGE CARTOGRAPHY       -->
+    <!-- ============================================================ -->
+    <aside class="atlas-sidebar" id="sidebar">
+      
+      <!-- Brand Logo Header -->
+      <div class="sidebar-header">
+        <div class="atlas-brand">
+          <div class="brand-logo-emblem">
+            <svg class="compass-logo-svg" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Outer latitude/longitude ring -->
+              <circle cx="50" cy="50" r="44" stroke="url(#goldGrad)" stroke-width="1.5" stroke-dasharray="2 3" opacity="0.6"/>
+              <circle cx="50" cy="50" r="39" stroke="url(#goldGrad)" stroke-width="1.2"/>
+              <!-- Compass Points -->
+              <polygon points="50,6 54,42 50,50 46,42" fill="url(#goldGrad)"/>
+              <polygon points="50,94 54,58 50,50 46,58" fill="url(#goldGrad)" opacity="0.7"/>
+              <polygon points="6,50 42,46 50,50 42,54" fill="url(#goldGrad)" opacity="0.7"/>
+              <polygon points="94,50 58,46 50,50 58,54" fill="url(#goldGrad)"/>
+              <!-- Diagonal minor points -->
+              <polygon points="19,19 45,43 50,50 43,45" fill="url(#goldGrad)" opacity="0.4"/>
+              <polygon points="81,19 55,43 50,50 57,45" fill="url(#goldGrad)" opacity="0.4"/>
+              <polygon points="19,81 45,57 50,50 43,55" fill="url(#goldGrad)" opacity="0.4"/>
+              <polygon points="81,81 55,57 50,50 57,55" fill="url(#goldGrad)" opacity="0.4"/>
+              <!-- Integrated Letter "A" -->
+              <path d="M50 24L34 70H41L45.5 56H54.5L59 70H66L50 24ZM47 50L50 36L53 50H47Z" fill="url(#goldGrad)" stroke="#0c1424" stroke-width="0.75"/>
+              <!-- Center Pivot Ring -->
+              <circle cx="50" cy="50" r="4" fill="#0c1424" stroke="url(#goldGrad)" stroke-width="1.5"/>
+              <defs>
+                <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#fae19c" />
+                  <stop offset="50%" stop-color="#d4af37" />
+                  <stop offset="100%" stop-color="#9a7b2c" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <div class="brand-text-block">
+            <h1 class="brand-title">ATLAS AI</h1>
+            <p class="brand-tagline">Navigate Knowledge.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- New Conversation Action Button -->
+      <div class="sidebar-action-wrap">
+        <button class="btn-new-chat" id="btnNewChat">
+          <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="12" y1="5" x2="12" y2="19"></line>
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+          </svg>
+          <span>New Conversation</span>
+        </button>
+      </div>
+
+      <!-- Main Navigation Menu -->
+      <nav class="sidebar-nav">
+        <ul class="nav-list">
+          <li class="nav-item active" data-view="home">
+            <button class="nav-link" id="navHome">
+              <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                <polyline points="9 22 9 12 15 12 15 22"></polyline>
+              </svg>
+              <span>Home</span>
+            </button>
+          </li>
+          <li class="nav-item" data-view="conversations">
+            <button class="nav-link" id="navConversations">
+              <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+              </svg>
+              <span>Conversations</span>
+            </button>
+          </li>
+          <li class="nav-item" data-view="explore">
+            <button class="nav-link" id="navExplore">
+              <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+              </svg>
+              <span>Explore</span>
+            </button>
+          </li>
+          <li class="nav-item" data-view="library">
+            <button class="nav-link" id="navLibrary">
+              <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+              </svg>
+              <span>Library</span>
+            </button>
+          </li>
+          <li class="nav-item" data-view="tools">
+            <button class="nav-link" id="navTools">
+              <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+              </svg>
+              <span>Tools</span>
+            </button>
+          </li>
+          <li class="nav-item" data-view="settings">
+            <button class="nav-link" id="navSettings">
+              <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+                <circle cx="12" cy="12" r="3"></circle>
+                <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+              </svg>
+              <span>Settings</span>
+            </button>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Cartographic Divider with Coordinates -->
+      <div class="sidebar-divider">
+        <span class="coord-tag">40° 42' N // 74° 00' W</span>
+      </div>
+
+      <!-- Recent Conversations List -->
+      <div class="recent-conversations-section">
+        <div class="recent-header">
+          <div class="recent-title">
+            <svg class="recent-clock-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+              <circle cx="12" cy="12" r="10"></circle>
+              <polyline points="12 6 12 12 16 14"></polyline>
+            </svg>
+            <span>Recent Conversations</span>
+          </div>
+          <button class="btn-view-all" id="btnViewAll">View all</button>
+        </div>
+
+        <ul class="recent-list" id="recentList">
+          <li class="recent-item active" data-chat-id="quantum">
+            <svg class="chat-bullet-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+            </svg>
+            <span class="chat-title">Explain quantum computing</span>
+            <span class="chat-time">Today</span>
+          </li>
+          <li class="recent-item" data-chat-id="rag">
+            <svg class="chat-bullet-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+            </svg>
+            <span class="chat-title">Python code for RAG system</span>
+            <span class="chat-time">Today</span>
+          </li>
+          <li class="recent-item" data-chat-id="project">
+            <svg class="chat-bullet-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+            </svg>
+            <span class="chat-title">Ideas for final year project</span>
+            <span class="chat-time">Yesterday</span>
+          </li>
+          <li class="recent-item" data-chat-id="paper">
+            <svg class="chat-bullet-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+            </svg>
+            <span class="chat-title">Summarize research paper</span>
+            <span class="chat-time">Yesterday</span>
+          </li>
+          <li class="recent-item" data-chat-id="ml">
+            <svg class="chat-bullet-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+            </svg>
+            <span class="chat-title">Machine learning roadmap</span>
+            <span class="chat-time">3 days ago</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- User Profile Card -->
+      <div class="sidebar-user-footer">
+        <div class="user-card" id="userCard">
+          <div class="user-avatar-gold">
+            <span>MK</span>
+          </div>
+          <div class="user-info">
+            <span class="user-name">Mani Kumar</span>
+            <span class="user-plan">Explorer Plan</span>
+          </div>
+          <svg class="user-caret-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="6 9 12 15 18 9"></polyline>
+          </svg>
+        </div>
+      </div>
+
+    </aside>
+
+    <!-- Sidebar Mobile Overlay -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!-- ============================================================ -->
+    <!-- 2. MAIN WORKSPACE: WARM IVORY WITH SUBTLE MAP TEXTURE        -->
+    <!-- ============================================================ -->
+    <main class="atlas-workspace">
+      
+      <!-- Top Cartographic Header -->
+      <header class="workspace-header">
+        <div class="header-left">
+          <!-- Mobile Menu Trigger -->
+          <button class="btn-icon mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+
+          <!-- Model Selector Dropdown -->
+          <div class="model-selector-dropdown" id="modelSelector">
+            <button class="model-badge-btn" id="modelBadgeBtn">
+              <svg class="model-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+                <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                <polyline points="2 17 12 22 22 17"></polyline>
+                <polyline points="2 12 12 17 22 12"></polyline>
+              </svg>
+              <span class="model-name" id="currentModelLabel">Atlas-1</span>
+              <svg class="dropdown-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+
+            <!-- Dropdown Menu -->
+            <div class="model-menu-popup" id="modelMenuPopup">
+              <div class="model-option active" data-model="atlas-1">
+                <div class="option-header">
+                  <span class="option-title">Atlas-1 (Qwen3-4B)</span>
+                  <span class="option-tag">Default</span>
+                </div>
+                <p class="option-desc">Full 36-layer local Transformer with 4.02B parameters & KV cache.</p>
+              </div>
+              <div class="model-option" data-model="atlas-fast">
+                <div class="option-header">
+                  <span class="option-title">Atlas-Fast (Debug)</span>
+                  <span class="option-tag speed">Instant</span>
+                </div>
+                <p class="option-desc">Lightweight 2-layer test configuration for instant CPU execution.</p>
+              </div>
+              <div class="model-option" data-model="atlas-pro">
+                <div class="option-header">
+                  <span class="option-title">Atlas-Pro Cartographer</span>
+                  <span class="option-tag pro">Extended</span>
+                </div>
+                <p class="option-desc">Enhanced reasoning with deep chain-of-thought & tool orchestration.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Model Generation Tuning Button & Settings Panel -->
+          <div class="model-settings-dropdown" id="modelSettingsDropdown">
+            <button class="model-tune-btn" id="modelTuneBtn" title="Generation Settings & Hyperparameters">
+              <svg class="tune-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+                <line x1="4" y1="21" x2="4" y2="14"></line>
+                <line x1="4" y1="10" x2="4" y2="3"></line>
+                <line x1="12" y1="21" x2="12" y2="12"></line>
+                <line x1="12" y1="8" x2="12" y2="3"></line>
+                <line x1="20" y1="21" x2="20" y2="16"></line>
+                <line x1="20" y1="12" x2="20" y2="3"></line>
+                <line x1="1" y1="14" x2="7" y2="14"></line>
+                <line x1="9" y1="8" x2="15" y2="8"></line>
+                <line x1="17" y1="16" x2="23" y2="16"></line>
+              </svg>
+              <span>Tune</span>
+            </button>
+
+            <!-- Compact Floating Settings Panel -->
+            <div class="model-settings-panel" id="modelSettingsPanel">
+              <div class="panel-header">
+                <div class="panel-title-wrap">
+                  <svg class="panel-title-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+                    <circle cx="12" cy="12" r="3"></circle>
+                    <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+                  </svg>
+                  <span class="panel-heading">Model Settings</span>
+                </div>
+                <span class="panel-coord-tag">GQA // ROPE</span>
+              </div>
+
+              <!-- Section 1: Generation -->
+              <div class="settings-section">
+                <div class="setting-item">
+                  <div class="setting-label-row">
+                    <label for="sliderMaxTokens">Max Tokens</label>
+                    <span class="setting-value-badge" id="valMaxTokens">256</span>
+                  </div>
+                  <div class="slider-wrapper">
+                    <input type="range" id="sliderMaxTokens" min="64" max="30000" step="64" value="256" class="atlas-slider">
+                  </div>
+                  <div class="slider-hints">
+                    <span>64</span>
+                    <span>8,192</span>
+                    <span>30,000</span>
+                  </div>
+                </div>
+
+                <div class="setting-item">
+                  <div class="setting-label-row">
+                    <label for="sliderTemperature">Temperature</label>
+                    <span class="setting-value-badge" id="valTemperature">0.70</span>
+                  </div>
+                  <div class="slider-wrapper">
+                    <input type="range" id="sliderTemperature" min="0.0" max="2.0" step="0.05" value="0.7" class="atlas-slider">
+                  </div>
+                  <div class="slider-sublabels">
+                    <span class="sublabel-item" id="lblPrecise">Precise</span>
+                    <span class="sublabel-item active" id="lblBalanced">Balanced</span>
+                    <span class="sublabel-item" id="lblCreative">Creative</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Section 2: Advanced Settings (Collapsed by default) -->
+              <details class="advanced-settings-accordion" id="advSettingsAccordion">
+                <summary class="adv-summary">
+                  <span>Advanced Settings</span>
+                  <svg class="adv-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                  </svg>
+                </summary>
+
+                <div class="adv-content">
+                  <!-- Top P -->
+                  <div class="setting-item">
+                    <div class="setting-label-row">
+                      <label for="sliderTopP">Top P (Nucleus)</label>
+                      <span class="setting-value-badge" id="valTopP">0.90</span>
+                    </div>
+                    <input type="range" id="sliderTopP" min="0.05" max="1.0" step="0.05" value="0.90" class="atlas-slider">
+                  </div>
+
+                  <!-- Frequency Penalty -->
+                  <div class="setting-item">
+                    <div class="setting-label-row">
+                      <label for="sliderFreqPenalty">Frequency Penalty</label>
+                      <span class="setting-value-badge" id="valFreqPenalty">0.00</span>
+                    </div>
+                    <input type="range" id="sliderFreqPenalty" min="0.0" max="2.0" step="0.1" value="0.0" class="atlas-slider">
+                  </div>
+
+                  <!-- Presence Penalty -->
+                  <div class="setting-item">
+                    <div class="setting-label-row">
+                      <label for="sliderPresPenalty">Presence Penalty</label>
+                      <span class="setting-value-badge" id="valPresPenalty">0.00</span>
+                    </div>
+                    <input type="range" id="sliderPresPenalty" min="0.0" max="2.0" step="0.1" value="0.0" class="atlas-slider">
+                  </div>
+
+                  <!-- Stop Sequences -->
+                  <div class="setting-item">
+                    <label for="inputStopSequences" class="setting-sub-label">Stop Sequences</label>
+                    <input type="text" id="inputStopSequences" placeholder="<|im_end|>, \n\n" class="atlas-text-input">
+                  </div>
+                </div>
+              </details>
+
+              <div class="panel-footer">
+                <button class="btn-reset-params" id="btnResetParams">Reset Defaults</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Top Right Actions -->
+        <div class="header-right">
+          <button class="btn-icon" id="btnSearch" title="Search Knowledge">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </button>
+          <button class="btn-icon" id="btnThemeToggle" title="Toggle Cartographic Contrast">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+              <circle cx="12" cy="12" r="5"></circle>
+              <line x1="12" y1="1" x2="12" y2="3"></line>
+              <line x1="12" y1="21" x2="12" y2="23"></line>
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+              <line x1="1" y1="12" x2="3" y2="12"></line>
+              <line x1="21" y1="12" x2="23" y2="12"></line>
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+            </svg>
+          </button>
+          <button class="btn-icon" id="btnNotifications" title="Exploration Logs">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+              <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
+              <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+            </svg>
+            <span class="notification-indicator"></span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Scrollable Main View Container -->
+      <div class="workspace-scroll-area" id="workspaceScroll">
+        
+        <!-- Cartographic Map Background Canvas -->
+        <canvas class="cartography-canvas" id="cartographyCanvas"></canvas>
+
+        <!-- Dynamic Content: Welcome Screen OR Active Conversation -->
+        <div class="content-stage" id="contentStage">
+
+          <!-- ============================================================ -->
+          <!-- A. WELCOME SCREEN (Empty State)                             -->
+          <!-- ============================================================ -->
+          <section class="welcome-screen" id="welcomeScreen">
+            
+            <!-- Large Atlas Astrolabe Emblem -->
+            <div class="astrolabe-emblem-container">
+              <div class="astrolabe-ring-outer"></div>
+              <div class="astrolabe-ring-middle"></div>
+              <div class="astrolabe-ring-inner"></div>
+              <div class="astrolabe-emblem-inner">
+                <svg class="hero-compass-svg" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <!-- Latitude & Longitude Grids -->
+                  <circle cx="80" cy="80" r="74" stroke="url(#heroGold)" stroke-width="1.2" stroke-dasharray="3 3" opacity="0.6"/>
+                  <circle cx="80" cy="80" r="66" stroke="url(#heroGold)" stroke-width="1.5"/>
+                  <circle cx="80" cy="80" r="54" stroke="url(#heroGold)" stroke-width="0.8" opacity="0.5"/>
+                  <ellipse cx="80" cy="80" rx="66" ry="24" stroke="url(#heroGold)" stroke-width="0.75" opacity="0.4"/>
+                  <ellipse cx="80" cy="80" rx="24" ry="66" stroke="url(#heroGold)" stroke-width="0.75" opacity="0.4"/>
+                  <!-- 8-Point Compass Rose -->
+                  <polygon points="80,10 86,68 80,80 74,68" fill="url(#heroGold)"/>
+                  <polygon points="80,150 86,92 80,80 74,92" fill="url(#heroGold)" opacity="0.7"/>
+                  <polygon points="10,80 68,74 80,80 68,86" fill="url(#heroGold)" opacity="0.7"/>
+                  <polygon points="150,80 92,74 80,80 92,86" fill="url(#heroGold)"/>
+                  <!-- Minor diagonal tips -->
+                  <polygon points="30,30 72,70 80,80 70,72" fill="url(#heroGold)" opacity="0.45"/>
+                  <polygon points="130,30 88,70 80,80 90,72" fill="url(#heroGold)" opacity="0.45"/>
+                  <polygon points="30,130 72,90 80,80 70,88" fill="url(#heroGold)" opacity="0.45"/>
+                  <polygon points="130,130 88,90 80,80 90,88" fill="url(#heroGold)" opacity="0.45"/>
+                  <!-- Integrated Architectural Letter "A" -->
+                  <path d="M80 34L54 116H66L72.5 94H87.5L94 116H106L80 34ZM75 83L80 58L85 83H75Z" fill="url(#heroGold)" stroke="#0c1424" stroke-width="1"/>
+                  <!-- Center Core -->
+                  <circle cx="80" cy="80" r="6" fill="#0c1424" stroke="url(#heroGold)" stroke-width="2"/>
+                  <defs>
+                    <linearGradient id="heroGold" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#fff0bd" />
+                      <stop offset="35%" stop-color="#dfbe7a" />
+                      <stop offset="70%" stop-color="#c5a059" />
+                      <stop offset="100%" stop-color="#805e1b" />
+                    </linearGradient>
+                  </defs>
+                </svg>
+              </div>
+            </div>
+
+            <!-- Hero Welcome Text -->
+            <div class="welcome-header">
+              <h2 class="welcome-title">Welcome to Atlas <span class="gold-star">✦</span></h2>
+              <p class="welcome-subtitle">Navigate ideas. Explore knowledge. Create something new.</p>
+            </div>
+
+            <!-- The 4 Original Editorial Navigation Cards -->
+            <div class="action-cards-grid">
+              
+              <!-- Card 1: EXPLORE -->
+              <div class="atlas-card" data-prompt="What are the most profound open questions in modern astrophysics and theoretical physics?">
+                <div class="card-bracket tl"></div>
+                <div class="card-bracket tr"></div>
+                <div class="card-bracket bl"></div>
+                <div class="card-bracket br"></div>
+                
+                <div class="card-icon-circle explore-accent">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+                    <circle cx="12" cy="12" r="2" fill="currentColor"></circle>
+                  </svg>
+                </div>
+                <h3 class="card-title">EXPLORE</h3>
+                <p class="card-desc">Ask questions and discover new ideas.</p>
+                <div class="card-action-btn">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </div>
+              </div>
+
+              <!-- Card 2: LEARN -->
+              <div class="atlas-card" data-prompt="Explain how a Transformer architecture and Grouped Query Attention work in simple, visual terms.">
+                <div class="card-bracket tl"></div>
+                <div class="card-bracket tr"></div>
+                <div class="card-bracket bl"></div>
+                <div class="card-bracket br"></div>
+                
+                <div class="card-icon-circle learn-accent">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+                    <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                    <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                    <line x1="9" y1="7" x2="15" y2="7"></line>
+                    <line x1="9" y1="11" x2="13" y2="11"></line>
+                  </svg>
+                </div>
+                <h3 class="card-title">LEARN</h3>
+                <p class="card-desc">Understand complex concepts clearly.</p>
+                <div class="card-action-btn">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </div>
+              </div>
+
+              <!-- Card 3: CREATE -->
+              <div class="atlas-card" data-prompt="Write a complete Python script implementing an efficient vector similarity search using PyTorch tensors.">
+                <div class="card-bracket tl"></div>
+                <div class="card-bracket tr"></div>
+                <div class="card-bracket bl"></div>
+                <div class="card-bracket br"></div>
+                
+                <div class="card-icon-circle create-accent">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+                    <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                    <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                    <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                  </svg>
+                </div>
+                <h3 class="card-title">CREATE</h3>
+                <p class="card-desc">Write, code, brainstorm and build.</p>
+                <div class="card-action-btn">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </div>
+              </div>
+
+              <!-- Card 4: ANALYZE -->
+              <div class="atlas-card" data-prompt="Compare the memory bandwidth and arithmetic intensity of autoregressive LLM decoding versus prefill.">
+                <div class="card-bracket tl"></div>
+                <div class="card-bracket tr"></div>
+                <div class="card-bracket bl"></div>
+                <div class="card-bracket br"></div>
+                
+                <div class="card-icon-circle analyze-accent">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+                    <line x1="18" y1="20" x2="18" y2="10"></line>
+                    <line x1="12" y1="20" x2="12" y2="4"></line>
+                    <line x1="6" y1="20" x2="6" y2="14"></line>
+                    <circle cx="12" cy="4" r="1.5" fill="currentColor"></circle>
+                  </svg>
+                </div>
+                <h3 class="card-title">ANALYZE</h3>
+                <p class="card-desc">Work with data, documents and information.</p>
+                <div class="card-action-btn">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </div>
+              </div>
+
+            </div>
+
+          </section>
+
+          <!-- ============================================================ -->
+          <!-- B. ACTIVE CONVERSATION STREAM (Hidden initially)            -->
+          <!-- ============================================================ -->
+          <section class="conversation-stream" id="conversationStream">
+            <div class="messages-container" id="messagesContainer">
+              <!-- Messages dynamically rendered by JavaScript -->
+            </div>
+          </section>
+
+        </div>
+      </div>
+
+      <!-- ============================================================ -->
+      <!-- 3. PREMIUM CHAT INPUT AREA (Floating Bottom Bar)             -->
+      <!-- ============================================================ -->
+      <div class="chat-input-wrapper">
+        <div class="chat-input-card">
+          
+          <!-- Text Input Field -->
+          <div class="input-row">
+            <textarea 
+              class="chat-textarea" 
+              id="chatInput" 
+              placeholder="Ask Atlas anything..." 
+              rows="1" 
+              autofocus
+            ></textarea>
+            
+            <!-- Circular Antique Gold Send Button -->
+            <button class="btn-send-gold" id="btnSend" aria-label="Send message">
+              <svg class="send-arrow-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+          </div>
+
+          <!-- Bottom Tools & Mode Bar -->
+          <div class="tools-row">
+            <div class="tools-left">
+              <button class="tool-chip" id="toolAttach" title="Attach Document or Image">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M21.44 11.05l-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48"></path>
+                </svg>
+              </button>
+              
+              <button class="tool-chip toggle-chip" id="toolWeb" title="Search Global Knowledge Base">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="2" y1="12" x2="22" y2="12"></line>
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                </svg>
+                <span>Web</span>
+              </button>
+
+              <button class="tool-chip toggle-chip" id="toolCode" title="Code Drafting & Execution Mode">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+                <span>Code</span>
+              </button>
+
+              <button class="tool-chip toggle-chip" id="toolTools" title="Cartographic Analysis Tools">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path>
+                </svg>
+                <span>Tools</span>
+              </button>
+            </div>
+
+            <div class="tools-right">
+              <span class="token-estimate" id="tokenEstimate">0 tokens</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Delicate Cartographic Watermark Footer -->
+        <footer class="workspace-footer-watermark">
+          <span class="watermark-star">✦</span>
+          <span class="watermark-text">KNOWLEDGE HAS NO BOUNDARIES</span>
+          <span class="watermark-star">✦</span>
+        </footer>
+      </div>
+
+    </main>
+
+  </div>
+
+  <!-- Scripts -->
+  <script src="cartography.js?v=5.0"></script>
+  <script src="app.js?v=5.0"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+# Qwen3-4B Reference Configuration for Atlas
+#
+# This is the canonical architecture configuration for the Qwen3-4B model.
+# Phase 1 will load compatible pretrained Qwen3-4B weights against this config.
+#
+# Source: official Qwen3-4B model configuration.
+#
+# NOTE: head_dim_override=128 is required because the standard formula
+#       hidden_size // num_heads = 2560 // 32 = 80, but Qwen3 explicitly
+#       uses head_dim=128.
+#
+# NOTE: dtype=bfloat16 reflects the checkpoint distribution format.
+#       The runtime layer (Phase 3) may override this for CPU compatibility.
+
+version: 1
+config_type: model
+model_type: qwen3-4b
+vocab_size: 151936
+hidden_size: 2560
+num_layers: 36
+num_heads: 32
+num_kv_heads: 8
+head_dim_override: 128
+intermediate_size: 9728
+max_seq_len: 32768
+rope_theta: 1000000.0
+rms_norm_eps: 1.0e-06
+tie_embeddings: true  # matches tie_word_embeddings: true in config.json
+dtype: bfloat16

@@ -1,0 +1,11 @@
+<svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="50" cy="50" r="48" fill="#0a1120"/>
+  <circle cx="50" cy="50" r="44" stroke="#dfbe7a" stroke-width="2" stroke-dasharray="3 3"/>
+  <circle cx="50" cy="50" r="38" stroke="#c5a059" stroke-width="1.5"/>
+  <polygon points="50,8 55,42 50,50 45,42" fill="#dfbe7a"/>
+  <polygon points="50,92 55,58 50,50 45,58" fill="#c5a059" opacity="0.8"/>
+  <polygon points="8,50 42,45 50,50 42,55" fill="#c5a059" opacity="0.8"/>
+  <polygon points="92,50 58,45 50,50 58,55" fill="#dfbe7a"/>
+  <path d="M50 24L34 70H41L45.5 56H54.5L59 70H66L50 24ZM47 50L50 36L53 50H47Z" fill="#dfbe7a"/>
+  <circle cx="50" cy="50" r="4" fill="#0a1120" stroke="#dfbe7a" stroke-width="1.5"/>
+</svg>

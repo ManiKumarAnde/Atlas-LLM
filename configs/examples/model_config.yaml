@@ -1,0 +1,14 @@
+version: 1
+config_type: model
+vocab_size: 1024
+hidden_size: 128
+num_layers: 2
+num_heads: 4
+num_kv_heads: 4
+intermediate_size: 512
+max_seq_len: 256
+rope_theta: 10000.0
+rms_norm_eps: 1.0e-06
+tie_embeddings: true
+dtype: float32
+model_type: atlas-debug
