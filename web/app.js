@@ -523,9 +523,9 @@ document.addEventListener('DOMContentLoaded', () => {
     `;
     scrollToBottom();
 
-    // Controller with generous timeout for CPU inference
+    // Controller with generous timeout for CPU inference (15 minutes)
     const controller = new AbortController();
-    const timeoutId = setTimeout(() => controller.abort(), 180000);
+    const timeoutId = setTimeout(() => controller.abort(), 900000);
 
     try {
       const response = await fetch('/api/generate', {
@@ -567,7 +567,7 @@ document.addEventListener('DOMContentLoaded', () => {
       clearTimeout(timeoutId);
       const isAbort = err.name === 'AbortError';
       const errorMsg = isAbort
-        ? 'Generation timed out after 180 seconds on CPU. Try reducing Max New Tokens or switching to Fast/Debug mode.'
+        ? 'Generation timed out on CPU (exceeded 15 minutes). Try reducing Max New Tokens or switching to Fast/Debug mode.'
         : 'Could not connect to the Atlas Inference Server: ' + err.message + '. Make sure python apps/serve_ui.py is running.';
 
       const errorText = `⚠️ **Backend Connection Error**\n\n${errorMsg}`;
