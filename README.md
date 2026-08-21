@@ -41,51 +41,51 @@ The diagram below illustrates the end-to-end flow of ATLAS, highlighting the str
 
 ```mermaid
 flowchart TD
-    User([User Prompt / Message]) --> App[Streamlit Interface / Application]
+    User(["User Prompt / Message"]) --> App["Streamlit Interface / Application"]
     
     subgraph Application_Level ["Application Level: Semantic Caching"]
-        App --> SemCheck{Semantic Cache Enabled?}
-        SemCheck -- Yes --> SemEmbed[Generate Sentence Embedding via MiniLM]
-        SemEmbed --> RedisLookup[Redis Cosine Similarity Lookup]
-        RedisLookup --> SimCheck{Similarity >= 0.90?}
-        SimCheck -- Cache HIT --> RetCached[Return Cached Response Immediately]
+        App --> SemCheck{"Semantic Cache Enabled?"}
+        SemCheck -->|Yes| SemEmbed["Generate Sentence Embedding via MiniLM"]
+        SemEmbed --> RedisLookup["Redis Cosine Similarity Lookup"]
+        RedisLookup --> SimCheck{"Similarity >= 0.90?"}
+        SimCheck -->|Cache HIT| RetCached["Return Cached Response Immediately"]
         RetCached --> App
     end
     
-    SimCheck -- Cache MISS --> Tokenize
-    SemCheck -- No --> Tokenize
+    SimCheck -->|Cache MISS| Tokenize
+    SemCheck -->|No| Tokenize
     
     subgraph Model_Level ["Model Level: Atlas Transformer Inference"]
-        Tokenize[AtlasTokenizer: Text -> Token IDs]
-        Tokenize --> Embed[TokenEmbedding Lookup: [B, S] -> [B, S, H]]
-        Embed --> Blocks[36 x Transformer Decoder Blocks]
+        Tokenize["AtlasTokenizer: Text -> Token IDs"]
+        Tokenize --> Embed["TokenEmbedding Lookup: [B, S] -> [B, S, H]"]
+        Embed --> Blocks["36 x Transformer Decoder Blocks"]
         
         subgraph Decoder_Block ["Each Decoder Block (x36)"]
-            AttnNorm[Input RMSNorm] --> QKVProj[Q, K, V Projections]
-            QKVProj --> QKNorm[Per-Head Q/K RMSNorm]
-            QKNorm --> RoPE[Apply RoPE Rotation]
-            RoPE --> KVCacheStore[(KV Cache: Store / Append K, V)]
-            KVCacheStore --> GQA[Grouped Query Attention: 32 Q Heads, 8 KV Heads]
-            GQA --> OutProj[Attention Output Projection]
-            OutProj --> Res1[Add Residual Connection 1]
-            Res1 --> MLPNorm[Post-Attention RMSNorm]
-            MLPNorm --> SwiGLU[SwiGLU MLP: Gate, Up, Down Projections]
-            SwiGLU --> Res2[Add Residual Connection 2]
+            AttnNorm["Input RMSNorm"] --> QKVProj["Q, K, V Projections"]
+            QKVProj --> QKNorm["Per-Head Q/K RMSNorm"]
+            QKNorm --> RoPE["Apply RoPE Rotation"]
+            RoPE --> KVCacheStore[("KV Cache: Store / Append K, V")]
+            KVCacheStore --> GQA["Grouped Query Attention: 32 Q Heads, 8 KV Heads"]
+            GQA --> OutProj["Attention Output Projection"]
+            OutProj --> Res1["Add Residual Connection 1"]
+            Res1 --> MLPNorm["Post-Attention RMSNorm"]
+            MLPNorm --> SwiGLU["SwiGLU MLP: Gate, Up, Down Projections"]
+            SwiGLU --> Res2["Add Residual Connection 2"]
         end
         
-        Blocks --> FinalNorm[Final RMSNorm Layer]
-        FinalNorm --> LMHead[Tied LM Head: Linear Projection]
-        LMHead --> Logits[Logits Tensor: [B, S, Vocab_Size]]
-        Logits --> Sampler[Sampler: Temperature / Top-K / Top-P / Greedy]
-        Sampler --> NextToken[Sampled Next Token ID]
-        NextToken --> AutoReg{EOS or Max Tokens?}
-        AutoReg -- No: Decode Step --> Blocks
-        AutoReg -- Yes: Complete --> Detokenize[Detokenize IDs -> Text Response]
+        Blocks --> FinalNorm["Final RMSNorm Layer"]
+        FinalNorm --> LMHead["Tied LM Head: Linear Projection"]
+        LMHead --> Logits["Logits Tensor: [B, S, Vocab_Size]"]
+        Logits --> Sampler["Sampler: Temperature / Top-K / Top-P / Greedy"]
+        Sampler --> NextToken["Sampled Next Token ID"]
+        NextToken --> AutoReg{"EOS or Max Tokens?"}
+        AutoReg -->|No: Decode Step| Blocks
+        AutoReg -->|Yes: Complete| Detokenize["Detokenize IDs -> Text Response"]
     end
     
-    Detokenize --> StoreCache[Store Query + Response in Redis with TTL]
+    Detokenize --> StoreCache["Store Query + Response in Redis with TTL"]
     StoreCache --> App
-    App --> Output([Render Response to User])
+    App --> Output(["Render Response to User"])
 ```
 
 ---

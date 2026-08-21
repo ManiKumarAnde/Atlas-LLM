@@ -12,19 +12,19 @@ Building a modern Large Language Model (LLM) system from scratch often leaves de
 ```mermaid
 graph LR
     subgraph Built ["What We Built in Atlas (Our Code)"]
-        A[Input Pipeline & EncodedBatch]
-        B[RMSNorm & RoPE Implementations]
-        C[Per-Head Q/K Norm & GQA Engine]
-        D[SwiGLU MLP & Decoder Block Stack]
-        E[KVCache Tensor Memory Manager]
-        F[Autoregressive Decode & Sampling Engine]
-        G[Safetensors Shard Weight Loader]
-        H[Streamlit Chat Interface]
+        A["Input Pipeline & EncodedBatch"]
+        B["RMSNorm & RoPE Implementations"]
+        C["Per-Head Q/K Norm & GQA Engine"]
+        D["SwiGLU MLP & Decoder Block Stack"]
+        E["KVCache Tensor Memory Manager"]
+        F["Autoregressive Decode & Sampling Engine"]
+        G["Safetensors Shard Weight Loader"]
+        H["Streamlit Chat Interface"]
     end
 
     subgraph External ["What We Ingested (External Intelligence)"]
-        W[Qwen3-4B Pretrained Weights: 4.02B Parameters]
-        V[Qwen3 Vocabulary & Merge Table: 151,643 BPE Tokens]
+        W["Qwen3-4B Pretrained Weights: 4.02B Parameters"]
+        V["Qwen3 Vocabulary & Merge Table: 151,643 BPE Tokens"]
     end
 
     Built --> Combined["End-to-End Local Execution"]

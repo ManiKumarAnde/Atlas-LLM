@@ -12,20 +12,20 @@ Traditional key-value caches require exact string matches (`hash(query)`), which
 
 ```mermaid
 flowchart TD
-    UQ[User Query] --> ST[Streamlit Chat UI]
-    ST --> SC[SemanticCache.get]
-    SC --> EMB[Embed Query via all-MiniLM-L6-v2 on CPU]
-    EMB --> RCK[Scan Redis Namespace atlas:semantic_cache:*]
-    RCK --> SIM{Cosine Similarity >= Threshold?}
+    UQ["User Query"] --> ST["Streamlit Chat UI"]
+    ST --> SC["SemanticCache.get()"]
+    SC --> EMB["Embed Query via all-MiniLM-L6-v2 on CPU"]
+    EMB --> RCK["Scan Redis Namespace atlas:semantic_cache:*"]
+    RCK --> SIM{"Cosine Similarity >= Threshold?"}
     
-    SIM -- YES (e.g. >= 0.90) --> HIT[CACHE HIT]
-    HIT --> RET[Return Cached Response & Lookup Latency]
+    SIM -->|YES (>= 0.90)| HIT["CACHE HIT"]
+    HIT --> RET["Return Cached Response & Lookup Latency"]
     RET --> ST
     
-    SIM -- NO (< 0.90) / Redis Down --> MISS[CACHE MISS]
-    MISS --> QWEN[Run Qwen3-4B / AtlasTransformer Inference]
-    QWEN --> GEN[Autoregressive Decode with KV Cache]
-    GEN --> STORE[Write Query + Embedding + Response to Redis with TTL]
+    SIM -->|NO (< 0.90) / Redis Down| MISS["CACHE MISS"]
+    MISS --> QWEN["Run Qwen3-4B / AtlasTransformer Inference"]
+    QWEN --> GEN["Autoregressive Decode with KV Cache"]
+    GEN --> STORE["Write Query + Embedding + Response to Redis with TTL"]
     STORE --> ST
 ```
 
