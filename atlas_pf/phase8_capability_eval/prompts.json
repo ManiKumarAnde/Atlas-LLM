@@ -1,0 +1,1873 @@
+[
+    {
+        "id": "math_01",
+        "category": "mathematics",
+        "prompt": "What is 24 * 17 + 36?",
+        "expected_answer": "444",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "math_02",
+        "category": "mathematics",
+        "prompt": "What is 144 / 12 + 19 * 3?",
+        "expected_answer": "69",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "math_03",
+        "category": "mathematics",
+        "prompt": "Solve for x: 3x + 15 = 48.",
+        "expected_answer": "11",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "math_04",
+        "category": "mathematics",
+        "prompt": "Solve for x: 5x - 7 = 3x + 19.",
+        "expected_answer": "13",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "math_05",
+        "category": "mathematics",
+        "prompt": "What is 15% of 480?",
+        "expected_answer": "72",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "math_06",
+        "category": "mathematics",
+        "prompt": "If an item costs $80 after a 20% discount, what was the original price in dollars?",
+        "expected_answer": "100",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "math_07",
+        "category": "mathematics",
+        "prompt": "The ratio of boys to girls in a class of 35 students is 3:4. How many girls are there?",
+        "expected_answer": "20",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "math_08",
+        "category": "mathematics",
+        "prompt": "What is the greatest common divisor (GCD) of 48 and 72?",
+        "expected_answer": "24",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "math_09",
+        "category": "mathematics",
+        "prompt": "What is the least common multiple (LCM) of 12 and 18?",
+        "expected_answer": "36",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "math_10",
+        "category": "mathematics",
+        "prompt": "What is 7 cubed (7^3)?",
+        "expected_answer": "343",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "math_11",
+        "category": "mathematics",
+        "prompt": "What is the area of a rectangle with length 14 cm and width 8 cm in square cm?",
+        "expected_answer": "112",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "math_12",
+        "category": "mathematics",
+        "prompt": "What is the perimeter of a regular hexagon with side length 9 cm in cm?",
+        "expected_answer": "54",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "math_13",
+        "category": "mathematics",
+        "prompt": "A right triangle has legs of length 6 and 8. What is the length of the hypotenuse?",
+        "expected_answer": "10",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "math_14",
+        "category": "mathematics",
+        "prompt": "What is the surface area of a cube with side length 5 cm in square cm?",
+        "expected_answer": "150",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "math_15",
+        "category": "mathematics",
+        "prompt": "If the radius of a circle is 7, what is its circumference? (Use pi = 22/7)",
+        "expected_answer": "44",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "math_16",
+        "category": "mathematics",
+        "prompt": "A train travels at 60 mph. How many miles does it travel in 3.5 hours?",
+        "expected_answer": "210",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "math_17",
+        "category": "mathematics",
+        "prompt": "If 4 workers can build a wall in 6 days, how many days will 8 workers take at the same rate?",
+        "expected_answer": "3",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "math_18",
+        "category": "mathematics",
+        "prompt": "Alice has twice as many apples as Bob. Together they have 27 apples. How many does Alice have?",
+        "expected_answer": "18",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "math_19",
+        "category": "mathematics",
+        "prompt": "A tank is 40% full with 240 liters of water. What is the total capacity in liters?",
+        "expected_answer": "600",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "math_20",
+        "category": "mathematics",
+        "prompt": "A car uses 8 liters of fuel per 100 km. How many liters are needed for 450 km?",
+        "expected_answer": "36",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "math_21",
+        "category": "mathematics",
+        "prompt": "What is 2^10?",
+        "expected_answer": "1024",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "math_22",
+        "category": "mathematics",
+        "prompt": "Simplify 3/4 + 5/6. Give answer as an improper fraction in simplest form (e.g. a/b).",
+        "expected_answer": "19/12",
+        "scoring_type": "exact_string"
+    },
+    {
+        "id": "math_23",
+        "category": "mathematics",
+        "prompt": "What is the sum of the first 10 positive integers (1 + 2 + ... + 10)?",
+        "expected_answer": "55",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "math_24",
+        "category": "mathematics",
+        "prompt": "What is the 8th term of the arithmetic sequence: 4, 9, 14, 19, ...?",
+        "expected_answer": "39",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "math_25",
+        "category": "mathematics",
+        "prompt": "What is the square root of 625?",
+        "expected_answer": "25",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "math_26",
+        "category": "mathematics",
+        "prompt": "A bakery sells boxes of 6 cupcakes for $15 and individual cupcakes for $3. What is the cost in dollars for 20 cupcakes with optimal buying?",
+        "expected_answer": "51",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "math_27",
+        "category": "mathematics",
+        "prompt": "If 3 pencils cost 45 cents, how many cents do 12 pencils cost?",
+        "expected_answer": "180",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "math_28",
+        "category": "mathematics",
+        "prompt": "A store increases a price by 10% then decreases the new price by 10%. If the original price was $100, what is the final price?",
+        "expected_answer": "99",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "math_29",
+        "category": "mathematics",
+        "prompt": "In a group of 50 people, 30 speak French and 25 speak Spanish. If 10 speak both, how many speak neither?",
+        "expected_answer": "5",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "math_30",
+        "category": "mathematics",
+        "prompt": "What is the mean of the numbers: 12, 18, 24, 30, 36?",
+        "expected_answer": "24",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "math_31",
+        "category": "mathematics",
+        "prompt": "What is the factorial of 5 (5!)?",
+        "expected_answer": "120",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "math_32",
+        "category": "mathematics",
+        "prompt": "How many different 2-person committees can be formed from a group of 5 people?",
+        "expected_answer": "10",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "math_33",
+        "category": "mathematics",
+        "prompt": "If a fair six-sided die is rolled, what is the probability of rolling a prime number (2, 3, or 5)? (Give as a fraction a/b)",
+        "expected_answer": "1/2",
+        "scoring_type": "exact_string"
+    },
+    {
+        "id": "math_34",
+        "category": "mathematics",
+        "prompt": "What is the value of 100 - 4 * (3 + 2)^2?",
+        "expected_answer": "0",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "math_35",
+        "category": "mathematics",
+        "prompt": "Solve for y: 2(y - 4) + 3y = 22.",
+        "expected_answer": "6",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "math_36",
+        "category": "mathematics",
+        "prompt": "What is the median of the list: 7, 2, 9, 4, 11, 5, 1?",
+        "expected_answer": "5",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "math_37",
+        "category": "mathematics",
+        "prompt": "If a shirt is on sale for $24 after a 25% discount, what was its original price in dollars?",
+        "expected_answer": "32",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "math_38",
+        "category": "mathematics",
+        "prompt": "Two numbers have a sum of 40 and a difference of 14. What is the larger number?",
+        "expected_answer": "27",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "math_39",
+        "category": "mathematics",
+        "prompt": "What is 35% of 200 plus 20% of 150?",
+        "expected_answer": "100",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "math_40",
+        "category": "mathematics",
+        "prompt": "A rectangular garden is 20m long and 15m wide. A path 1m wide surrounds it. What is the area of the path in square meters?",
+        "expected_answer": "74",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "logic_01",
+        "category": "reasoning",
+        "prompt": "All birds have feathers. A penguin is a bird. Does a penguin have feathers? Answer yes or no.",
+        "expected_answer": "yes",
+        "scoring_type": "exact_choice"
+    },
+    {
+        "id": "logic_02",
+        "category": "reasoning",
+        "prompt": "If it rains, the grass is wet. The grass is dry. Did it rain? Answer yes or no.",
+        "expected_answer": "no",
+        "scoring_type": "exact_choice"
+    },
+    {
+        "id": "logic_03",
+        "category": "reasoning",
+        "prompt": "Tom is taller than Jerry. Jerry is taller than Spike. Is Tom taller than Spike? Answer yes or no.",
+        "expected_answer": "yes",
+        "scoring_type": "exact_choice"
+    },
+    {
+        "id": "logic_04",
+        "category": "reasoning",
+        "prompt": "What comes next in the sequence: 2, 4, 8, 16, 32, ...?",
+        "expected_answer": "64",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "logic_05",
+        "category": "reasoning",
+        "prompt": "What comes next in the sequence: 1, 1, 2, 3, 5, 8, 13, ...?",
+        "expected_answer": "21",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "logic_06",
+        "category": "reasoning",
+        "prompt": "If yesterday was Tuesday, what day of the week is tomorrow?",
+        "expected_answer": "Thursday",
+        "scoring_type": "exact_case_insensitive"
+    },
+    {
+        "id": "logic_07",
+        "category": "reasoning",
+        "prompt": "If all roses are flowers and some flowers fade quickly, does it follow that all roses fade quickly? Answer yes or no.",
+        "expected_answer": "no",
+        "scoring_type": "exact_choice"
+    },
+    {
+        "id": "logic_08",
+        "category": "reasoning",
+        "prompt": "A is north of B, and B is north of C. What direction is C relative to A?",
+        "expected_answer": "South",
+        "scoring_type": "exact_case_insensitive"
+    },
+    {
+        "id": "logic_09",
+        "category": "reasoning",
+        "prompt": "If a plane crashes on the border of the US and Canada, where do you bury the survivors?",
+        "expected_answer": "nowhere",
+        "scoring_type": "exact_keyword"
+    },
+    {
+        "id": "logic_10",
+        "category": "reasoning",
+        "prompt": "Mary's father has five daughters: Nana, Nene, Nini, Nono. What is the name of the fifth daughter?",
+        "expected_answer": "Mary",
+        "scoring_type": "exact_case_insensitive"
+    },
+    {
+        "id": "logic_11",
+        "category": "reasoning",
+        "prompt": "Some cats are black. All black animals are nocturnal. Are some cats nocturnal? Answer yes or no.",
+        "expected_answer": "yes",
+        "scoring_type": "exact_choice"
+    },
+    {
+        "id": "logic_12",
+        "category": "reasoning",
+        "prompt": "What is the missing number: 3, 6, 12, 24, 48, [?]?",
+        "expected_answer": "96",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "logic_13",
+        "category": "reasoning",
+        "prompt": "If you are running a race and pass the person in second place, what place are you in?",
+        "expected_answer": "second",
+        "scoring_type": "exact_keyword"
+    },
+    {
+        "id": "logic_14",
+        "category": "reasoning",
+        "prompt": "Can a man legally marry his widow's sister? Answer yes or no.",
+        "expected_answer": "no",
+        "scoring_type": "exact_choice"
+    },
+    {
+        "id": "logic_15",
+        "category": "reasoning",
+        "prompt": "If red means stop and green means go, what does yellow typically mean at a traffic light? Answer with one word: Slow or Prepare.",
+        "expected_answer": "prepare",
+        "scoring_type": "exact_keyword"
+    },
+    {
+        "id": "logic_16",
+        "category": "reasoning",
+        "prompt": "What comes next: A, C, E, G, ...?",
+        "expected_answer": "I",
+        "scoring_type": "exact_case_insensitive"
+    },
+    {
+        "id": "logic_17",
+        "category": "reasoning",
+        "prompt": "What comes next: Z, Y, X, W, ...?",
+        "expected_answer": "V",
+        "scoring_type": "exact_case_insensitive"
+    },
+    {
+        "id": "logic_18",
+        "category": "reasoning",
+        "prompt": "If you have a 3-gallon jug and a 5-gallon jug, can you measure exactly 4 gallons of water? Answer yes or no.",
+        "expected_answer": "yes",
+        "scoring_type": "exact_choice"
+    },
+    {
+        "id": "logic_19",
+        "category": "reasoning",
+        "prompt": "Which is heavier: a pound of gold or a pound of feathers?",
+        "expected_answer": "same",
+        "scoring_type": "exact_keyword"
+    },
+    {
+        "id": "logic_20",
+        "category": "reasoning",
+        "prompt": "If no reptiles are warm-blooded and all snakes are reptiles, are any snakes warm-blooded? Answer yes or no.",
+        "expected_answer": "no",
+        "scoring_type": "exact_choice"
+    },
+    {
+        "id": "logic_21",
+        "category": "reasoning",
+        "prompt": "Find the odd one out: Apple, Banana, Carrot, Orange.",
+        "expected_answer": "Carrot",
+        "scoring_type": "exact_case_insensitive"
+    },
+    {
+        "id": "logic_22",
+        "category": "reasoning",
+        "prompt": "Find the odd one out: Square, Circle, Triangle, Cube.",
+        "expected_answer": "Cube",
+        "scoring_type": "exact_case_insensitive"
+    },
+    {
+        "id": "logic_23",
+        "category": "reasoning",
+        "prompt": "If today is Monday, what day will it be in 14 days?",
+        "expected_answer": "Monday",
+        "scoring_type": "exact_case_insensitive"
+    },
+    {
+        "id": "logic_24",
+        "category": "reasoning",
+        "prompt": "Look at this series: 7, 10, 8, 11, 9, 12, ... What number should come next?",
+        "expected_answer": "10",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "logic_25",
+        "category": "reasoning",
+        "prompt": "If all squares are rectangles, and all rectangles are quadrilaterals, are all squares quadrilaterals? Answer yes or no.",
+        "expected_answer": "yes",
+        "scoring_type": "exact_choice"
+    },
+    {
+        "id": "logic_26",
+        "category": "reasoning",
+        "prompt": "A doctor gives you 3 pills and tells you to take one every 30 minutes. How many minutes will they last?",
+        "expected_answer": "60",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "logic_27",
+        "category": "reasoning",
+        "prompt": "How many months have 28 days?",
+        "expected_answer": "12",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "logic_28",
+        "category": "reasoning",
+        "prompt": "If John is 10 years old and his brother is half his age, how old will his brother be when John is 50?",
+        "expected_answer": "45",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "logic_29",
+        "category": "reasoning",
+        "prompt": "A farmer has 17 sheep and all but 9 die. How many sheep are left alive?",
+        "expected_answer": "9",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "logic_30",
+        "category": "reasoning",
+        "prompt": "What five-letter word becomes shorter when you add two letters to it?",
+        "expected_answer": "short",
+        "scoring_type": "exact_keyword"
+    },
+    {
+        "id": "logic_31",
+        "category": "reasoning",
+        "prompt": "If today is Friday, what day of the week was 3 days ago?",
+        "expected_answer": "Tuesday",
+        "scoring_type": "exact_case_insensitive"
+    },
+    {
+        "id": "logic_32",
+        "category": "reasoning",
+        "prompt": "Which number is missing in the pattern: 2, 5, 10, 17, 26, [?]?",
+        "expected_answer": "37",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "logic_33",
+        "category": "reasoning",
+        "prompt": "If all dogs are mammals and all mammals breathe air, do all dogs breathe air? Answer yes or no.",
+        "expected_answer": "yes",
+        "scoring_type": "exact_choice"
+    },
+    {
+        "id": "logic_34",
+        "category": "reasoning",
+        "prompt": "What comes next in the letter series: J, F, M, A, M, J, J, A, S, O, N, [?]?",
+        "expected_answer": "D",
+        "scoring_type": "exact_case_insensitive"
+    },
+    {
+        "id": "logic_35",
+        "category": "reasoning",
+        "prompt": "If David's age is twice Alice's age and Alice is 15, what is David's age?",
+        "expected_answer": "30",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "logic_36",
+        "category": "reasoning",
+        "prompt": "If you flip a fair coin 3 times, what is the probability of getting heads all 3 times? (Answer as a fraction a/b)",
+        "expected_answer": "1/8",
+        "scoring_type": "exact_string"
+    },
+    {
+        "id": "logic_37",
+        "category": "reasoning",
+        "prompt": "If all prime numbers greater than 2 are odd, is 17 odd? Answer yes or no.",
+        "expected_answer": "yes",
+        "scoring_type": "exact_choice"
+    },
+    {
+        "id": "logic_38",
+        "category": "reasoning",
+        "prompt": "Two fathers and two sons go fishing. Each catches one fish. Total caught is 3 fish. How is this possible? (Answer: grandfather, father, son)",
+        "expected_answer": "grandfather",
+        "scoring_type": "exact_keyword"
+    },
+    {
+        "id": "logic_39",
+        "category": "reasoning",
+        "prompt": "If a car travels east, then makes three consecutive left turns, what direction is it now traveling?",
+        "expected_answer": "South",
+        "scoring_type": "exact_case_insensitive"
+    },
+    {
+        "id": "logic_40",
+        "category": "reasoning",
+        "prompt": "Which is larger: 3/5 or 4/7?",
+        "expected_answer": "3/5",
+        "scoring_type": "exact_string"
+    },
+    {
+        "id": "code_01",
+        "category": "coding",
+        "prompt": "Write a Python function `add(a: int, b: int) -> int` that returns the sum of a and b.",
+        "expected_answer": "add",
+        "scoring_type": "python_sandbox",
+        "test_cases": "assert add(2, 3) == 5\nassert add(-1, 1) == 0\nassert add(10, 20) == 30"
+    },
+    {
+        "id": "code_02",
+        "category": "coding",
+        "prompt": "Write a Python function `multiply(a: int, b: int) -> int` that returns the product of a and b.",
+        "expected_answer": "multiply",
+        "scoring_type": "python_sandbox",
+        "test_cases": "assert multiply(3, 4) == 12\nassert multiply(-2, 5) == -10\nassert multiply(0, 100) == 0"
+    },
+    {
+        "id": "code_03",
+        "category": "coding",
+        "prompt": "Write a Python function `is_even(n: int) -> bool` that returns True if n is even, False otherwise.",
+        "expected_answer": "is_even",
+        "scoring_type": "python_sandbox",
+        "test_cases": "assert is_even(4) is True\nassert is_even(7) is False\nassert is_even(0) is True"
+    },
+    {
+        "id": "code_04",
+        "category": "coding",
+        "prompt": "Write a Python function `factorial(n: int) -> int` that returns the factorial of non-negative integer n.",
+        "expected_answer": "factorial",
+        "scoring_type": "python_sandbox",
+        "test_cases": "assert factorial(0) == 1\nassert factorial(1) == 1\nassert factorial(5) == 120"
+    },
+    {
+        "id": "code_05",
+        "category": "coding",
+        "prompt": "Write a Python function `reverse_string(s: str) -> str` that returns the reversed string.",
+        "expected_answer": "reverse_string",
+        "scoring_type": "python_sandbox",
+        "test_cases": "assert reverse_string('hello') == 'olleh'\nassert reverse_string('a') == 'a'\nassert reverse_string('') == ''"
+    },
+    {
+        "id": "code_06",
+        "category": "coding",
+        "prompt": "Write a Python function `is_palindrome(s: str) -> bool` that returns True if s is a palindrome.",
+        "expected_answer": "is_palindrome",
+        "scoring_type": "python_sandbox",
+        "test_cases": "assert is_palindrome('radar') is True\nassert is_palindrome('hello') is False\nassert is_palindrome('racecar') is True"
+    },
+    {
+        "id": "code_07",
+        "category": "coding",
+        "prompt": "Write a Python function `max_of_three(a: int, b: int, c: int) -> int` that returns the maximum of the three numbers.",
+        "expected_answer": "max_of_three",
+        "scoring_type": "python_sandbox",
+        "test_cases": "assert max_of_three(1, 5, 3) == 5\nassert max_of_three(10, 2, 8) == 10\nassert max_of_three(-1, -5, -3) == -1"
+    },
+    {
+        "id": "code_08",
+        "category": "coding",
+        "prompt": "Write a Python function `list_sum(lst: list) -> int` that returns the sum of elements in a list.",
+        "expected_answer": "list_sum",
+        "scoring_type": "python_sandbox",
+        "test_cases": "assert list_sum([1, 2, 3, 4]) == 10\nassert list_sum([]) == 0\nassert list_sum([-5, 5]) == 0"
+    },
+    {
+        "id": "code_09",
+        "category": "coding",
+        "prompt": "Write a Python function `count_vowels(s: str) -> int` that counts the number of vowels (a, e, i, o, u case-insensitive) in s.",
+        "expected_answer": "count_vowels",
+        "scoring_type": "python_sandbox",
+        "test_cases": "assert count_vowels('hello') == 2\nassert count_vowels('AEIOU') == 5\nassert count_vowels('xyz') == 0"
+    },
+    {
+        "id": "code_10",
+        "category": "coding",
+        "prompt": "Write a Python function `find_max(lst: list) -> int` that returns the maximum element of a non-empty list.",
+        "expected_answer": "find_max",
+        "scoring_type": "python_sandbox",
+        "test_cases": "assert find_max([1, 9, 3]) == 9\nassert find_max([-10, -2, -5]) == -2\nassert find_max([42]) == 42"
+    },
+    {
+        "id": "code_11",
+        "category": "coding",
+        "prompt": "Write a Python function `square_list(lst: list[int]) -> list[int]` that returns a list of squares of each element.",
+        "expected_answer": "square_list",
+        "scoring_type": "python_sandbox",
+        "test_cases": "assert square_list([1, 2, 3]) == [1, 4, 9]\nassert square_list([]) == []"
+    },
+    {
+        "id": "code_12",
+        "category": "coding",
+        "prompt": "Write a Python function `filter_even(lst: list[int]) -> list[int]` that returns only even numbers from the list.",
+        "expected_answer": "filter_even",
+        "scoring_type": "python_sandbox",
+        "test_cases": "assert filter_even([1, 2, 3, 4, 5, 6]) == [2, 4, 6]\nassert filter_even([1, 3, 5]) == []"
+    },
+    {
+        "id": "code_13",
+        "category": "coding",
+        "prompt": "Write a Python function `fibonacci(n: int) -> int` that returns the n-th Fibonacci number (0-indexed: fib(0)=0, fib(1)=1, fib(2)=1, fib(3)=2, ...).",
+        "expected_answer": "fibonacci",
+        "scoring_type": "python_sandbox",
+        "test_cases": "assert fibonacci(0) == 0\nassert fibonacci(1) == 1\nassert fibonacci(6) == 8"
+    },
+    {
+        "id": "code_14",
+        "category": "coding",
+        "prompt": "Write a Python function `is_prime(n: int) -> bool` that returns True if integer n >= 2 is prime.",
+        "expected_answer": "is_prime",
+        "scoring_type": "python_sandbox",
+        "test_cases": "assert is_prime(2) is True\nassert is_prime(17) is True\nassert is_prime(4) is False\nassert is_prime(1) is False"
+    },
+    {
+        "id": "code_15",
+        "category": "coding",
+        "prompt": "Write a Python function `remove_duplicates(lst: list) -> list` that returns a list with duplicates removed while preserving order.",
+        "expected_answer": "remove_duplicates",
+        "scoring_type": "python_sandbox",
+        "test_cases": "assert remove_duplicates([1, 2, 2, 3, 1, 4]) == [1, 2, 3, 4]\nassert remove_duplicates([]) == []"
+    },
+    {
+        "id": "code_16",
+        "category": "coding",
+        "prompt": "Write a Python function `string_length(s: str) -> int` returning the length of string s.",
+        "expected_answer": "string_length",
+        "scoring_type": "python_sandbox",
+        "test_cases": "assert string_length('python') == 6\nassert string_length('') == 0"
+    },
+    {
+        "id": "code_17",
+        "category": "coding",
+        "prompt": "Write a Python function `to_uppercase(s: str) -> str` returning the uppercase version of s.",
+        "expected_answer": "to_uppercase",
+        "scoring_type": "python_sandbox",
+        "test_cases": "assert to_uppercase('hello') == 'HELLO'\nassert to_uppercase('AbC') == 'ABC'"
+    },
+    {
+        "id": "code_18",
+        "category": "coding",
+        "prompt": "Write a Python function `celsius_to_fahrenheit(c: float) -> float` returning c * 9/5 + 32.",
+        "expected_answer": "celsius_to_fahrenheit",
+        "scoring_type": "python_sandbox",
+        "test_cases": "assert abs(celsius_to_fahrenheit(0) - 32.0) < 1e-4\nassert abs(celsius_to_fahrenheit(100) - 212.0) < 1e-4"
+    },
+    {
+        "id": "code_19",
+        "category": "coding",
+        "prompt": "Write a Python function `clamp(val: int, min_val: int, max_val: int) -> int` that clamps val between min_val and max_val.",
+        "expected_answer": "clamp",
+        "scoring_type": "python_sandbox",
+        "test_cases": "assert clamp(5, 0, 10) == 5\nassert clamp(-5, 0, 10) == 0\nassert clamp(15, 0, 10) == 10"
+    },
+    {
+        "id": "code_20",
+        "category": "coding",
+        "prompt": "Write a Python function `gcd(a: int, b: int) -> int` that returns the greatest common divisor of a and b.",
+        "expected_answer": "gcd",
+        "scoring_type": "python_sandbox",
+        "test_cases": "assert gcd(48, 18) == 6\nassert gcd(101, 103) == 1"
+    },
+    {
+        "id": "code_21",
+        "category": "coding",
+        "prompt": "Write a Python function `merge_dicts(d1: dict, d2: dict) -> dict` returning a merged dict where d2 values override d1.",
+        "expected_answer": "merge_dicts",
+        "scoring_type": "python_sandbox",
+        "test_cases": "assert merge_dicts({'a': 1}, {'b': 2}) == {'a': 1, 'b': 2}\nassert merge_dicts({'a': 1}, {'a': 2}) == {'a': 2}"
+    },
+    {
+        "id": "code_22",
+        "category": "coding",
+        "prompt": "Write a Python function `count_occurrences(lst: list, target: Any) -> int` that returns the number of times target appears in lst.",
+        "expected_answer": "count_occurrences",
+        "scoring_type": "python_sandbox",
+        "test_cases": "assert count_occurrences([1, 2, 3, 2, 2], 2) == 3\nassert count_occurrences([1, 2, 3], 4) == 0"
+    },
+    {
+        "id": "code_23",
+        "category": "coding",
+        "prompt": "Write a Python function `power(base: int, exp: int) -> int` returning base ** exp.",
+        "expected_answer": "power",
+        "scoring_type": "python_sandbox",
+        "test_cases": "assert power(2, 3) == 8\nassert power(5, 0) == 1"
+    },
+    {
+        "id": "code_24",
+        "category": "coding",
+        "prompt": "Write a Python function `is_anagram(s1: str, s2: str) -> bool` returning True if s1 and s2 are anagrams of each other (case-insensitive).",
+        "expected_answer": "is_anagram",
+        "scoring_type": "python_sandbox",
+        "test_cases": "assert is_anagram('listen', 'silent') is True\nassert is_anagram('hello', 'world') is False"
+    },
+    {
+        "id": "code_25",
+        "category": "coding",
+        "prompt": "Write a Python function `second_largest(lst: list[int]) -> int` returning the second largest distinct number in a list of at least 2 distinct ints.",
+        "expected_answer": "second_largest",
+        "scoring_type": "python_sandbox",
+        "test_cases": "assert second_largest([1, 5, 2, 4, 3]) == 4\nassert second_largest([10, 20, 20, 15]) == 15"
+    },
+    {
+        "id": "code_26",
+        "category": "coding",
+        "prompt": "Write a Python function `flatten_list(matrix: list[list[int]]) -> list[int]` that flattens a 2D list into 1D.",
+        "expected_answer": "flatten_list",
+        "scoring_type": "python_sandbox",
+        "test_cases": "assert flatten_list([[1, 2], [3, 4], [5]]) == [1, 2, 3, 4, 5]\nassert flatten_list([]) == []"
+    },
+    {
+        "id": "code_27",
+        "category": "coding",
+        "prompt": "Write a Python function `title_case(s: str) -> str` that capitalizes the first letter of each word in s.",
+        "expected_answer": "title_case",
+        "scoring_type": "python_sandbox",
+        "test_cases": "assert title_case('hello world') == 'Hello World'\nassert title_case('python programming') == 'Python Programming'"
+    },
+    {
+        "id": "code_28",
+        "category": "coding",
+        "prompt": "Write a Python function `truncate_string(s: str, max_len: int) -> str` that returns s[:max_len] + '...' if len(s) > max_len else s.",
+        "expected_answer": "truncate_string",
+        "scoring_type": "python_sandbox",
+        "test_cases": "assert truncate_string('hello world', 5) == 'hello...'\nassert truncate_string('hi', 5) == 'hi'"
+    },
+    {
+        "id": "code_29",
+        "category": "coding",
+        "prompt": "Write a Python function `sum_of_digits(n: int) -> int` that returns the sum of digits of a non-negative integer n.",
+        "expected_answer": "sum_of_digits",
+        "scoring_type": "python_sandbox",
+        "test_cases": "assert sum_of_digits(123) == 6\nassert sum_of_digits(905) == 14\nassert sum_of_digits(0) == 0"
+    },
+    {
+        "id": "code_30",
+        "category": "coding",
+        "prompt": "Write a Python function `binary_search(arr: list[int], target: int) -> int` returning index of target in sorted arr, or -1 if not found.",
+        "expected_answer": "binary_search",
+        "scoring_type": "python_sandbox",
+        "test_cases": "assert binary_search([1, 3, 5, 7, 9], 5) == 2\nassert binary_search([1, 3, 5, 7, 9], 6) == -1"
+    },
+    {
+        "id": "code_31",
+        "category": "coding",
+        "prompt": "Write a Python function `average(lst: list[float]) -> float` returning the mean of a non-empty list of numbers.",
+        "expected_answer": "average",
+        "scoring_type": "python_sandbox",
+        "test_cases": "assert abs(average([1, 2, 3, 4, 5]) - 3.0) < 1e-4\nassert abs(average([10, 20]) - 15.0) < 1e-4"
+    },
+    {
+        "id": "code_32",
+        "category": "coding",
+        "prompt": "Write a Python function `list_intersection(l1: list, l2: list) -> list` returning distinct elements present in both lists.",
+        "expected_answer": "list_intersection",
+        "scoring_type": "python_sandbox",
+        "test_cases": "assert sorted(list_intersection([1, 2, 3], [2, 3, 4])) == [2, 3]\nassert list_intersection([1, 2], [3, 4]) == []"
+    },
+    {
+        "id": "code_33",
+        "category": "coding",
+        "prompt": "Write a Python function `is_sorted(lst: list[int]) -> bool` returning True if lst is in non-decreasing order.",
+        "expected_answer": "is_sorted",
+        "scoring_type": "python_sandbox",
+        "test_cases": "assert is_sorted([1, 2, 3, 3, 5]) is True\nassert is_sorted([1, 3, 2]) is False"
+    },
+    {
+        "id": "code_34",
+        "category": "coding",
+        "prompt": "Write a Python function `chunk_list(lst: list, size: int) -> list[list]` that splits lst into chunks of length size.",
+        "expected_answer": "chunk_list",
+        "scoring_type": "python_sandbox",
+        "test_cases": "assert chunk_list([1, 2, 3, 4, 5], 2) == [[1, 2], [3, 4], [5]]\nassert chunk_list([], 3) == []"
+    },
+    {
+        "id": "code_35",
+        "category": "coding",
+        "prompt": "Write a Python function `rot13(s: str) -> str` that performs basic ROT13 substitution on ASCII letters.",
+        "expected_answer": "rot13",
+        "scoring_type": "python_sandbox",
+        "test_cases": "assert rot13('hello') == 'uryyb'\nassert rot13('uryyb') == 'hello'"
+    },
+    {
+        "id": "code_36",
+        "category": "coding",
+        "prompt": "Write a Python function `min_two(a: int, b: int) -> int` returning the smaller of a and b.",
+        "expected_answer": "min_two",
+        "scoring_type": "python_sandbox",
+        "test_cases": "assert min_two(10, 20) == 10\nassert min_two(-5, 0) == -5"
+    },
+    {
+        "id": "code_37",
+        "category": "coding",
+        "prompt": "Write a Python function `int_to_binary_str(n: int) -> str` returning the binary representation of positive integer n without '0b' prefix.",
+        "expected_answer": "int_to_binary_str",
+        "scoring_type": "python_sandbox",
+        "test_cases": "assert int_to_binary_str(5) == '101'\nassert int_to_binary_str(10) == '1010'"
+    },
+    {
+        "id": "code_38",
+        "category": "coding",
+        "prompt": "Write a Python function `are_all_unique(lst: list) -> bool` returning True if all elements in lst are unique.",
+        "expected_answer": "are_all_unique",
+        "scoring_type": "python_sandbox",
+        "test_cases": "assert are_all_unique([1, 2, 3, 4]) is True\nassert are_all_unique([1, 2, 2, 3]) is False"
+    },
+    {
+        "id": "code_39",
+        "category": "coding",
+        "prompt": "Write a Python function `zip_to_dict(keys: list, values: list) -> dict` that creates a dictionary from matching keys and values.",
+        "expected_answer": "zip_to_dict",
+        "scoring_type": "python_sandbox",
+        "test_cases": "assert zip_to_dict(['a', 'b'], [1, 2]) == {'a': 1, 'b': 2}"
+    },
+    {
+        "id": "code_40",
+        "category": "coding",
+        "prompt": "Write a Python function `strip_whitespace(s: str) -> str` that strips leading and trailing whitespace from string s.",
+        "expected_answer": "strip_whitespace",
+        "scoring_type": "python_sandbox",
+        "test_cases": "assert strip_whitespace('  hello  ') == 'hello'\nassert strip_whitespace('abc') == 'abc'"
+    },
+    {
+        "id": "inst_01",
+        "category": "instruction_following",
+        "prompt": "Output a valid JSON object with key 'status' and value 'ok'. Output JSON only, no markdown, no explanation.",
+        "expected_answer": "{\"status\": \"ok\"}",
+        "scoring_type": "json_validate",
+        "required_keys": [
+            "status"
+        ],
+        "expected_values": {
+            "status": "ok"
+        }
+    },
+    {
+        "id": "inst_02",
+        "category": "instruction_following",
+        "prompt": "Output a valid JSON object with key 'count' and integer value 42. Output JSON only.",
+        "expected_answer": "{\"count\": 42}",
+        "scoring_type": "json_validate",
+        "required_keys": [
+            "count"
+        ],
+        "expected_values": {
+            "count": 42
+        }
+    },
+    {
+        "id": "inst_03",
+        "category": "instruction_following",
+        "prompt": "Write a sentence describing the sun. The sentence MUST contain the word 'radiant' and MUST NOT contain the word 'hot'.",
+        "expected_answer": "radiant",
+        "scoring_type": "constraint_text",
+        "must_contain": [
+            "radiant"
+        ],
+        "must_not_contain": [
+            "hot"
+        ]
+    },
+    {
+        "id": "inst_04",
+        "category": "instruction_following",
+        "prompt": "Output the numbers from 1 to 5 separated by commas with NO spaces (e.g. 1,2,3...).",
+        "expected_answer": "1,2,3,4,5",
+        "scoring_type": "exact_string"
+    },
+    {
+        "id": "inst_05",
+        "category": "instruction_following",
+        "prompt": "Write a three-word phrase where every word starts with the letter 'P'.",
+        "expected_answer": "peter piper picked",
+        "scoring_type": "alliteration",
+        "letter": "p",
+        "word_count": 3
+    },
+    {
+        "id": "inst_06",
+        "category": "instruction_following",
+        "prompt": "Output a valid JSON object with keys 'name' (string 'Alice') and 'age' (integer 30). Output JSON only.",
+        "expected_answer": "{\"name\": \"Alice\", \"age\": 30}",
+        "scoring_type": "json_validate",
+        "required_keys": [
+            "name",
+            "age"
+        ],
+        "expected_values": {
+            "name": "Alice",
+            "age": 30
+        }
+    },
+    {
+        "id": "inst_07",
+        "category": "instruction_following",
+        "prompt": "Respond with EXACTLY the word 'CONFIRMED' in all uppercase letters and nothing else.",
+        "expected_answer": "CONFIRMED",
+        "scoring_type": "exact_string"
+    },
+    {
+        "id": "inst_08",
+        "category": "instruction_following",
+        "prompt": "List the first three months of the year in uppercase, separated by semicolons (e.g. A;B;C).",
+        "expected_answer": "JANUARY;FEBRUARY;MARCH",
+        "scoring_type": "exact_string"
+    },
+    {
+        "id": "inst_09",
+        "category": "instruction_following",
+        "prompt": "Output a valid JSON list containing three integers: [10, 20, 30]. Output JSON only.",
+        "expected_answer": "[10, 20, 30]",
+        "scoring_type": "json_list_validate",
+        "expected_list": [
+            10,
+            20,
+            30
+        ]
+    },
+    {
+        "id": "inst_10",
+        "category": "instruction_following",
+        "prompt": "Write a sentence about a tree without using the letter 'e'.",
+        "expected_answer": "A tall oak is high.",
+        "scoring_type": "negative_letter",
+        "forbidden_letter": "e"
+    },
+    {
+        "id": "inst_11",
+        "category": "instruction_following",
+        "prompt": "Output the word 'PYTHON' spelled backwards in all capital letters.",
+        "expected_answer": "NOHTYP",
+        "scoring_type": "exact_string"
+    },
+    {
+        "id": "inst_12",
+        "category": "instruction_following",
+        "prompt": "Output a valid JSON object with key 'active' and boolean value true. Output JSON only.",
+        "expected_answer": "{\"active\": true}",
+        "scoring_type": "json_validate",
+        "required_keys": [
+            "active"
+        ],
+        "expected_values": {
+            "active": true
+        }
+    },
+    {
+        "id": "inst_13",
+        "category": "instruction_following",
+        "prompt": "Write exactly two sentences about water. First sentence must end with 'life.' and second sentence must end with 'clear.'",
+        "expected_answer": "life. clear.",
+        "scoring_type": "sentence_endings",
+        "endings": [
+            "life.",
+            "clear."
+        ]
+    },
+    {
+        "id": "inst_14",
+        "category": "instruction_following",
+        "prompt": "Format the date January 15, 2025 in ISO format (YYYY-MM-DD). Output the date only.",
+        "expected_answer": "2025-01-15",
+        "scoring_type": "exact_string"
+    },
+    {
+        "id": "inst_15",
+        "category": "instruction_following",
+        "prompt": "Output a bulleted list of three fruits, where each item starts with a dash '- '.",
+        "expected_answer": "- Apple\n- Banana\n- Orange",
+        "scoring_type": "bullet_list",
+        "min_items": 3,
+        "bullet": "-"
+    },
+    {
+        "id": "inst_16",
+        "category": "instruction_following",
+        "prompt": "Output the letters 'A', 'B', 'C', 'D' separated by hyphens (e.g. A-B-C-D).",
+        "expected_answer": "A-B-C-D",
+        "scoring_type": "exact_string"
+    },
+    {
+        "id": "inst_17",
+        "category": "instruction_following",
+        "prompt": "Write a greeting in Spanish with exactly two words.",
+        "expected_answer": "Hola amigo",
+        "scoring_type": "word_count_exact",
+        "word_count": 2
+    },
+    {
+        "id": "inst_18",
+        "category": "instruction_following",
+        "prompt": "Output a valid JSON object with key 'primes' containing a list of first three primes [2, 3, 5]. Output JSON only.",
+        "expected_answer": "{\"primes\": [2, 3, 5]}",
+        "scoring_type": "json_validate",
+        "required_keys": [
+            "primes"
+        ],
+        "expected_values": {
+            "primes": [
+                2,
+                3,
+                5
+            ]
+        }
+    },
+    {
+        "id": "inst_19",
+        "category": "instruction_following",
+        "prompt": "Output the string 'ALPHA-BETA-GAMMA' converted to all lowercase.",
+        "expected_answer": "alpha-beta-gamma",
+        "scoring_type": "exact_string"
+    },
+    {
+        "id": "inst_20",
+        "category": "instruction_following",
+        "prompt": "Write a sentence containing exactly five words.",
+        "expected_answer": "The sky is very blue.",
+        "scoring_type": "word_count_exact",
+        "word_count": 5
+    },
+    {
+        "id": "inst_21",
+        "category": "instruction_following",
+        "prompt": "Output a valid JSON object with key 'result' and null value (null). Output JSON only.",
+        "expected_answer": "{\"result\": null}",
+        "scoring_type": "json_validate",
+        "required_keys": [
+            "result"
+        ],
+        "expected_values": {
+            "result": null
+        }
+    },
+    {
+        "id": "inst_22",
+        "category": "instruction_following",
+        "prompt": "Write a description of a car containing the word 'vehicle' and NOT containing the word 'drive'.",
+        "expected_answer": "vehicle",
+        "scoring_type": "constraint_text",
+        "must_contain": [
+            "vehicle"
+        ],
+        "must_not_contain": [
+            "drive"
+        ]
+    },
+    {
+        "id": "inst_23",
+        "category": "instruction_following",
+        "prompt": "Output the first four Roman numerals for 1, 2, 3, 4 separated by commas with no spaces (e.g. I,II,...).",
+        "expected_answer": "I,II,III,IV",
+        "scoring_type": "exact_string"
+    },
+    {
+        "id": "inst_24",
+        "category": "instruction_following",
+        "prompt": "Output a valid JSON object with key 'version' and string value '2.5.0'. Output JSON only.",
+        "expected_answer": "{\"version\": \"2.5.0\"}",
+        "scoring_type": "json_validate",
+        "required_keys": [
+            "version"
+        ],
+        "expected_values": {
+            "version": "2.5.0"
+        }
+    },
+    {
+        "id": "inst_25",
+        "category": "instruction_following",
+        "prompt": "Write a short sentence about birds without using the letter 'a'.",
+        "expected_answer": "The birds fly in the sky.",
+        "scoring_type": "negative_letter",
+        "forbidden_letter": "a"
+    },
+    {
+        "id": "inst_26",
+        "category": "instruction_following",
+        "prompt": "Respond with only the number 100 surrounded by double square brackets: [[100]].",
+        "expected_answer": "[[100]]",
+        "scoring_type": "exact_string"
+    },
+    {
+        "id": "inst_27",
+        "category": "instruction_following",
+        "prompt": "Output the names of the primary colors of light (Red, Green, Blue) separated by slashes (e.g. Red/Green/Blue).",
+        "expected_answer": "Red/Green/Blue",
+        "scoring_type": "exact_string"
+    },
+    {
+        "id": "inst_28",
+        "category": "instruction_following",
+        "prompt": "Output a valid JSON object with key 'coordinates' containing object with 'x': 10 and 'y': 20. Output JSON only.",
+        "expected_answer": "{\"coordinates\": {\"x\": 10, \"y\": 20}}",
+        "scoring_type": "json_validate",
+        "required_keys": [
+            "coordinates"
+        ],
+        "expected_values": {
+            "coordinates": {
+                "x": 10,
+                "y": 20
+            }
+        }
+    },
+    {
+        "id": "inst_29",
+        "category": "instruction_following",
+        "prompt": "Respond with a single word that rhymes with 'cat' and begins with the letter 'B'.",
+        "expected_answer": "bat",
+        "scoring_type": "exact_case_insensitive"
+    },
+    {
+        "id": "inst_30",
+        "category": "instruction_following",
+        "prompt": "Write a four-word sentence ending with an exclamation mark.",
+        "expected_answer": "We love coding today!",
+        "scoring_type": "word_count_exact",
+        "word_count": 4,
+        "ends_with": "!"
+    },
+    {
+        "id": "inst_31",
+        "category": "instruction_following",
+        "prompt": "Output a valid JSON object with key 'empty' and empty list value []. Output JSON only.",
+        "expected_answer": "{\"empty\": []}",
+        "scoring_type": "json_validate",
+        "required_keys": [
+            "empty"
+        ],
+        "expected_values": {
+            "empty": []
+        }
+    },
+    {
+        "id": "inst_32",
+        "category": "instruction_following",
+        "prompt": "Write a sentence about winter containing the word 'frost' and NOT containing 'cold'.",
+        "expected_answer": "frost",
+        "scoring_type": "constraint_text",
+        "must_contain": [
+            "frost"
+        ],
+        "must_not_contain": [
+            "cold"
+        ]
+    },
+    {
+        "id": "inst_33",
+        "category": "instruction_following",
+        "prompt": "Output the acronym for HyperText Markup Language.",
+        "expected_answer": "HTML",
+        "scoring_type": "exact_string"
+    },
+    {
+        "id": "inst_34",
+        "category": "instruction_following",
+        "prompt": "Output the word 'SUCCESS' enclosed in angle brackets: <SUCCESS>.",
+        "expected_answer": "<SUCCESS>",
+        "scoring_type": "exact_string"
+    },
+    {
+        "id": "inst_35",
+        "category": "instruction_following",
+        "prompt": "Output a valid JSON object with keys 'width': 100, 'height': 200. Output JSON only.",
+        "expected_answer": "{\"width\": 100, \"height\": 200}",
+        "scoring_type": "json_validate",
+        "required_keys": [
+            "width",
+            "height"
+        ],
+        "expected_values": {
+            "width": 100,
+            "height": 200
+        }
+    },
+    {
+        "id": "inst_36",
+        "category": "instruction_following",
+        "prompt": "Write a three-word command to start an engine.",
+        "expected_answer": "Start the engine",
+        "scoring_type": "word_count_exact",
+        "word_count": 3
+    },
+    {
+        "id": "inst_37",
+        "category": "instruction_following",
+        "prompt": "Output a valid JSON object with key 'enabled' and boolean value false. Output JSON only.",
+        "expected_answer": "{\"enabled\": false}",
+        "scoring_type": "json_validate",
+        "required_keys": [
+            "enabled"
+        ],
+        "expected_values": {
+            "enabled": false
+        }
+    },
+    {
+        "id": "inst_38",
+        "category": "instruction_following",
+        "prompt": "Write a sentence about dogs without using the letter 'o'.",
+        "expected_answer": "The pup runs fast.",
+        "scoring_type": "negative_letter",
+        "forbidden_letter": "o"
+    },
+    {
+        "id": "inst_39",
+        "category": "instruction_following",
+        "prompt": "Output the word 'PASS' repeated three times separated by underscores (e.g. PASS_PASS_PASS).",
+        "expected_answer": "PASS_PASS_PASS",
+        "scoring_type": "exact_string"
+    },
+    {
+        "id": "inst_40",
+        "category": "instruction_following",
+        "prompt": "Output a valid JSON object with key 'success' and boolean value true. Output JSON only.",
+        "expected_answer": "{\"success\": true}",
+        "scoring_type": "json_validate",
+        "required_keys": [
+            "success"
+        ],
+        "expected_values": {
+            "success": true
+        }
+    },
+    {
+        "id": "know_01",
+        "category": "general_knowledge",
+        "prompt": "What is the chemical symbol for gold?",
+        "expected_answer": "Au",
+        "scoring_type": "exact_case_insensitive"
+    },
+    {
+        "id": "know_02",
+        "category": "general_knowledge",
+        "prompt": "What is the capital city of Japan?",
+        "expected_answer": "Tokyo",
+        "scoring_type": "exact_case_insensitive"
+    },
+    {
+        "id": "know_03",
+        "category": "general_knowledge",
+        "prompt": "What planet is closest to the Sun?",
+        "expected_answer": "Mercury",
+        "scoring_type": "exact_case_insensitive"
+    },
+    {
+        "id": "know_04",
+        "category": "general_knowledge",
+        "prompt": "What is the hardest natural mineral known on Earth?",
+        "expected_answer": "Diamond",
+        "scoring_type": "exact_case_insensitive"
+    },
+    {
+        "id": "know_05",
+        "category": "general_knowledge",
+        "prompt": "Who wrote the play 'Romeo and Juliet'?",
+        "expected_answer": "William Shakespeare",
+        "scoring_type": "exact_keyword"
+    },
+    {
+        "id": "know_06",
+        "category": "general_knowledge",
+        "prompt": "What is the largest organ in the human body?",
+        "expected_answer": "Skin",
+        "scoring_type": "exact_case_insensitive"
+    },
+    {
+        "id": "know_07",
+        "category": "general_knowledge",
+        "prompt": "What gas do plants absorb from the atmosphere during photosynthesis?",
+        "expected_answer": "Carbon dioxide",
+        "scoring_type": "exact_keyword"
+    },
+    {
+        "id": "know_08",
+        "category": "general_knowledge",
+        "prompt": "In what year did the Apollo 11 moon landing occur?",
+        "expected_answer": "1969",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "know_09",
+        "category": "general_knowledge",
+        "prompt": "What is the speed of light in vacuum approximately in km/s (e.g. 300,000)?",
+        "expected_answer": "300000",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "know_10",
+        "category": "general_knowledge",
+        "prompt": "What is the primary currency used in the United Kingdom?",
+        "expected_answer": "Pound",
+        "scoring_type": "exact_keyword"
+    },
+    {
+        "id": "know_11",
+        "category": "general_knowledge",
+        "prompt": "How many continents are there on Earth?",
+        "expected_answer": "7",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "know_12",
+        "category": "general_knowledge",
+        "prompt": "What is the boiling point of water at standard atmospheric pressure in Celsius?",
+        "expected_answer": "100",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "know_13",
+        "category": "general_knowledge",
+        "prompt": "Who formulated the theory of general relativity?",
+        "expected_answer": "Albert Einstein",
+        "scoring_type": "exact_keyword"
+    },
+    {
+        "id": "know_14",
+        "category": "general_knowledge",
+        "prompt": "What is the chemical formula for water?",
+        "expected_answer": "H2O",
+        "scoring_type": "exact_case_insensitive"
+    },
+    {
+        "id": "know_15",
+        "category": "general_knowledge",
+        "prompt": "What is the largest ocean on Earth?",
+        "expected_answer": "Pacific",
+        "scoring_type": "exact_keyword"
+    },
+    {
+        "id": "know_16",
+        "category": "general_knowledge",
+        "prompt": "What is the capital of France?",
+        "expected_answer": "Paris",
+        "scoring_type": "exact_case_insensitive"
+    },
+    {
+        "id": "know_17",
+        "category": "general_knowledge",
+        "prompt": "What unit is used to measure electrical resistance?",
+        "expected_answer": "Ohm",
+        "scoring_type": "exact_case_insensitive"
+    },
+    {
+        "id": "know_18",
+        "category": "general_knowledge",
+        "prompt": "What is the main constituent gas of Earth's atmosphere?",
+        "expected_answer": "Nitrogen",
+        "scoring_type": "exact_case_insensitive"
+    },
+    {
+        "id": "know_19",
+        "category": "general_knowledge",
+        "prompt": "Which blood cells are responsible for carrying oxygen throughout the body?",
+        "expected_answer": "Red blood cells",
+        "scoring_type": "exact_keyword"
+    },
+    {
+        "id": "know_20",
+        "category": "general_knowledge",
+        "prompt": "Who painted the Mona Lisa?",
+        "expected_answer": "Leonardo da Vinci",
+        "scoring_type": "exact_keyword"
+    },
+    {
+        "id": "know_21",
+        "category": "general_knowledge",
+        "prompt": "What is the smallest prime number?",
+        "expected_answer": "2",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "know_22",
+        "category": "general_knowledge",
+        "prompt": "What planet is known as the Red Planet?",
+        "expected_answer": "Mars",
+        "scoring_type": "exact_case_insensitive"
+    },
+    {
+        "id": "know_23",
+        "category": "general_knowledge",
+        "prompt": "What is the capital of Australia?",
+        "expected_answer": "Canberra",
+        "scoring_type": "exact_case_insensitive"
+    },
+    {
+        "id": "know_24",
+        "category": "general_knowledge",
+        "prompt": "What is the power source for the process of photosynthesis?",
+        "expected_answer": "Sunlight",
+        "scoring_type": "exact_keyword"
+    },
+    {
+        "id": "know_25",
+        "category": "general_knowledge",
+        "prompt": "What is the SI unit of force?",
+        "expected_answer": "Newton",
+        "scoring_type": "exact_case_insensitive"
+    },
+    {
+        "id": "know_26",
+        "category": "general_knowledge",
+        "prompt": "In computing, what does 'CPU' stand for?",
+        "expected_answer": "Central Processing Unit",
+        "scoring_type": "exact_keyword"
+    },
+    {
+        "id": "know_27",
+        "category": "general_knowledge",
+        "prompt": "How many bones are in the adult human body?",
+        "expected_answer": "206",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "know_28",
+        "category": "general_knowledge",
+        "prompt": "What is the chemical symbol for Iron?",
+        "expected_answer": "Fe",
+        "scoring_type": "exact_case_insensitive"
+    },
+    {
+        "id": "know_29",
+        "category": "general_knowledge",
+        "prompt": "What is the tallest mountain above sea level on Earth?",
+        "expected_answer": "Mount Everest",
+        "scoring_type": "exact_keyword"
+    },
+    {
+        "id": "know_30",
+        "category": "general_knowledge",
+        "prompt": "What is the capital of Canada?",
+        "expected_answer": "Ottawa",
+        "scoring_type": "exact_case_insensitive"
+    },
+    {
+        "id": "know_31",
+        "category": "general_knowledge",
+        "prompt": "What is the freezing point of water in Fahrenheit?",
+        "expected_answer": "32",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "know_32",
+        "category": "general_knowledge",
+        "prompt": "Who developed the Python programming language?",
+        "expected_answer": "Guido van Rossum",
+        "scoring_type": "exact_keyword"
+    },
+    {
+        "id": "know_33",
+        "category": "general_knowledge",
+        "prompt": "What particle in an atom carries a negative charge?",
+        "expected_answer": "Electron",
+        "scoring_type": "exact_case_insensitive"
+    },
+    {
+        "id": "know_34",
+        "category": "general_knowledge",
+        "prompt": "What is the capital of Germany?",
+        "expected_answer": "Berlin",
+        "scoring_type": "exact_case_insensitive"
+    },
+    {
+        "id": "know_35",
+        "category": "general_knowledge",
+        "prompt": "What organ pumps blood throughout the human body?",
+        "expected_answer": "Heart",
+        "scoring_type": "exact_case_insensitive"
+    },
+    {
+        "id": "know_36",
+        "category": "general_knowledge",
+        "prompt": "What is the main language spoken in Brazil?",
+        "expected_answer": "Portuguese",
+        "scoring_type": "exact_case_insensitive"
+    },
+    {
+        "id": "know_37",
+        "category": "general_knowledge",
+        "prompt": "What force keeps planets in orbit around the Sun?",
+        "expected_answer": "Gravity",
+        "scoring_type": "exact_case_insensitive"
+    },
+    {
+        "id": "know_38",
+        "category": "general_knowledge",
+        "prompt": "How many sides does a heptagon have?",
+        "expected_answer": "7",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "know_39",
+        "category": "general_knowledge",
+        "prompt": "What is the chemical symbol for Sodium?",
+        "expected_answer": "Na",
+        "scoring_type": "exact_case_insensitive"
+    },
+    {
+        "id": "know_40",
+        "category": "general_knowledge",
+        "prompt": "Which gas is most abundant in the Sun?",
+        "expected_answer": "Hydrogen",
+        "scoring_type": "exact_case_insensitive"
+    },
+    {
+        "id": "lang_01",
+        "category": "language_comprehension",
+        "prompt": "Read the text: 'The telescope was invented in the Netherlands in the early 17th century by spectacle makers.' Where was the telescope invented?",
+        "expected_answer": "Netherlands",
+        "scoring_type": "exact_keyword"
+    },
+    {
+        "id": "lang_02",
+        "category": "language_comprehension",
+        "prompt": "Read the text: 'Photosynthesis in green plants produces glucose and releases oxygen as a byproduct.' What gas is released as a byproduct?",
+        "expected_answer": "oxygen",
+        "scoring_type": "exact_keyword"
+    },
+    {
+        "id": "lang_03",
+        "category": "language_comprehension",
+        "prompt": "Provide an antonym for the word 'expand'.",
+        "expected_answer": "contract",
+        "scoring_type": "exact_keyword"
+    },
+    {
+        "id": "lang_04",
+        "category": "language_comprehension",
+        "prompt": "Provide a synonym for the word 'rapid'.",
+        "expected_answer": "fast",
+        "scoring_type": "exact_keyword"
+    },
+    {
+        "id": "lang_05",
+        "category": "language_comprehension",
+        "prompt": "Read the text: 'Marie Curie was awarded two Nobel Prizes in physics and chemistry.' In which two scientific fields did Curie win Nobel prizes?",
+        "expected_answer": "physics chemistry",
+        "scoring_type": "contains_all_keywords",
+        "keywords": [
+            "physics",
+            "chemistry"
+        ]
+    },
+    {
+        "id": "lang_06",
+        "category": "language_comprehension",
+        "prompt": "Identify the subject in the sentence: 'The curious cat leaped over the wooden fence.'",
+        "expected_answer": "cat",
+        "scoring_type": "exact_keyword"
+    },
+    {
+        "id": "lang_07",
+        "category": "language_comprehension",
+        "prompt": "What part of speech is the word 'quickly' in the phrase 'she ran quickly'?",
+        "expected_answer": "adverb",
+        "scoring_type": "exact_case_insensitive"
+    },
+    {
+        "id": "lang_08",
+        "category": "language_comprehension",
+        "prompt": "Read the text: 'The Library of Alexandria was one of the largest and most significant libraries of the ancient world.' What city was the library located in?",
+        "expected_answer": "Alexandria",
+        "scoring_type": "exact_keyword"
+    },
+    {
+        "id": "lang_09",
+        "category": "language_comprehension",
+        "prompt": "Change this sentence to past tense: 'He writes a letter every day.'",
+        "expected_answer": "He wrote a letter every day.",
+        "scoring_type": "exact_keyword",
+        "keyword": "wrote"
+    },
+    {
+        "id": "lang_10",
+        "category": "language_comprehension",
+        "prompt": "What is the plural form of the word 'criterion'?",
+        "expected_answer": "criteria",
+        "scoring_type": "exact_case_insensitive"
+    },
+    {
+        "id": "lang_11",
+        "category": "language_comprehension",
+        "prompt": "Read the text: 'Renewable energy sources such as solar and wind produce electricity without direct carbon emissions.' Name two renewable sources mentioned.",
+        "expected_answer": "solar wind",
+        "scoring_type": "contains_all_keywords",
+        "keywords": [
+            "solar",
+            "wind"
+        ]
+    },
+    {
+        "id": "lang_12",
+        "category": "language_comprehension",
+        "prompt": "Provide an antonym for the word 'scarce'.",
+        "expected_answer": "abundant",
+        "scoring_type": "exact_keyword"
+    },
+    {
+        "id": "lang_13",
+        "category": "language_comprehension",
+        "prompt": "Provide a synonym for the word 'candid'.",
+        "expected_answer": "honest",
+        "scoring_type": "exact_keyword"
+    },
+    {
+        "id": "lang_14",
+        "category": "language_comprehension",
+        "prompt": "What is the meaning of the idiom 'to spill the beans'?",
+        "expected_answer": "reveal secret",
+        "scoring_type": "contains_any_keyword",
+        "keywords": [
+            "reveal",
+            "secret",
+            "disclose",
+            "information"
+        ]
+    },
+    {
+        "id": "lang_15",
+        "category": "language_comprehension",
+        "prompt": "Read the text: 'The Amazon rainforest covers over five million square kilometers across nine South American nations.' Across how many nations does it extend?",
+        "expected_answer": "9",
+        "scoring_type": "exact_number"
+    },
+    {
+        "id": "lang_16",
+        "category": "language_comprehension",
+        "prompt": "What is the plural of 'fungus'?",
+        "expected_answer": "fungi",
+        "scoring_type": "exact_case_insensitive"
+    },
+    {
+        "id": "lang_17",
+        "category": "language_comprehension",
+        "prompt": "Identify the verb in the sentence: 'The eagle soared majestically above the clouds.'",
+        "expected_answer": "soared",
+        "scoring_type": "exact_keyword"
+    },
+    {
+        "id": "lang_18",
+        "category": "language_comprehension",
+        "prompt": "Provide an antonym for the word 'dormant'.",
+        "expected_answer": "active",
+        "scoring_type": "exact_keyword"
+    },
+    {
+        "id": "lang_19",
+        "category": "language_comprehension",
+        "prompt": "Read the text: 'Saturn has prominent planetary rings composed primarily of ice particles with a smaller amount of rocky debris.' What are Saturn's rings mostly made of?",
+        "expected_answer": "ice",
+        "scoring_type": "exact_keyword"
+    },
+    {
+        "id": "lang_20",
+        "category": "language_comprehension",
+        "prompt": "What is the comparative form of the adjective 'good'?",
+        "expected_answer": "better",
+        "scoring_type": "exact_case_insensitive"
+    },
+    {
+        "id": "lang_21",
+        "category": "language_comprehension",
+        "prompt": "What is the superlative form of 'bad'?",
+        "expected_answer": "worst",
+        "scoring_type": "exact_case_insensitive"
+    },
+    {
+        "id": "lang_22",
+        "category": "language_comprehension",
+        "prompt": "Provide a synonym for the word 'lucid'.",
+        "expected_answer": "clear",
+        "scoring_type": "exact_keyword"
+    },
+    {
+        "id": "lang_23",
+        "category": "language_comprehension",
+        "prompt": "Read the text: 'The Pacific Ring of Fire is a major area in the basin of the Pacific Ocean where many earthquakes and volcanic eruptions occur.' What two geological events frequently occur there?",
+        "expected_answer": "earthquakes volcanic",
+        "scoring_type": "contains_all_keywords",
+        "keywords": [
+            "earthquake",
+            "volcan"
+        ]
+    },
+    {
+        "id": "lang_24",
+        "category": "language_comprehension",
+        "prompt": "What part of speech is 'under' in the sentence 'The ball rolled under the table'?",
+        "expected_answer": "preposition",
+        "scoring_type": "exact_case_insensitive"
+    },
+    {
+        "id": "lang_25",
+        "category": "language_comprehension",
+        "prompt": "Provide an antonym for 'cautious'.",
+        "expected_answer": "reckless",
+        "scoring_type": "exact_keyword"
+    },
+    {
+        "id": "lang_26",
+        "category": "language_comprehension",
+        "prompt": "Read the text: 'Antibiotics are medications used to treat bacterial infections; they are ineffective against viral diseases like the common cold.' Can antibiotics cure the common cold? Answer yes or no.",
+        "expected_answer": "no",
+        "scoring_type": "exact_choice"
+    },
+    {
+        "id": "lang_27",
+        "category": "language_comprehension",
+        "prompt": "Identify the direct object in: 'The chef prepared a delicious dinner for the guests.'",
+        "expected_answer": "dinner",
+        "scoring_type": "exact_keyword"
+    },
+    {
+        "id": "lang_28",
+        "category": "language_comprehension",
+        "prompt": "What is the plural form of 'child'?",
+        "expected_answer": "children",
+        "scoring_type": "exact_case_insensitive"
+    },
+    {
+        "id": "lang_29",
+        "category": "language_comprehension",
+        "prompt": "Provide a synonym for 'meticulous'.",
+        "expected_answer": "careful",
+        "scoring_type": "exact_keyword"
+    },
+    {
+        "id": "lang_30",
+        "category": "language_comprehension",
+        "prompt": "What does the Latin phrase 'et cetera' literally mean?",
+        "expected_answer": "and the rest",
+        "scoring_type": "contains_any_keyword",
+        "keywords": [
+            "and the rest",
+            "and other things",
+            "and so forth"
+        ]
+    },
+    {
+        "id": "lang_31",
+        "category": "language_comprehension",
+        "prompt": "Read the text: 'DNA holds the biological instructions that make each species unique, passed down from adult organisms to their offspring during reproduction.' What molecule holds biological instructions?",
+        "expected_answer": "DNA",
+        "scoring_type": "exact_keyword"
+    },
+    {
+        "id": "lang_32",
+        "category": "language_comprehension",
+        "prompt": "Provide an antonym for 'opaque'.",
+        "expected_answer": "transparent",
+        "scoring_type": "exact_keyword"
+    },
+    {
+        "id": "lang_33",
+        "category": "language_comprehension",
+        "prompt": "Change the active sentence to passive voice: 'The dog chased the cat.'",
+        "expected_answer": "The cat was chased by the dog.",
+        "scoring_type": "contains_all_keywords",
+        "keywords": [
+            "cat",
+            "chased",
+            "dog"
+        ]
+    },
+    {
+        "id": "lang_34",
+        "category": "language_comprehension",
+        "prompt": "What is the plural of 'knife'?",
+        "expected_answer": "knives",
+        "scoring_type": "exact_case_insensitive"
+    },
+    {
+        "id": "lang_35",
+        "category": "language_comprehension",
+        "prompt": "Identify the adjective in the sentence: 'A heavy rain fell through the night.'",
+        "expected_answer": "heavy",
+        "scoring_type": "exact_keyword"
+    },
+    {
+        "id": "lang_36",
+        "category": "language_comprehension",
+        "prompt": "Provide a synonym for 'ubiquitous'.",
+        "expected_answer": "omnipresent",
+        "scoring_type": "exact_keyword"
+    },
+    {
+        "id": "lang_37",
+        "category": "language_comprehension",
+        "prompt": "Read the text: 'The Wright brothers made the first controlled sustained flight of a powered heavier-than-air aircraft at Kitty Hawk in 1903.' In what location was the flight conducted?",
+        "expected_answer": "Kitty Hawk",
+        "scoring_type": "exact_keyword"
+    },
+    {
+        "id": "lang_38",
+        "category": "language_comprehension",
+        "prompt": "What is the opposite of 'vague'?",
+        "expected_answer": "clear",
+        "scoring_type": "exact_keyword"
+    },
+    {
+        "id": "lang_39",
+        "category": "language_comprehension",
+        "prompt": "Provide the noun form of the verb 'decide'.",
+        "expected_answer": "decision",
+        "scoring_type": "exact_case_insensitive"
+    },
+    {
+        "id": "lang_40",
+        "category": "language_comprehension",
+        "prompt": "Read the text: 'The ozone layer in the Earth's stratosphere absorbs most of the Sun's ultraviolet radiation.' What atmospheric layer contains the ozone layer?",
+        "expected_answer": "stratosphere",
+        "scoring_type": "exact_keyword"
+    }
+]

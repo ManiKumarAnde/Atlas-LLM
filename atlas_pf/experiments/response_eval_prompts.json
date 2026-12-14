@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "category": "general_explanation",
+    "prompt": "Explain what a Transformer model is in simple terms."
+  },
+  {
+    "id": 2,
+    "category": "general_explanation",
+    "prompt": "What is the purpose of attention in a Transformer?"
+  },
+  {
+    "id": 3,
+    "category": "general_explanation",
+    "prompt": "Explain the difference between training and inference in a language model."
+  },
+  {
+    "id": 4,
+    "category": "general_explanation",
+    "prompt": "What is an embedding in a neural network?"
+  },
+  {
+    "id": 5,
+    "category": "machine_learning",
+    "prompt": "What is overfitting and how can it be reduced?"
+  },
+  {
+    "id": 6,
+    "category": "machine_learning",
+    "prompt": "Explain the difference between supervised and unsupervised learning."
+  },
+  {
+    "id": 7,
+    "category": "machine_learning",
+    "prompt": "What is gradient descent and why is it used?"
+  },
+  {
+    "id": 8,
+    "category": "machine_learning",
+    "prompt": "Explain the purpose of a loss function."
+  },
+  {
+    "id": 9,
+    "category": "transformer_technical",
+    "prompt": "What is the role of the MLP or FFN inside a Transformer block?"
+  },
+  {
+    "id": 10,
+    "category": "transformer_technical",
+    "prompt": "What is GQA and why can it reduce attention memory?"
+  },
+  {
+    "id": 11,
+    "category": "transformer_technical",
+    "prompt": "What is the purpose of RMSNorm?"
+  },
+  {
+    "id": 12,
+    "category": "transformer_technical",
+    "prompt": "What is the purpose of the SwiGLU activation?"
+  },
+  {
+    "id": 13,
+    "category": "programming",
+    "prompt": "Write Python code to reverse a string."
+  },
+  {
+    "id": 14,
+    "category": "programming",
+    "prompt": "Write Python code to find the largest number in a list."
+  },
+  {
+    "id": 15,
+    "category": "programming",
+    "prompt": "Write a Python function to check whether a number is prime."
+  },
+  {
+    "id": 16,
+    "category": "programming",
+    "prompt": "Write Python code to reverse a singly linked list."
+  },
+  {
+    "id": 17,
+    "category": "reasoning",
+    "prompt": "If a model processes 100 tokens per second, how many tokens can it process in 30 seconds?"
+  },
+  {
+    "id": 18,
+    "category": "reasoning",
+    "prompt": "A Transformer has 4 layers and each layer contains an attention block and an MLP block. How many MLP blocks are there?"
+  },
+  {
+    "id": 19,
+    "category": "reasoning",
+    "prompt": "If an architecture reduces its MLP parameters from 3.15 million to 0.79 million, approximately what percentage reduction is achieved?"
+  },
+  {
+    "id": 20,
+    "category": "reasoning",
+    "prompt": "Explain why fewer parameters do not necessarily mean faster inference."
+  }
+]

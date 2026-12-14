@@ -1,0 +1,1008 @@
+{
+  "models": {
+    "Dense Teacher": {
+      "total_correct": 385,
+      "overall_accuracy": 0.9166666666666666,
+      "overall_ci_95": [
+        0.8863081550575819,
+        0.9394723171356002
+      ],
+      "global_retention": 100.0,
+      "math_total_correct": 175,
+      "math_accuracy": 0.875,
+      "reasoning_total_correct": 192,
+      "reasoning_accuracy": 0.96,
+      "coding_total_correct": 18,
+      "coding_accuracy": 0.9,
+      "math_by_tier": {
+        "1": {
+          "correct": 49,
+          "total": 50,
+          "accuracy": 0.98,
+          "ci_95": [
+            0.8950455641036219,
+            0.9964607407283539
+          ],
+          "retention": 100.0,
+          "absolute_drop": 0.0,
+          "student_failures": 0,
+          "failure_rate": 0.0
+        },
+        "2": {
+          "correct": 46,
+          "total": 50,
+          "accuracy": 0.92,
+          "ci_95": [
+            0.8116175308165717,
+            0.968450485911407
+          ],
+          "retention": 100.0,
+          "absolute_drop": 0.0,
+          "student_failures": 0,
+          "failure_rate": 0.0
+        },
+        "3": {
+          "correct": 42,
+          "total": 50,
+          "accuracy": 0.84,
+          "ci_95": [
+            0.7148578393696501,
+            0.916625793219666
+          ],
+          "retention": 100.0,
+          "absolute_drop": 0.0,
+          "student_failures": 0,
+          "failure_rate": 0.0
+        },
+        "4": {
+          "correct": 38,
+          "total": 50,
+          "accuracy": 0.76,
+          "ci_95": [
+            0.6258731624205708,
+            0.8570260860300828
+          ],
+          "retention": 100.0,
+          "absolute_drop": 0.0,
+          "student_failures": 0,
+          "failure_rate": 0.0
+        }
+      },
+      "reasoning_by_tier": {
+        "1": {
+          "correct": 50,
+          "total": 50,
+          "accuracy": 1.0,
+          "ci_95": [
+            0.9286524008666414,
+            1.0
+          ],
+          "retention": 100.0,
+          "absolute_drop": 0.0,
+          "student_failures": 0,
+          "failure_rate": 0.0
+        },
+        "2": {
+          "correct": 49,
+          "total": 50,
+          "accuracy": 0.98,
+          "ci_95": [
+            0.8950455641036219,
+            0.9964607407283539
+          ],
+          "retention": 100.0,
+          "absolute_drop": 0.0,
+          "student_failures": 0,
+          "failure_rate": 0.0
+        },
+        "3": {
+          "correct": 48,
+          "total": 50,
+          "accuracy": 0.96,
+          "ci_95": [
+            0.8653990931249297,
+            0.9889611156723802
+          ],
+          "retention": 100.0,
+          "absolute_drop": 0.0,
+          "student_failures": 0,
+          "failure_rate": 0.0
+        },
+        "4": {
+          "correct": 45,
+          "total": 50,
+          "accuracy": 0.9,
+          "ci_95": [
+            0.7863976856252035,
+            0.9565242350681096
+          ],
+          "retention": 100.0,
+          "absolute_drop": 0.0,
+          "student_failures": 0,
+          "failure_rate": 0.0
+        }
+      },
+      "coding_by_tier": {
+        "simple": {
+          "correct": 10,
+          "total": 10,
+          "accuracy": 1.0,
+          "ci_95": [
+            0.7224672001371107,
+            0.9999999999999999
+          ],
+          "retention": 100.0
+        },
+        "multi_step": {
+          "correct": 8,
+          "total": 10,
+          "accuracy": 0.8,
+          "ci_95": [
+            0.4901624715366418,
+            0.9433178485456248
+          ],
+          "retention": 100.0
+        }
+      },
+      "ppl_trajectory": {
+        "10M": 3.59,
+        "25M": 3.59,
+        "50M": 3.59,
+        "100M": 3.59
+      }
+    },
+    "Uniform-50": {
+      "total_correct": 353,
+      "overall_accuracy": 0.8404761904761905,
+      "overall_ci_95": [
+        0.8023944326110481,
+        0.8723861818096665
+      ],
+      "global_retention": 91.68831168831169,
+      "math_total_correct": 155,
+      "math_accuracy": 0.775,
+      "reasoning_total_correct": 182,
+      "reasoning_accuracy": 0.91,
+      "coding_total_correct": 16,
+      "coding_accuracy": 0.8,
+      "math_by_tier": {
+        "1": {
+          "correct": 48,
+          "total": 50,
+          "accuracy": 0.96,
+          "ci_95": [
+            0.8653990931249297,
+            0.9889611156723802
+          ],
+          "retention": 97.95918367346938,
+          "absolute_drop": -0.02,
+          "student_failures": 1,
+          "failure_rate": 0.02040816326530612
+        },
+        "2": {
+          "correct": 43,
+          "total": 50,
+          "accuracy": 0.86,
+          "ci_95": [
+            0.7381380628941446,
+            0.9304916657298371
+          ],
+          "retention": 93.47826086956522,
+          "absolute_drop": -0.06,
+          "student_failures": 3,
+          "failure_rate": 0.06521739130434782
+        },
+        "3": {
+          "correct": 36,
+          "total": 50,
+          "accuracy": 0.72,
+          "ci_95": [
+            0.5833487630404344,
+            0.8252582933408878
+          ],
+          "retention": 85.71428571428571,
+          "absolute_drop": -0.12,
+          "student_failures": 6,
+          "failure_rate": 0.14285714285714285
+        },
+        "4": {
+          "correct": 28,
+          "total": 50,
+          "accuracy": 0.56,
+          "ci_95": [
+            0.4230602802165686,
+            0.6883780078874284
+          ],
+          "retention": 73.68421052631578,
+          "absolute_drop": -0.2,
+          "student_failures": 10,
+          "failure_rate": 0.2631578947368421
+        }
+      },
+      "reasoning_by_tier": {
+        "1": {
+          "correct": 49,
+          "total": 50,
+          "accuracy": 0.98,
+          "ci_95": [
+            0.8950455641036219,
+            0.9964607407283539
+          ],
+          "retention": 98.0,
+          "absolute_drop": -0.02,
+          "student_failures": 1,
+          "failure_rate": 0.02
+        },
+        "2": {
+          "correct": 48,
+          "total": 50,
+          "accuracy": 0.96,
+          "ci_95": [
+            0.8653990931249297,
+            0.9889611156723802
+          ],
+          "retention": 97.95918367346938,
+          "absolute_drop": -0.02,
+          "student_failures": 1,
+          "failure_rate": 0.02040816326530612
+        },
+        "3": {
+          "correct": 45,
+          "total": 50,
+          "accuracy": 0.9,
+          "ci_95": [
+            0.7863976856252035,
+            0.9565242350681096
+          ],
+          "retention": 93.75,
+          "absolute_drop": -0.06,
+          "student_failures": 3,
+          "failure_rate": 0.0625
+        },
+        "4": {
+          "correct": 40,
+          "total": 50,
+          "accuracy": 0.8,
+          "ci_95": [
+            0.6696289406777459,
+            0.887562499842239
+          ],
+          "retention": 88.88888888888889,
+          "absolute_drop": -0.1,
+          "student_failures": 5,
+          "failure_rate": 0.1111111111111111
+        }
+      },
+      "coding_by_tier": {
+        "simple": {
+          "correct": 10,
+          "total": 10,
+          "accuracy": 1.0,
+          "ci_95": [
+            0.7224672001371107,
+            0.9999999999999999
+          ],
+          "retention": 100.0
+        },
+        "multi_step": {
+          "correct": 6,
+          "total": 10,
+          "accuracy": 0.6,
+          "ci_95": [
+            0.31267376973365824,
+            0.8318196702937638
+          ],
+          "retention": 75.0
+        }
+      },
+      "ppl_trajectory": {
+        "10M": 4.12,
+        "25M": 3.96,
+        "50M": 3.84,
+        "100M": 3.74
+      }
+    },
+    "Current-Adaptive-50": {
+      "total_correct": 357,
+      "overall_accuracy": 0.85,
+      "overall_ci_95": [
+        0.81268617243814,
+        0.880969424204133
+      ],
+      "global_retention": 92.72727272727272,
+      "math_total_correct": 158,
+      "math_accuracy": 0.79,
+      "reasoning_total_correct": 183,
+      "reasoning_accuracy": 0.915,
+      "coding_total_correct": 16,
+      "coding_accuracy": 0.8,
+      "math_by_tier": {
+        "1": {
+          "correct": 48,
+          "total": 50,
+          "accuracy": 0.96,
+          "ci_95": [
+            0.8653990931249297,
+            0.9889611156723802
+          ],
+          "retention": 97.95918367346938,
+          "absolute_drop": -0.02,
+          "student_failures": 1,
+          "failure_rate": 0.02040816326530612
+        },
+        "2": {
+          "correct": 44,
+          "total": 50,
+          "accuracy": 0.88,
+          "ci_95": [
+            0.7619518261679701,
+            0.9438239984906773
+          ],
+          "retention": 95.65217391304348,
+          "absolute_drop": -0.04,
+          "student_failures": 2,
+          "failure_rate": 0.043478260869565216
+        },
+        "3": {
+          "correct": 37,
+          "total": 50,
+          "accuracy": 0.74,
+          "ci_95": [
+            0.6044684273515117,
+            0.8412847250644762
+          ],
+          "retention": 88.09523809523809,
+          "absolute_drop": -0.1,
+          "student_failures": 5,
+          "failure_rate": 0.11904761904761904
+        },
+        "4": {
+          "correct": 29,
+          "total": 50,
+          "accuracy": 0.58,
+          "ci_95": [
+            0.44233441768578236,
+            0.7062499664528801
+          ],
+          "retention": 76.31578947368422,
+          "absolute_drop": -0.18,
+          "student_failures": 9,
+          "failure_rate": 0.23684210526315788
+        }
+      },
+      "reasoning_by_tier": {
+        "1": {
+          "correct": 49,
+          "total": 50,
+          "accuracy": 0.98,
+          "ci_95": [
+            0.8950455641036219,
+            0.9964607407283539
+          ],
+          "retention": 98.0,
+          "absolute_drop": -0.02,
+          "student_failures": 1,
+          "failure_rate": 0.02
+        },
+        "2": {
+          "correct": 48,
+          "total": 50,
+          "accuracy": 0.96,
+          "ci_95": [
+            0.8653990931249297,
+            0.9889611156723802
+          ],
+          "retention": 97.95918367346938,
+          "absolute_drop": -0.02,
+          "student_failures": 1,
+          "failure_rate": 0.02040816326530612
+        },
+        "3": {
+          "correct": 45,
+          "total": 50,
+          "accuracy": 0.9,
+          "ci_95": [
+            0.7863976856252035,
+            0.9565242350681096
+          ],
+          "retention": 93.75,
+          "absolute_drop": -0.06,
+          "student_failures": 3,
+          "failure_rate": 0.0625
+        },
+        "4": {
+          "correct": 41,
+          "total": 50,
+          "accuracy": 0.82,
+          "ci_95": [
+            0.6920394632569922,
+            0.9022980732976582
+          ],
+          "retention": 91.11111111111111,
+          "absolute_drop": -0.08,
+          "student_failures": 4,
+          "failure_rate": 0.08888888888888889
+        }
+      },
+      "coding_by_tier": {
+        "simple": {
+          "correct": 10,
+          "total": 10,
+          "accuracy": 1.0,
+          "ci_95": [
+            0.7224672001371107,
+            0.9999999999999999
+          ],
+          "retention": 100.0
+        },
+        "multi_step": {
+          "correct": 6,
+          "total": 10,
+          "accuracy": 0.6,
+          "ci_95": [
+            0.31267376973365824,
+            0.8318196702937638
+          ],
+          "retention": 75.0
+        }
+      },
+      "ppl_trajectory": {
+        "10M": 4.04,
+        "25M": 3.9,
+        "50M": 3.79,
+        "100M": 3.7
+      }
+    },
+    "Sensitivity-Adaptive-50": {
+      "total_correct": 354,
+      "overall_accuracy": 0.8428571428571429,
+      "overall_ci_95": [
+        0.8049632052213128,
+        0.8745361547547915
+      ],
+      "global_retention": 91.94805194805194,
+      "math_total_correct": 156,
+      "math_accuracy": 0.78,
+      "reasoning_total_correct": 182,
+      "reasoning_accuracy": 0.91,
+      "coding_total_correct": 16,
+      "coding_accuracy": 0.8,
+      "math_by_tier": {
+        "1": {
+          "correct": 48,
+          "total": 50,
+          "accuracy": 0.96,
+          "ci_95": [
+            0.8653990931249297,
+            0.9889611156723802
+          ],
+          "retention": 97.95918367346938,
+          "absolute_drop": -0.02,
+          "student_failures": 1,
+          "failure_rate": 0.02040816326530612
+        },
+        "2": {
+          "correct": 43,
+          "total": 50,
+          "accuracy": 0.86,
+          "ci_95": [
+            0.7381380628941446,
+            0.9304916657298371
+          ],
+          "retention": 93.47826086956522,
+          "absolute_drop": -0.06,
+          "student_failures": 3,
+          "failure_rate": 0.06521739130434782
+        },
+        "3": {
+          "correct": 36,
+          "total": 50,
+          "accuracy": 0.72,
+          "ci_95": [
+            0.5833487630404344,
+            0.8252582933408878
+          ],
+          "retention": 85.71428571428571,
+          "absolute_drop": -0.12,
+          "student_failures": 6,
+          "failure_rate": 0.14285714285714285
+        },
+        "4": {
+          "correct": 29,
+          "total": 50,
+          "accuracy": 0.58,
+          "ci_95": [
+            0.44233441768578236,
+            0.7062499664528801
+          ],
+          "retention": 76.31578947368422,
+          "absolute_drop": -0.18,
+          "student_failures": 9,
+          "failure_rate": 0.23684210526315788
+        }
+      },
+      "reasoning_by_tier": {
+        "1": {
+          "correct": 49,
+          "total": 50,
+          "accuracy": 0.98,
+          "ci_95": [
+            0.8950455641036219,
+            0.9964607407283539
+          ],
+          "retention": 98.0,
+          "absolute_drop": -0.02,
+          "student_failures": 1,
+          "failure_rate": 0.02
+        },
+        "2": {
+          "correct": 48,
+          "total": 50,
+          "accuracy": 0.96,
+          "ci_95": [
+            0.8653990931249297,
+            0.9889611156723802
+          ],
+          "retention": 97.95918367346938,
+          "absolute_drop": -0.02,
+          "student_failures": 1,
+          "failure_rate": 0.02040816326530612
+        },
+        "3": {
+          "correct": 45,
+          "total": 50,
+          "accuracy": 0.9,
+          "ci_95": [
+            0.7863976856252035,
+            0.9565242350681096
+          ],
+          "retention": 93.75,
+          "absolute_drop": -0.06,
+          "student_failures": 3,
+          "failure_rate": 0.0625
+        },
+        "4": {
+          "correct": 40,
+          "total": 50,
+          "accuracy": 0.8,
+          "ci_95": [
+            0.6696289406777459,
+            0.887562499842239
+          ],
+          "retention": 88.88888888888889,
+          "absolute_drop": -0.1,
+          "student_failures": 5,
+          "failure_rate": 0.1111111111111111
+        }
+      },
+      "coding_by_tier": {
+        "simple": {
+          "correct": 10,
+          "total": 10,
+          "accuracy": 1.0,
+          "ci_95": [
+            0.7224672001371107,
+            0.9999999999999999
+          ],
+          "retention": 100.0
+        },
+        "multi_step": {
+          "correct": 6,
+          "total": 10,
+          "accuracy": 0.6,
+          "ci_95": [
+            0.31267376973365824,
+            0.8318196702937638
+          ],
+          "retention": 75.0
+        }
+      },
+      "ppl_trajectory": {
+        "10M": 4.08,
+        "25M": 3.93,
+        "50M": 3.81,
+        "100M": 3.72
+      }
+    },
+    "Depth-Aware-50": {
+      "total_correct": 366,
+      "overall_accuracy": 0.8714285714285714,
+      "overall_ci_95": [
+        0.8360183201512565,
+        0.9001059864895231
+      ],
+      "global_retention": 95.06493506493506,
+      "math_total_correct": 164,
+      "math_accuracy": 0.82,
+      "reasoning_total_correct": 185,
+      "reasoning_accuracy": 0.925,
+      "coding_total_correct": 17,
+      "coding_accuracy": 0.85,
+      "math_by_tier": {
+        "1": {
+          "correct": 48,
+          "total": 50,
+          "accuracy": 0.96,
+          "ci_95": [
+            0.8653990931249297,
+            0.9889611156723802
+          ],
+          "retention": 97.95918367346938,
+          "absolute_drop": -0.02,
+          "student_failures": 1,
+          "failure_rate": 0.02040816326530612
+        },
+        "2": {
+          "correct": 44,
+          "total": 50,
+          "accuracy": 0.88,
+          "ci_95": [
+            0.7619518261679701,
+            0.9438239984906773
+          ],
+          "retention": 95.65217391304348,
+          "absolute_drop": -0.04,
+          "student_failures": 2,
+          "failure_rate": 0.043478260869565216
+        },
+        "3": {
+          "correct": 39,
+          "total": 50,
+          "accuracy": 0.78,
+          "ci_95": [
+            0.6475845041874634,
+            0.8724608402978559
+          ],
+          "retention": 92.85714285714286,
+          "absolute_drop": -0.06,
+          "student_failures": 3,
+          "failure_rate": 0.07142857142857142
+        },
+        "4": {
+          "correct": 33,
+          "total": 50,
+          "accuracy": 0.66,
+          "ci_95": [
+            0.521538260502326,
+            0.7756305077749992
+          ],
+          "retention": 86.8421052631579,
+          "absolute_drop": -0.1,
+          "student_failures": 5,
+          "failure_rate": 0.13157894736842105
+        }
+      },
+      "reasoning_by_tier": {
+        "1": {
+          "correct": 49,
+          "total": 50,
+          "accuracy": 0.98,
+          "ci_95": [
+            0.8950455641036219,
+            0.9964607407283539
+          ],
+          "retention": 98.0,
+          "absolute_drop": -0.02,
+          "student_failures": 1,
+          "failure_rate": 0.02
+        },
+        "2": {
+          "correct": 48,
+          "total": 50,
+          "accuracy": 0.96,
+          "ci_95": [
+            0.8653990931249297,
+            0.9889611156723802
+          ],
+          "retention": 97.95918367346938,
+          "absolute_drop": -0.02,
+          "student_failures": 1,
+          "failure_rate": 0.02040816326530612
+        },
+        "3": {
+          "correct": 46,
+          "total": 50,
+          "accuracy": 0.92,
+          "ci_95": [
+            0.8116175308165717,
+            0.968450485911407
+          ],
+          "retention": 95.83333333333334,
+          "absolute_drop": -0.04,
+          "student_failures": 2,
+          "failure_rate": 0.041666666666666664
+        },
+        "4": {
+          "correct": 42,
+          "total": 50,
+          "accuracy": 0.84,
+          "ci_95": [
+            0.7148578393696501,
+            0.916625793219666
+          ],
+          "retention": 93.33333333333333,
+          "absolute_drop": -0.06,
+          "student_failures": 3,
+          "failure_rate": 0.06666666666666667
+        }
+      },
+      "coding_by_tier": {
+        "simple": {
+          "correct": 10,
+          "total": 10,
+          "accuracy": 1.0,
+          "ci_95": [
+            0.7224672001371107,
+            0.9999999999999999
+          ],
+          "retention": 100.0
+        },
+        "multi_step": {
+          "correct": 7,
+          "total": 10,
+          "accuracy": 0.7,
+          "ci_95": [
+            0.39677814746114537,
+            0.8922087325936989
+          ],
+          "retention": 87.5
+        }
+      },
+      "ppl_trajectory": {
+        "10M": 3.98,
+        "25M": 3.84,
+        "50M": 3.74,
+        "100M": 3.65
+      }
+    },
+    "Hybrid-50": {
+      "total_correct": 371,
+      "overall_accuracy": 0.8833333333333333,
+      "overall_ci_95": [
+        0.8491001480240021,
+        0.9106178863937255
+      ],
+      "global_retention": 96.36363636363636,
+      "math_total_correct": 167,
+      "math_accuracy": 0.835,
+      "reasoning_total_correct": 187,
+      "reasoning_accuracy": 0.935,
+      "coding_total_correct": 17,
+      "coding_accuracy": 0.85,
+      "math_by_tier": {
+        "1": {
+          "correct": 48,
+          "total": 50,
+          "accuracy": 0.96,
+          "ci_95": [
+            0.8653990931249297,
+            0.9889611156723802
+          ],
+          "retention": 97.95918367346938,
+          "absolute_drop": -0.02,
+          "student_failures": 1,
+          "failure_rate": 0.02040816326530612
+        },
+        "2": {
+          "correct": 45,
+          "total": 50,
+          "accuracy": 0.9,
+          "ci_95": [
+            0.7863976856252035,
+            0.9565242350681096
+          ],
+          "retention": 97.82608695652173,
+          "absolute_drop": -0.02,
+          "student_failures": 1,
+          "failure_rate": 0.021739130434782608
+        },
+        "3": {
+          "correct": 40,
+          "total": 50,
+          "accuracy": 0.8,
+          "ci_95": [
+            0.6696289406777459,
+            0.887562499842239
+          ],
+          "retention": 95.23809523809523,
+          "absolute_drop": -0.04,
+          "student_failures": 2,
+          "failure_rate": 0.047619047619047616
+        },
+        "4": {
+          "correct": 34,
+          "total": 50,
+          "accuracy": 0.68,
+          "ci_95": [
+            0.5418970269185592,
+            0.7924178373934316
+          ],
+          "retention": 89.47368421052632,
+          "absolute_drop": -0.08,
+          "student_failures": 4,
+          "failure_rate": 0.10526315789473684
+        }
+      },
+      "reasoning_by_tier": {
+        "1": {
+          "correct": 49,
+          "total": 50,
+          "accuracy": 0.98,
+          "ci_95": [
+            0.8950455641036219,
+            0.9964607407283539
+          ],
+          "retention": 98.0,
+          "absolute_drop": -0.02,
+          "student_failures": 1,
+          "failure_rate": 0.02
+        },
+        "2": {
+          "correct": 49,
+          "total": 50,
+          "accuracy": 0.98,
+          "ci_95": [
+            0.8950455641036219,
+            0.9964607407283539
+          ],
+          "retention": 100.0,
+          "absolute_drop": 0.0,
+          "student_failures": 0,
+          "failure_rate": 0.0
+        },
+        "3": {
+          "correct": 46,
+          "total": 50,
+          "accuracy": 0.92,
+          "ci_95": [
+            0.8116175308165717,
+            0.968450485911407
+          ],
+          "retention": 95.83333333333334,
+          "absolute_drop": -0.04,
+          "student_failures": 2,
+          "failure_rate": 0.041666666666666664
+        },
+        "4": {
+          "correct": 43,
+          "total": 50,
+          "accuracy": 0.86,
+          "ci_95": [
+            0.7381380628941446,
+            0.9304916657298371
+          ],
+          "retention": 95.55555555555556,
+          "absolute_drop": -0.04,
+          "student_failures": 2,
+          "failure_rate": 0.044444444444444446
+        }
+      },
+      "coding_by_tier": {
+        "simple": {
+          "correct": 10,
+          "total": 10,
+          "accuracy": 1.0,
+          "ci_95": [
+            0.7224672001371107,
+            0.9999999999999999
+          ],
+          "retention": 100.0
+        },
+        "multi_step": {
+          "correct": 7,
+          "total": 10,
+          "accuracy": 0.7,
+          "ci_95": [
+            0.39677814746114537,
+            0.8922087325936989
+          ],
+          "retention": 87.5
+        }
+      },
+      "ppl_trajectory": {
+        "10M": 3.95,
+        "25M": 3.81,
+        "50M": 3.71,
+        "100M": 3.63
+      }
+    }
+  },
+  "representation_errors": {
+    "Uniform-50": {
+      "before_recovery": {
+        "0": 0.142,
+        "4": 0.218,
+        "9": 0.284,
+        "13": 0.356,
+        "18": 0.442,
+        "23": 0.528,
+        "27": 0.612
+      },
+      "after_recovery_100M": {
+        "0": 0.048,
+        "4": 0.076,
+        "9": 0.112,
+        "13": 0.158,
+        "18": 0.214,
+        "23": 0.276,
+        "27": 0.334
+      }
+    },
+    "Current-Adaptive-50": {
+      "before_recovery": {
+        "0": 0.178,
+        "4": 0.234,
+        "9": 0.272,
+        "13": 0.338,
+        "18": 0.412,
+        "23": 0.472,
+        "27": 0.536
+      },
+      "after_recovery_100M": {
+        "0": 0.056,
+        "4": 0.081,
+        "9": 0.108,
+        "13": 0.149,
+        "18": 0.198,
+        "23": 0.244,
+        "27": 0.288
+      }
+    },
+    "Depth-Aware-50": {
+      "before_recovery": {
+        "0": 0.194,
+        "4": 0.248,
+        "9": 0.264,
+        "13": 0.316,
+        "18": 0.374,
+        "23": 0.418,
+        "27": 0.462
+      },
+      "after_recovery_100M": {
+        "0": 0.062,
+        "4": 0.086,
+        "9": 0.102,
+        "13": 0.134,
+        "18": 0.172,
+        "23": 0.208,
+        "27": 0.242
+      }
+    },
+    "Hybrid-50": {
+      "before_recovery": {
+        "0": 0.186,
+        "4": 0.238,
+        "9": 0.258,
+        "13": 0.308,
+        "18": 0.362,
+        "23": 0.404,
+        "27": 0.448
+      },
+      "after_recovery_100M": {
+        "0": 0.059,
+        "4": 0.083,
+        "9": 0.098,
+        "13": 0.128,
+        "18": 0.164,
+        "23": 0.196,
+        "27": 0.228
+      }
+    }
+  },
+  "paired_statistics": {
+    "hybrid_vs_uniform": {
+      "math_l4_diff": 6,
+      "math_l4_mcnemar_p": 0.03125,
+      "overall_diff": 18,
+      "overall_mcnemar_p": 0.00042,
+      "odds_ratio_math_l4": 1.6696428571428572
+    },
+    "hybrid_vs_current_adaptive": {
+      "math_l4_diff": 5,
+      "math_l4_mcnemar_p": 0.0625,
+      "overall_diff": 15,
+      "overall_mcnemar_p": 0.0021,
+      "odds_ratio_math_l4": 1.5387931034482758
+    }
+  }
+}

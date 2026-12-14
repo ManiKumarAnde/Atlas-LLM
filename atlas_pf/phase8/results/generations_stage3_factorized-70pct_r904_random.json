@@ -1,0 +1,137 @@
+[
+    {
+        "prompt_id": "gen_01",
+        "category": "general_knowledge",
+        "prompt": "What is the capital of France and what river flows through it?",
+        "response": ";};\n ============================================================================\n ******************************************************************************",
+        "generated_tokens": 3,
+        "latency_seconds": 3.3123,
+        "tokens_per_second": 0.91
+    },
+    {
+        "prompt_id": "gen_02",
+        "category": "general_knowledge",
+        "prompt": "What element has the chemical symbol 'Au' on the periodic table?",
+        "response": ".BASELINE)initusercontent",
+        "generated_tokens": 3,
+        "latency_seconds": 3.3036,
+        "tokens_per_second": 0.91
+    },
+    {
+        "prompt_id": "gen_03",
+        "category": "general_knowledge",
+        "prompt": "Who proposed the general theory of relativity in 1915?",
+        "response": ";};\n ============================================================================\n\u00f6z",
+        "generated_tokens": 3,
+        "latency_seconds": 3.33,
+        "tokens_per_second": 0.9
+    },
+    {
+        "prompt_id": "logic_01",
+        "category": "logical_reasoning",
+        "prompt": "All mammals are warm-blooded. All dogs are mammals. Are all dogs warm-blooded? Answer 'Yes' or 'No'.",
+        "response": ";};\n <?=$__);",
+        "generated_tokens": 3,
+        "latency_seconds": 4.0391,
+        "tokens_per_second": 0.74
+    },
+    {
+        "prompt_id": "logic_02",
+        "category": "logical_reasoning",
+        "prompt": "If it rains, the grass gets wet. The grass is dry. Did it rain? Answer 'No' or 'Yes'.",
+        "response": ".BASELINE.Help \u0130l",
+        "generated_tokens": 3,
+        "latency_seconds": 4.0926,
+        "tokens_per_second": 0.73
+    },
+    {
+        "prompt_id": "logic_03",
+        "category": "logical_reasoning",
+        "prompt": "A is taller than B. B is taller than C. Is C taller than A? Answer 'Yes' or 'No'.",
+        "response": ";};\n\u5c0f\u5eb7\u793e\u4f1a','');",
+        "generated_tokens": 3,
+        "latency_seconds": 4.1399,
+        "tokens_per_second": 0.72
+    },
+    {
+        "prompt_id": "math_01",
+        "category": "mathematics",
+        "prompt": "Calculate: 45 + 57 = ?",
+        "response": ";};\n ============================================================================\n\u56ed",
+        "generated_tokens": 3,
+        "latency_seconds": 3.0694,
+        "tokens_per_second": 0.98
+    },
+    {
+        "prompt_id": "math_02",
+        "category": "mathematics",
+        "prompt": "Calculate: 144 / 12 = ?",
+        "response": ";};\n ============================================================================\n\u56ed",
+        "generated_tokens": 3,
+        "latency_seconds": 3.1152,
+        "tokens_per_second": 0.96
+    },
+    {
+        "prompt_id": "math_03",
+        "category": "mathematics",
+        "prompt": "Calculate: 15 * 14 = ?",
+        "response": ".BASELINEponsored[strlen",
+        "generated_tokens": 3,
+        "latency_seconds": 3.0675,
+        "tokens_per_second": 0.98
+    },
+    {
+        "prompt_id": "py_01",
+        "category": "python",
+        "prompt": "Write a Python function `is_even(n)` that returns True if n is even, False otherwise.",
+        "response": ".BASELINE)initfal",
+        "generated_tokens": 3,
+        "latency_seconds": 3.5988,
+        "tokens_per_second": 0.83
+    },
+    {
+        "prompt_id": "py_02",
+        "category": "python",
+        "prompt": "Write a Python function `add(a, b)` that returns their sum.",
+        "response": ".BASELINE\"\":(DBG",
+        "generated_tokens": 3,
+        "latency_seconds": 3.319,
+        "tokens_per_second": 0.9
+    },
+    {
+        "prompt_id": "py_03",
+        "category": "python",
+        "prompt": "Write a Python function `reverse_str(s)` that returns the reversed string.",
+        "response": ".BASELINE\u79c3\u1f08",
+        "generated_tokens": 3,
+        "latency_seconds": 3.3081,
+        "tokens_per_second": 0.91
+    },
+    {
+        "prompt_id": "inst_01",
+        "category": "instruction_following",
+        "prompt": "Reply with exactly one word: 'CONFIRMED'. Do not add any punctuation or other words.",
+        "response": ".BASELINE.Help\u0437\u043d\u0430\u043d\u0438\u044f",
+        "generated_tokens": 3,
+        "latency_seconds": 3.4737,
+        "tokens_per_second": 0.86
+    },
+    {
+        "prompt_id": "inst_02",
+        "category": "instruction_following",
+        "prompt": "List exactly 3 colors in a comma-separated format without spaces (e.g. red,blue,green).",
+        "response": ".BASELINE.Are @}",
+        "generated_tokens": 3,
+        "latency_seconds": 3.7506,
+        "tokens_per_second": 0.8
+    },
+    {
+        "prompt_id": "inst_03",
+        "category": "instruction_following",
+        "prompt": "Output the number 42 in JSON format: {\"value\": 42}. Output ONLY valid JSON.",
+        "response": ".BASELINE\u5bb6 or",
+        "generated_tokens": 3,
+        "latency_seconds": 3.7169,
+        "tokens_per_second": 0.81
+    }
+]

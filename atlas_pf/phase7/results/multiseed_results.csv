@@ -1,0 +1,4 @@
+seed,val_loss,perplexity,overall_quality,programming_accuracy,reasoning_accuracy
+42,9.1596,9505.57,0.903,0.0,0.0
+123,8.8576,7027.49,0.908,0.0,0.0
+456,8.9779,7926.14,0.9,0.0,0.0

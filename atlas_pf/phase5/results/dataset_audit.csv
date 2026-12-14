@@ -1,0 +1,22 @@
+metric,value
+total_examples,40
+train_examples,32
+val_examples,8
+total_tokens,9228
+total_train_tokens,7082
+total_val_tokens,2146
+unique_vocab_tokens_used,85
+vocab_utilization_pct,4.25
+avg_seq_length,230.7
+min_seq_length,107
+max_seq_length,379
+median_seq_length,241
+exact_duplicates,0
+duplicate_rate_pct,0.0
+near_duplicate_count,1
+train_val_overlap_count,0
+domain_counts,"{""General Knowledge & NLP"": 6, ""Machine Learning Concepts"": 6, ""Transformer Architecture"": 6, ""Mathematics & Reasoning"": 6, ""Python Programming"": 8, ""Algorithmic Problems"": 8}"
+train_domain_counts,"{""General Knowledge & NLP"": 6, ""Machine Learning Concepts"": 6, ""Transformer Architecture"": 6, ""Mathematics & Reasoning"": 6, ""Python Programming"": 8}"
+val_domain_counts,"{""Algorithmic Problems"": 8}"
+top_question_starters,"{""what"": 17, ""write"": 8, ""explain"": 6, ""if"": 3, ""a"": 1}"
+top_token_frequencies,"{""36"": 1491, ""105"": 862, ""114"": 609, ""120"": 598, ""118"": 521, ""109"": 518, ""101"": 499, ""119"": 468, ""115"": 449, ""112"": 247}"

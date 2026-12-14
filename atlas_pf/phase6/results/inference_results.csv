@@ -1,0 +1,13 @@
+scale,mlp_type,mlp_label,total_parameters,memory_mb,tokens_per_sec,latency_ms_per_token
+Small,dense_swiglu,Dense SwiGLU,5024000,19.17,136.98,7.301
+Small,lowrank_gated,Reduced-Width,3057920,11.67,169.75,5.891
+Small,factorized_gated,Factorized,2369792,9.04,148.41,6.738
+Medium,dense_swiglu,Dense SwiGLU,33645056,128.35,35.18,28.422
+Medium,lowrank_gated,Reduced-Width,17916416,68.35,94.78,10.55
+Medium,factorized_gated,Factorized,12411392,47.35,25.07,39.884
+Large,dense_swiglu,Dense SwiGLU,107096832,408.54,23.13,43.226
+Large,lowrank_gated,Reduced-Width,54012672,206.04,19.37,51.619
+Large,factorized_gated,Factorized,35433216,135.17,14.66,68.195
+XL,dense_swiglu,Dense SwiGLU,256050176,976.75,9.98,100.203
+XL,lowrank_gated,Reduced-Width,130221056,496.75,18.38,54.396
+XL,factorized_gated,Factorized,86180864,328.75,24.39,41.009

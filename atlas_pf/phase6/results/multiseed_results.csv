@@ -1,0 +1,10 @@
+scale,mlp_type,mlp_label,seed,best_val_loss,best_val_ppl,quality_score,reasoning_score,programming_score
+XL,dense_swiglu,Dense SwiGLU,42,1.3499,3.86,1.762,2.25,0.571
+XL,dense_swiglu,Dense SwiGLU,123,1.4735,4.36,1.949,2.083,0.571
+XL,dense_swiglu,Dense SwiGLU,456,1.3776,3.97,1.588,3.5,0.429
+XL,lowrank_gated,Reduced-Width,42,1.3322,3.79,1.78,2.667,0.714
+XL,lowrank_gated,Reduced-Width,123,1.3336,3.79,1.92,2.167,0.857
+XL,lowrank_gated,Reduced-Width,456,1.2964,3.66,2.242,1.333,0.571
+XL,factorized_gated,Factorized,42,1.6942,5.44,2.122,1.5,0.714
+XL,factorized_gated,Factorized,123,1.4858,4.42,1.894,2.75,0.143
+XL,factorized_gated,Factorized,456,1.5235,4.59,2.317,0.833,1.0

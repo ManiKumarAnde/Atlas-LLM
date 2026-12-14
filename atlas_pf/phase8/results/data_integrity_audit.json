@@ -1,0 +1,24 @@
+{
+    "audit_status": "PASSED",
+    "contamination_detected": false,
+    "dataset_statistics": {
+        "train_examples": 16,
+        "val_examples": 3,
+        "eval_examples": 200,
+        "approx_train_tokens": 1558,
+        "approx_eval_tokens": 2714
+    },
+    "exact_matches": {
+        "train_eval_overlap_count": 0,
+        "train_val_overlap_count": 0,
+        "val_eval_overlap_count": 0
+    },
+    "ngram_leakage": {
+        "substantive_4gram_overlaps_count": 0,
+        "details": []
+    },
+    "deduplication": {
+        "train_is_strictly_unique": true,
+        "eval_is_strictly_unique": true
+    }
+}

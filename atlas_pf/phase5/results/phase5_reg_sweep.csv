@@ -1,0 +1,5 @@
+architecture,experiment,weight_decay,best_val_loss,best_step
+Reduced-Width (R=384),Reg: WD=0.05,0.05,1.2786,300
+Factorized (r=32),Reg: WD=0.05,0.05,1.261,300
+Reduced-Width (R=384),Reg: WD=0.1,0.1,1.2722,300
+Factorized (r=32),Reg: WD=0.1,0.1,1.2775,300

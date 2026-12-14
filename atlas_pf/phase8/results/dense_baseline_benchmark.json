@@ -1,0 +1,26 @@
+{
+    "model_id": "Qwen/Qwen2.5-7B-Instruct",
+    "dtype": "torch.float16",
+    "device": "cpu",
+    "total_parameters": 7615616512,
+    "weight_memory_mb": 14525.64,
+    "system_ram_used_gb": 15.1,
+    "system_ram_available_gb": 0.57,
+    "sequence_benchmarks": [
+        {
+            "prompt_length": 128,
+            "generated_tokens": 8,
+            "elapsed_seconds": 70.6899,
+            "tokens_per_second": 0.11,
+            "latency_ms_per_token": 8836.24
+        },
+        {
+            "prompt_length": 512,
+            "generated_tokens": 8,
+            "elapsed_seconds": 125.1509,
+            "tokens_per_second": 0.06,
+            "latency_ms_per_token": 15643.87
+        }
+    ],
+    "model_loading_time_seconds": 19.02
+}

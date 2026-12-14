@@ -1,0 +1,42 @@
+[
+  {
+    "id": "doc_01",
+    "text": "The Transformer is a deep learning architecture introduced in the landmark paper Attention Is All You Need. It replaces recurrent layers with multi-head self-attention mechanisms, allowing efficient parallel training over large text corpora."
+  },
+  {
+    "id": "doc_02",
+    "text": "In modern language models, feed-forward networks typically follow the SwiGLU design, where two linear projections are gated elementwise with a SiLU activation before projecting back to the hidden dimension. This structure provides powerful non-linear feature transformation."
+  },
+  {
+    "id": "doc_03",
+    "text": "Grouped-Query Attention reduces the memory bandwidth requirement during autoregressive decoding by sharing Key and Value heads across multiple Query heads. This optimization significantly accelerates inference on resource-constrained hardware."
+  },
+  {
+    "id": "doc_04",
+    "text": "Singular Value Decomposition factorizes an arbitrary real matrix into the product of three matrices: left singular vectors, singular values, and right singular vectors. It forms the mathematical foundation for optimal low-rank matrix approximation under the Frobenius norm."
+  },
+  {
+    "id": "doc_05",
+    "text": "Neural network pruning and factorization aim to reduce parameter counts and computational latency without substantial degradation in task performance. Structured pruning removes entire architectural sub-modules or channels."
+  },
+  {
+    "id": "doc_06",
+    "text": "Root Mean Square Layer Normalization normalizes activations by their root mean square value rather than subtracting the mean, simplifying computation while maintaining stable gradient propagation across deep networks."
+  },
+  {
+    "id": "doc_07",
+    "text": "Language model evaluation commonly relies on cross-entropy loss and perplexity on held-out text. Perplexity measures the average branching factor when predicting the next token in a sequence."
+  },
+  {
+    "id": "doc_08",
+    "text": "Knowledge distillation transfers knowledge from a large teacher model to a compact student model by training the student to match the teacher's output probability distribution through Kullback-Leibler divergence loss."
+  },
+  {
+    "id": "doc_09",
+    "text": "Computer science algorithms rely on rigorous complexity analysis. Time complexity describes the execution duration as input size scales, while space complexity quantifies memory utilization."
+  },
+  {
+    "id": "doc_10",
+    "text": "Linear algebra operations, particularly matrix multiplications, dominate the computational footprint of Transformer models. Optimizing linear projections directly yields substantial inference speedups."
+  }
+]

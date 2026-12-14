@@ -1,0 +1,5 @@
+architecture,experiment,lr,best_val_loss,best_step
+Reduced-Width (R=384),LR Sweep: 0.5x LR,0.0005,1.1521,300
+Factorized (r=32),LR Sweep: 0.5x LR,0.0005,1.3056,300
+Reduced-Width (R=384),LR Sweep: 2.0x LR,0.002,1.3681,300
+Factorized (r=32),LR Sweep: 2.0x LR,0.002,1.3593,300

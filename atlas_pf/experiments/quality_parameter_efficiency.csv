@@ -1,0 +1,7 @@
+model_name,blind_label,total_params,mlp_params,mlp_reduction_pct,total_reduction_pct,mean_correctness,mean_relevance,mean_completeness,mean_instruction,mean_clarity,mean_code_correctness,mean_reasoning_correctness,mean_quality,median_quality,std_quality,quality_retention_pct,quality_per_m_params,mean_latency_ms,mean_tok_per_sec,avg_tokens,median_tokens,min_tokens,max_tokens
+Dense SwiGLU (R=1024),Model E,5024000,3145728,0.0,0.0,1.51,1.37,2.94,3.3,3.15,0.0,1.12,2.26,2.24,0.69,100.0,0.45,776.45,84.3,64,64.0,64,64
+Reduced-Width (R=256),Model B,2664704,786432,75.0,46.96,1.32,1.88,2.64,3.1,2.9,0.0,0.88,2.2,2.24,0.68,97.3,0.83,486.59,124.38,59.0,64.0,6,64
+Reduced-Width (R=384),Model C,3057920,1179648,62.5,39.13,1.48,1.48,2.8,3.35,3.04,0.0,1.38,2.28,2.24,0.67,100.91,0.75,543.63,110.61,59.5,64.0,1,64
+Factorized Low-Rank (r=32),Model A,2369792,491520,84.38,52.83,1.51,1.61,2.76,3.2,3.0,0.0,1.12,2.24,2.25,0.6,99.34,0.95,617.42,105.82,63.9,64.0,62,64
+Factorized Low-Rank (r=64),Model D,2861312,983040,68.75,43.05,1.27,1.63,2.46,2.98,2.75,0.0,1.38,2.04,1.82,0.59,90.48,0.71,625.28,100.59,61.2,64.0,9,64
+Factorized Low-Rank (r=128),Model F,3844352,1966080,37.5,23.48,1.41,1.51,2.58,3.1,2.85,0.0,1.12,2.14,2.14,0.65,94.84,0.56,714.56,92.36,64,64.0,64,64

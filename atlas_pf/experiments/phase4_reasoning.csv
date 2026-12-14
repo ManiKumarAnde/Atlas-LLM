@@ -1,0 +1,62 @@
+model_name,prompt_id,prompt,generated_response,reasoning_score
+Dense SwiGLU (R=1024),16,"If a model processes 100 tokens per second, how many tokens can it process in 30 seconds?",100 tokens per seconeconeconeconeconeconeconeconeconeconeconeco,1.0
+Dense SwiGLU (R=1024),17,A Transformer has 4 layers and each layer contains an attention block and an MLP block. How many MLP blocks are there?,blofrererererererererererererererererererererererererererererer,1.5
+Dense SwiGLU (R=1024),18,"If an architecture reduces its MLP parameters from 3.15 million to 0.79 million, approximately what percentage reduction is achieved?",tis rl rl rl rl rl rl rl rl rl rl rl rl rl tis tis rl rl rl rl,1.0
+Dense SwiGLU (R=1024),19,What is 15 percent of 200?,15 percent of 20000 is calculated as (15 / 10) 15 * 200000000 2,3.0
+Dense SwiGLU (R=1024),20,Solve for x: 3 * x + 9 = 24.,Subtract 9 from both sides: 3 * x Dividsmid = 5.,5.0
+Dense SwiGLU (R=1024),21,Explain why fewer parameters do not necessarily mean faster inference.,Overfiting happenened tween n parvis lisedisedisedisedisedisedi,2.5
+Dense SwiGLU (R=1024),22,"What is the next number in the sequence: 2, 4, 8, 16, ...?","Each term doubles the previous term (powers of 2), of of of of",1.0
+Dense SwiGLU (R=1024),23,Why is causal masking required in decoder-only language models?,Causal masking sequal conto mulantiparograt painsssssssssssssss,2.0
+Dense SwiGLU (R=1024),24,"If all A are B, and all B are C, are all A necessarily C?","Yes, by the transitive property of categorical logic, pahpahpah",5.0
+Dense SwiGLU (R=1024),25,What is the difference between Pre-Norm and Post-Norm in Transformers?,Pre-Norm aplies norm balelization befor t-Nor tat-Nor thor thor,3.0
+Reduced-Width (R=256),16,"If a model processes 100 tokens per second, how many tokens can it process in 30 seconds?",10 tokens per second second tond tond tond tond tond tond tond,1.0
+Reduced-Width (R=256),17,A Transformer has 4 layers and each layer contains an attention block and an MLP block. How many MLP blocks are there?,"the?
+ the?
+ theachethethethethethethethethethethethethethetheth",1.5
+Reduced-Width (R=256),18,"If an architecture reduces its MLP parameters from 3.15 million to 0.79 million, approximately what percentage reduction is achieved?",we we at we we we we we we we we we we at we we we we we we we,1.0
+Reduced-Width (R=256),19,What is 15 percent of 200?,"15 pent of 200000 is calculated as (15 / 10.15 = 0.7492, which",3.0
+Reduced-Width (R=256),20,Solve for x: 3 * x + 9 = 24.,Subtract 9 from both sides: 3 * x = 15. Divide by 3: 3: x = 5.,5.0
+Reduced-Width (R=256),21,Explain why fewer parameters do not necessarily mean faster inference.,"```python
+def count_frequency(lst):
+       couretouretretretret",2.5
+Reduced-Width (R=256),22,"What is the next number in the sequence: 2, 4, 8, 16, ...?","Each term doubles the previous term (powers of 2), 2), 2), 2),",1.0
+Reduced-Width (R=256),23,Why is causal masking required in decoder-only language models?,Causal masking sets future attention.,3.5
+Reduced-Width (R=256),24,"If all A are B, and all B are C, are all A necessarily C?","Yes, by the transititive property of ceategorical logititititit",5.0
+Reduced-Width (R=256),25,What is the difference between Pre-Norm and Post-Norm in Transformers?,Pre-Norm aplies normalization before theforefore the the the th,3.0
+Reduced-Width (R=384),16,"If a model processes 100 tokens per second, how many tokens can it process in 30 seconds?",100 tokens per second s second second second second second seco,1.0
+Reduced-Width (R=384),17,A Transformer has 4 layers and each layer contains an attention block and an MLP block. How many MLP blocks are there?,therererererererererererererererererererererererererererererere,1.5
+Reduced-Width (R=384),18,"If an architecture reduces its MLP parameters from 3.15 million to 0.79 million, approximately what percentage reduction is achieved?",thinthinthinthinthinthinthinthinthinthinthinthinthinthinthinthi,1.0
+Reduced-Width (R=384),19,What is 15 percent of 200?,15 pentof 200 is calculated as (15 / 100 10 * 200 = 0 15 * 2000,3.0
+Reduced-Width (R=384),20,Solve for x: 3 * x + 9 = 24.,Subtract 9 from both sides: 3 * x = 15. Divide by 3: x = 5 5 5,5.0
+Reduced-Width (R=384),21,Explain why fewer parameters do not necessarily mean faster inference.,"```python
+def reverse_string(s):",2.5
+Reduced-Width (R=384),22,"What is the next number in the sequence: 2, 4, 8, 16, ...?","Each term doubles the previous term (powers of 2), sora sora so",1.0
+Reduced-Width (R=384),23,Why is causal masking required in decoder-only language models?,Causal masking sets future attention weights ats ats ats ats at,3.5
+Reduced-Width (R=384),24,"If all A are B, and all B are C, are all A necessarily C?","Yes, by the transitive property of categorical logic, logic, lo",5.0
+Reduced-Width (R=384),25,What is the difference between Pre-Norm and Post-Norm in Transformers?,Pre-Norm applies normalization before the the the the the the t,3.0
+Factorized Low-Rank (r=32),16,"If a model processes 100 tokens per second, how many tokens can it process in 30 seconds?",10 tokens per second s s s s s s s s s s s tend tend tend s s s,1.0
+Factorized Low-Rank (r=32),17,A Transformer has 4 layers and each layer contains an attention block and an MLP block. How many MLP blocks are there?,bex tadumex t t t t t t t bex t t t t t t t t t t t t t t t t t,1.5
+Factorized Low-Rank (r=32),18,"If an architecture reduces its MLP parameters from 3.15 million to 0.79 million, approximately what percentage reduction is achieved?",itie ie ie ie ie ie ie ie ie ie ie ie ie ie by ie ien ien ie ie,1.0
+Factorized Low-Rank (r=32),19,What is 15 percent of 200?,15 percent of 20 is calculated (15 / 10 * 20 = 0 = b b bstoke *,1.0
+Factorized Low-Rank (r=32),20,Solve for x: 3 * x + 9 = 24.,Subtract 9 from both sides: 3 * x = 15. Divide by 3: x = 5.,5.0
+Factorized Low-Rank (r=32),21,Explain why fewer parameters do not necessarily mean faster inference.,"``python
+def ibonary_sequarfoncheres(ls):
+ int):
+ int):
+ it):",2.5
+Factorized Low-Rank (r=32),22,"What is the next number in the sequence: 2, 4, 8, 16, ...?","Each term doubles the previous term (powers of 2), soraloralora",1.0
+Factorized Low-Rank (r=32),23,Why is causal masking required in decoder-only language models?,Causal masking sets future atention weights ts pontsirat sirat,3.5
+Factorized Low-Rank (r=32),24,"If all A are B, and all B are C, are all A necessarily C?","Yes, by the transitive property of categorical lossssssssssssss",5.0
+Factorized Low-Rank (r=32),25,What is the difference between Pre-Norm and Post-Norm in Transformers?,Pre-Norm aplies normalization before the the the the the attttt,3.0
+Factorized Low-Rank (r=64),16,"If a model processes 100 tokens per second, how many tokens can it process in 30 seconds?",10 tokens per second m m m m m m m m m m m m m m mur m m m m m,1.0
+Factorized Low-Rank (r=64),17,A Transformer has 4 layers and each layer contains an attention block and an MLP block. How many MLP blocks are there?,s s s s m m m m m s m m m m m m wirerererererererererererererer,1.5
+Factorized Low-Rank (r=64),18,"If an architecture reduces its MLP parameters from 3.15 million to 0.79 million, approximately what percentage reduction is achieved?",wes wh wh wh wh wh wh wh woned wones wones woned wones wones wo,1.0
+Factorized Low-Rank (r=64),19,What is 15 percent of 200?,15 percent of 200 is calculated as (15 / 10) * 20 = 0.15 * 20 =,3.0
+Factorized Low-Rank (r=64),20,Solve for x: 3 * x + 9 = 24.,Subtract 9 from both sides: 3 * x = 15. Divide by 3: x = 5.,5.0
+Factorized Low-Rank (r=64),21,Explain why fewer parameters do not necessarily mean faster inference.,"``python
+def is_prime(n):
+    if n <= 1:",2.5
+Factorized Low-Rank (r=64),22,"What is the next number in the sequence: 2, 4, 8, 16, ...?","Each term doubles the previous term (powers of 2), sof sor sof",1.0
+Factorized Low-Rank (r=64),23,Why is causal masking required in decoder-only language models?,Causal masking sets futtttttttttturen atention ion wers g g g g,2.0
+Factorized Low-Rank (r=64),24,"If all A are B, and all B are C, are all A necessarily C?","Yes, by the transitttttttttive property of categorintintintinti",5.0
+Factorized Low-Rank (r=64),25,What is the difference between Pre-Norm and Post-Norm in Transformers?,Pre-Norm aplies normalization before the ates s tes tes tes tes,3.0

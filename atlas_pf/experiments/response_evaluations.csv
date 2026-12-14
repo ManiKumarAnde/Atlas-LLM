@@ -1,0 +1,171 @@
+model_name,prompt_id,category,prompt,generated_response,generated_token_count,latency_ms,tokens_per_sec
+Dense SwiGLU (R=1024),1,general_explanation,Explain what a Transformer model is in simple terms.,A Transformer inke deep neural network architecture relye ar an,64,719.352500000241,88.96889911410409
+Dense SwiGLU (R=1024),2,general_explanation,What is the purpose of attention in a Transformer?,Auces an dis wenss adinea n in Gdinde_loueplin cong-ranlansinsw,64,673.5614000026544,95.01732136038049
+Dense SwiGLU (R=1024),3,general_explanation,Explain the difference between training and inference in a language model.,feen led netwiok stizaing5 ncrarinswedind harang we bethththtsw,64,800.5926999976509,79.94077387938684
+Dense SwiGLU (R=1024),4,general_explanation,What is an embedding in a neural network?,ly rs landucescan discthe izeth ns mantins ly a cten atwectom n,64,696.8422999998438,91.84287463607525
+Dense SwiGLU (R=1024),5,machine_learning,What is overfitting and how can it be reduced?,besision a hincran nspuetrgea eantins win es eddin con ccuean a,64,662.6123999994888,96.587386532533
+Dense SwiGLU (R=1024),6,machine_learning,Explain the difference between supervised and unsupervised learning.,dd rnghan  Tr ralpradioadding werle  s rachanthetranthins Thans,64,897.7962999997544,71.28565800507032
+Dense SwiGLU (R=1024),7,machine_learning,What is gradient descent and why is it used?,"rgr a ser: a o A Transf arprgs ansarerns fe etion an aning ang,",64,777.0720999978948,82.36043991307034
+Dense SwiGLU (R=1024),8,machine_learning,Explain the purpose of a loss function.,"swe `e mppaxpateran iorly ins adiorns lse
+Anepr: `` smur vecthe",64,690.2316000014252,92.72250067929062
+Dense SwiGLU (R=1024),9,transformer_technical,What is the role of the MLP or FFN inside a Transformer block?,an dis adiora ner anchetwerk seche cemincre blinsquettansiontet,64,826.88010000129,77.3993714444212
+Dense SwiGLU (R=1024),10,transformer_technical,What is GQA and why can it reduce attention memory?,"altiscemnch wenswectrges sioro:
+Aur: embeduhtiondincranswe answ",64,706.3316999992821,90.6089872506997
+Dense SwiGLU (R=1024),11,transformer_technical,What is the purpose of RMSNorm?,s nswitiswion mbe(haxpad ans dins ins rprgete ctho:  win eturn,64,590.5232000004617,108.37846844958838
+Dense SwiGLU (R=1024),12,transformer_technical,What is the purpose of the SwiGLU activation?,"iswer:
+An rans dins s rorloges nsqur diff sidein Traner ne ng,",64,677.0322999982454,94.53020188278441
+Dense SwiGLU (R=1024),13,programming,Write Python code to reverse a string.,iswion mllansion can ig loke n hl ans n la racuswiocandch Tean,64,645.6399000016972,99.126463528403
+Dense SwiGLU (R=1024),14,programming,Write Python code to find the largest number in a list.,ran discho if rprins ner arn Trandice be Tnerancanlanswe anctwe,64,938.8861000006727,68.1658829542307
+Dense SwiGLU (R=1024),15,programming,Write a Python function to check whether a number is prime.,diswe n  be rgesrionhonswetuhetue Thtueeng-range nce   swe a r,64,785.0504000016372,81.52342830456048
+Dense SwiGLU (R=1024),16,programming,Write Python code to reverse a singly linked list.,"Auce in: disthoppyer:
+dest(herer  rethok  n he conturang,",64,718.190899999172,89.112797168655
+Dense SwiGLU (R=1024),17,reasoning,"If a model processes 100 tokens per second, how many tokens can it process in 30 seconds?",A sn hitectheranl puranswer for ster bether stonstheto sthoswer,64,850.4351999981736,75.25558678678568
+Dense SwiGLU (R=1024),18,reasoning,A Transformer has 4 layers and each layer contains an attention block and an MLP block. How many MLP blocks are there?,Tr adinse ans ansether betower bether be r answeinseinstonswer,64,970.0234999982058,65.97778301259544
+Dense SwiGLU (R=1024),19,reasoning,"If an architecture reduces its MLP parameters from 3.15 million to 0.79 million, approximately what percentage reduction is achieved?",ctuthe cthe mbe answe nswe che nswe be ntwe nswetonsthe ace mbe,64,1082.9006999992998,59.10052509896926
+Dense SwiGLU (R=1024),20,reasoning,Explain why fewer parameters do not necessarily mean faster inference.,"in ns s be
+ddifferetueddin con ncang, s wetancetancetancetancet",64,819.0213999987463,78.14203633763167
+Reduced-Width (R=256),1,general_explanation,Explain what a Transformer model is in simple terms.,A Transformer is a deep neural nstwork al t arodor prely indepr,64,516.4220000006026,123.92965442975962
+Reduced-Width (R=256),2,general_explanation,What is the purpose of attention in a Transformer?,"izat insf iswinsweca dedunseeropackeleede a Trared aranshad?
+An",64,471.21729999707895,135.81844299943302
+Reduced-Width (R=256),3,general_explanation,Explain the difference between training and inference in a language model.,in atathel amem athemitectucrerelamong ams ameandereand andeam,64,578.7919999966107,110.57512888978212
+Reduced-Width (R=256),4,general_explanation,What is an embedding in a neural network?,ack is tiselfon: in: An: iswe de at What im instelel peng r: re,64,466.47029999803635,137.20058919135775
+Reduced-Width (R=256),5,machine_learning,What is overfitting and how can it be reduced?,"a, is at Tder: wederermsin)eer amelis welin sta weupenterang.
+A",64,467.67090000139433,136.8483692267558
+Reduced-Width (R=256),6,machine_learning,Explain the difference between supervised and unsupervised learning.,nsweceateleranel answelal Trand caranl  wecan becupamond besswe,64,552.5785999998334,115.82062714701456
+Reduced-Width (R=256),7,machine_learning,What is gradient descent and why is it used?,"touembe at nf ins alorsworme is atorout, anfok ad aderde A ang.",64,591.2881000003836,108.23826828234576
+Reduced-Width (R=256),8,machine_learning,Explain the purpose of a loss function.,"Answer:
+An iokAnswat iswerswecyweswit athathecatad tt aryang in",64,444.7580999985803,143.89844726876092
+Reduced-Width (R=256),9,transformer_technical,What is the role of the MLP or FFN inside a Transformer block?,ithepare beepud arsfel eled tepate ten t-heaiisweelel werswersw,64,522.9443999996874,122.38394750959806
+Reduced-Width (R=256),10,transformer_technical,What is GQA and why can it reduce attention memory?,"An
+Anfon isthon in inte osevhinfouelede acer: ren ary ain istis",64,486.71159999867086,131.49470857110202
+Reduced-Width (R=256),11,transformer_technical,What is the purpose of RMSNorm?,"ara
+Ansilsweweionsweswermambeswerspesf weedieswer: wer Wheer: w",64,430.9995000003255,148.49205161479694
+Reduced-Width (R=256),12,transformer_technical,What is the purpose of the SwiGLU activation?,iorymion aT.15 iswer: in imentee aTr: ckyensfuta mitesfon leerm,64,453.76459999897634,141.04229373588063
+Reduced-Width (R=256),13,programming,Write Python code to reverse a string.,Whatin it Tranced aat is puthecupue in athinfurelemiv apr: an i,64,447.2559000023466,143.0948143996853
+Reduced-Width (R=256),14,programming,Write Python code to find the largest number in a list.,"Whang wwe bededede in = ns): ingremv)
+ benstwhere ber ing in in",64,490.54640000031213,130.4667611462632
+Reduced-Width (R=256),15,programming,Write a Python function to check whether a number is prime.,wisthytin: we ed ne_lins) answe ac,35,254.56080000003567,137.49171121396182
+Reduced-Width (R=256),16,programming,Write Python code to reverse a singly linked list.,"belfonfat isiman dederen Wre l pureatwes ad,we reoc",52,378.1020999995235,137.52899018562852
+Reduced-Width (R=256),17,reasoning,"If a model processes 100 tokens per second, how many tokens can it process in 30 seconds?",cter Transengreticanswer iswel imer answer anstokel iswerel isw,64,662.9520999995293,96.53789466847671
+Reduced-Width (R=256),18,reasoning,A Transformer has 4 layers and each layer contains an attention block and an MLP block. How many MLP blocks are there?,wepucrepupuimsweprswepepupatiswepuprswepreprswiswepreprepreprep,64,706.7857000001823,90.55078505406023
+Reduced-Width (R=256),19,reasoning,"If an architecture reduces its MLP parameters from 3.15 million to 0.79 million, approximately what percentage reduction is achieved?",welimon welswelelimon imon welels): welimonswel wen won welswel,64,754.0413999995508,84.87597630586083
+Reduced-Width (R=256),20,reasoning,Explain why fewer parameters do not necessarily mean faster inference.,iswe.,6,53.948299999319715,111.21759165860017
+Reduced-Width (R=384),1,general_explanation,Explain what a Transformer model is in simple terms.,A Transformer is a deep ns wor network architecture prken en Tr,64,539.7521999984747,118.57293031909988
+Reduced-Width (R=384),2,general_explanation,What is the purpose of attention in a Transformer?,"ig inung ber weturaniceprons ledicketoniprnict4.
+Anioncans ns n",64,544.1442000010284,117.61588196635937
+Reduced-Width (R=384),3,general_explanation,Explain the difference between training and inference in a language model.,=  were  A ll arev  <= denellingor ure ur Ans Ans urens Ans ur,64,646.6060999991896,98.97834245621904
+Reduced-Width (R=384),4,general_explanation,What is an embedding in a neural network?,.,1,14.339500001369743,69.7374385372208
+Reduced-Width (R=384),5,machine_learning,What is overfitting and how can it be reduced?,tin we we  ctitito le te be betithor.,38,301.734699998633,125.93844857807922
+Reduced-Width (R=384),6,machine_learning,Explain the difference between supervised and unsupervised learning.,tet me ans wedatis to eacthelonthererectitit thons Trerepleans,64,583.3024999992631,109.72008520464227
+Reduced-Width (R=384),7,machine_learning,What is gradient descent and why is it used?,e rbet MLP Ture A blaliprant nesinsitor millo ntaiton Turove las,64,485.5941999994684,131.7972908244581
+Reduced-Width (R=384),8,machine_learning,Explain the purpose of a loss function.,"atin
+uereted) ler Trnceriout red_lenswe? il cwe femevins insfur",64,491.2979999971867,130.26716982435605
+Reduced-Width (R=384),9,transformer_technical,What is the role of the MLP or FFN inside a Transformer block?,".) retorat reeven
+An mouctonclation anion ctilin
+An
+An
+An
+An
+An",64,593.4674000018276,107.84080136466284
+Reduced-Width (R=384),10,transformer_technical,What is GQA and why can it reduce attention memory?,can in: Atithe fere beenc 4 wer qde meiprn <= fo cre we laren T,64,548.2707000010123,116.73065877837688
+Reduced-Width (R=384),11,transformer_technical,What is the purpose of RMSNorm?,atupas ir:.er: wesedeve ung atorendo rat isitu rnscen llo iprtu,64,468.55409999989206,136.59041720052122
+Reduced-Width (R=384),12,transformer_technical,What is the purpose of the SwiGLU activation?,-werion: lion: berevenswedweres ion al atoton: Trcong an alindal,64,587.0902999995451,109.01219114001644
+Reduced-Width (R=384),13,programming,Write Python code to reverse a string.,iswionswer: liorelion intorst ret imev swe wens ansiswisprorswe,64,516.2670999998227,123.96683809605916
+Reduced-Width (R=384),14,programming,Write Python code to find the largest number in a list.,Triotioron): potheswionswesweretofo tothtionion ntuponimonswefi,64,562.0162999985041,113.87570075844837
+Reduced-Width (R=384),15,programming,Write a Python function to check whether a number is prime.,iorefiod_lode Tonswer toton tucio lion m n Whalatutonctutur mo,64,558.363800002553,114.62061114941078
+Reduced-Width (R=384),16,programming,Write Python code to reverse a singly linked list.,Answelyoiswer t rot r MLAnswer l  = liswinswecontione nswect,64,515.1054000016302,124.24641636410229
+Reduced-Width (R=384),17,reasoning,"If a model processes 100 tokens per second, how many tokens can it process in 30 seconds?",g 3=A 74 lo ior 30.3.36 3.3.3.3.300 wea 3.3.30.3.30 lore 3.30 l,64,642.8913999989163,99.5502506334785
+Reduced-Width (R=384),18,reasoning,A Transformer has 4 layers and each layer contains an attention block and an MLP block. How many MLP blocks are there?,tineans meanchanenctine ctindiswean ctindin Tran MSNondsweane me,64,915.4951000018627,69.90752872393286
+Reduced-Width (R=384),19,reasoning,"If an architecture reduces its MLP parameters from 3.15 million to 0.79 million, approximately what percentage reduction is achieved?",monswenswe ctitre tititre ctititaitrenswenswenswenswenswe ctiti,64,786.1827999986417,81.406003794678
+Reduced-Width (R=384),20,reasoning,Explain why fewer parameters do not necessarily mean faster inference.,f 30 onsfa llifererkl f kes inen melatins MLP MLP Trans Trens m,64,572.1903999983624,111.85088040656251
+Factorized Low-Rank (r=32),1,general_explanation,Explain what a Transformer model is in simple terms.,A Transformer is a deep neural network architecture relytinswep,64,654.5939999996335,97.77052646378645
+Factorized Low-Rank (r=32),2,general_explanation,What is the purpose of attention in a Transformer?,cer:  cl    rs ron l rereeeaf =  mpulern afenterer r thachen ch,64,578.1244999998307,110.70279844569593
+Factorized Low-Rank (r=32),3,general_explanation,Explain the difference between training and inference in a language model.,f fontinel f fouliovetins: b pratior: for: fod fong for: fons f,64,678.2820999978867,94.35602089484509
+Factorized Low-Rank (r=32),4,general_explanation,What is an embedding in a neural network?,l tans d detsecef detef lesesere l lactinsesesesceptpr rectre r,64,515.2859000008903,124.20289396602823
+Factorized Low-Rank (r=32),5,machine_learning,What is overfitting and how can it be reduced?,Thhlah arewemee y porser chalaceroras man r ase  mans: cmurswer,64,543.7114000014844,117.70950544686991
+Factorized Low-Rank (r=32),6,machine_learning,Explain the difference between supervised and unsupervised learning.,pst ting ermaincupe we Trantandt t thatincontinconcoprmatincopr,64,602.2787999972934,106.2630794912383
+Factorized Low-Rank (r=32),7,machine_learning,What is gradient descent and why is it used?,ctatr ceccs ctince t e ndentio an ntowerrstrurne Tre linte prac,64,688.5733999988588,92.94579198108157
+Factorized Low-Rank (r=32),8,machine_learning,Explain the purpose of a loss function.,by bhedailf in indat tithermopnthe l baconcnyurers tinanerencoc,64,520.1342000000295,123.04516795856986
+Factorized Low-Rank (r=32),9,transformer_technical,What is the role of the MLP or FFN inside a Transformer block?,"Anders et meramermemeamoked, miveedeen
+Anghetededen: min min me",64,572.0135000010487,111.88547123430246
+Factorized Low-Rank (r=32),10,transformer_technical,What is GQA and why can it reduce attention memory?,Anencant    Antreprrpresf actarerrs acor mene nenteraceres atin,64,549.359500000719,116.49930509969563
+Factorized Low-Rank (r=32),11,transformer_technical,What is the purpose of RMSNorm?,"in lans iorantiorerematcl acoreroncms e as din forg pat?
+``tora",64,533.2411000017601,120.02075608911008
+Factorized Low-Rank (r=32),12,transformer_technical,What is the purpose of the SwiGLU activation?,bereswer tisf   aront remprerng is araik  andepionedelcr: chach,64,620.818399998825,103.08972801083397
+Factorized Low-Rank (r=32),13,programming,Write Python code to reverse a string.,plof prmatites titint tituronce t iswin trareriltipatine pating,64,511.8426000008185,125.03843955133405
+Factorized Low-Rank (r=32),14,programming,Write Python code to find the largest number in a list.,dion: rsen t rn apturss tindan dsf ationer: theran titititionco,64,575.519499998336,111.2038775405265
+Factorized Low-Rank (r=32),15,programming,Write a Python function to check whether a number is prime.,mesctones e ions rens rel besemevons asemonsinsinstionstionswes,64,618.017199998576,103.55698838179175
+Factorized Low-Rank (r=32),16,programming,Write Python code to reverse a singly linked list.,py tinclecsition ocsing tin trererveess ting catin ts tatin tin,64,555.943200000911,115.119674096014
+Factorized Low-Rank (r=32),17,reasoning,"If a model processes 100 tokens per second, how many tokens can it process in 30 seconds?","f bact Tren ctin tiong-tinghan tin fon
+An fen fonghon
+Ang-ng.",62,694.600700000592,89.2599158047885
+Factorized Low-Rank (r=32),18,reasoning,A Transformer has 4 layers and each layer contains an attention block and an MLP block. How many MLP blocks are there?,d-tin tin we wen: thatin whin: tin: wive win wen win windde Tr:,64,792.8165999983321,80.7248485969323
+Factorized Low-Rank (r=32),19,reasoning,"If an architecture reduces its MLP parameters from 3.15 million to 0.79 million, approximately what percentage reduction is achieved?",tioprarar: tilnr: tr telnununununununununun_nununsel = = = = ti,64,928.817899999558,68.90478747236725
+Factorized Low-Rank (r=32),20,reasoning,Explain why fewer parameters do not necessarily mean faster inference.,"wercracov Nons ferem, mizes, tr: thechesctiswiswis, tistiswiswi",64,614.4108000007691,104.16483564403472
+Factorized Low-Rank (r=64),1,general_explanation,Explain what a Transformer model is in simple terms.,A Transformer is a deepaceurar:  anerk arche pen cernelyin rkea,64,640.3000999998767,99.95313135202123
+Factorized Low-Rank (r=64),2,general_explanation,What is the purpose of attention in a Transformer?,"Ancter:
+Ander:hers Trswerer:
+Andeswisergruswer:r:
+    cerurerer",64,863.0191999982344,74.15825742941864
+Factorized Low-Rank (r=64),3,general_explanation,Explain the difference between training and inference in a language model.,An leratis rfod ted ateran we atraterereraterateraterateratinsw,64,719.7753000000375,88.91663828975051
+Factorized Low-Rank (r=64),4,general_explanation,What is an embedding in a neural network?,Thopracutieerererons rode mce Mmeror nd   mighorer:1hatons: der,64,585.7522000005702,109.2612200175052
+Factorized Low-Rank (r=64),5,machine_learning,What is overfitting and how can it be reduced?,lpan: %.,9,75.64220000131172,118.9812036117925
+Factorized Low-Rank (r=64),6,machine_learning,Explain the difference between supervised and unsupervised learning.,"celimerol thermarghormapn leang
+An   wermernerermererererereler",64,673.2545000013488,95.06063457410501
+Factorized Low-Rank (r=64),7,machine_learning,What is gradient descent and why is it used?,An atonf rncanditimode ptitiosweee marctomgrembercher: n t arer,64,590.9435999965353,108.3013675084648
+Factorized Low-Rank (r=64),8,machine_learning,Explain the purpose of a loss function.,atan corfherermemeadin Mxtindendin MLd theragabereeruserercen a,64,522.4574000021676,122.49802567584358
+Factorized Low-Rank (r=64),9,transformer_technical,What is the role of the MLP or FFN inside a Transformer block?,paerg intionay cerodswer: iAdin Trateror wer wermonserverg inse,64,617.0811999982106,103.71406550740095
+Factorized Low-Rank (r=64),10,transformer_technical,What is GQA and why can it reduce attention memory?,rerun hoseteroseseredioduee ndherar: re inserercin mererctererer,64,645.1032000004489,99.20893277223779
+Factorized Low-Rank (r=64),11,transformer_technical,What is the purpose of RMSNorm?,imer inswel-leerorodeswer: pyised lserodrer ainser: Supeseca be,64,572.0026000017242,111.88760330775959
+Factorized Low-Rank (r=64),12,transformer_technical,What is the purpose of the SwiGLU activation?,"An Tr: ceer:
+Ane an lseratratuee theramiger: ton risealor.
+An w",64,580.5088999986765,110.24809438777926
+Factorized Low-Rank (r=64),13,programming,Write Python code to reverse a string.,"isereresererer and-at s an d remectod me
+Ans alaturochad, inoro",64,660.2296000019123,96.93597499993128
+Factorized Low-Rank (r=64),14,programming,Write Python code to find the largest number in a list.,"pans ergererser lig aiserearos tor.
+ lorereerrere araiterererer",64,595.1191999993171,107.54148076565744
+Factorized Low-Rank (r=64),15,programming,Write a Python function to check whether a number is prime.,"Anererers larniste ttern han her:
+ ra din ce horn Trn hoswern s",64,584.0582999990147,109.578102049244
+Factorized Low-Rank (r=64),16,programming,Write Python code to reverse a singly linked list.,"Andtes:
+Andereses.
+At
+``` is ch):
+ ckerer:
+An)):
+```````d
+ her:",64,567.1830999999656,112.83834091672315
+Factorized Low-Rank (r=64),17,reasoning,"If a model processes 100 tokens per second, how many tokens can it process in 30 seconds?",: mat 2 mens whonAns cathathathathathans cer: merererer: ctind,64,708.2632999990892,90.36187530835255
+Factorized Low-Rank (r=64),18,reasoning,A Transformer has 4 layers and each layer contains an attention block and an MLP block. How many MLP blocks are there?,"Tr, Trins Tre Tr, Trereredins modindins man mins mans mindins T",64,802.8037000003678,79.72060916008569
+Factorized Low-Rank (r=64),19,reasoning,"If an architecture reduces its MLP parameters from 3.15 million to 0.79 million, approximately what percentage reduction is achieved?",An = pain ran = plan plan = rererackereran ransweratinsweranswe,64,837.6403000002028,76.40511088110792
+Factorized Low-Rank (r=64),20,reasoning,Explain why fewer parameters do not necessarily mean faster inference.,"ptues f thexparcan ag bt derens ngerin ns MLP MLP blan
+ tin tin",64,664.4151999971655,96.32530983679037
+Factorized Low-Rank (r=128),1,general_explanation,Explain what a Transformer model is in simple terms.,"A Transformer is a deep neural network arutaisenece rely, a Tre",64,844.0523999997822,75.82467628788984
+Factorized Low-Rank (r=128),2,general_explanation,What is the purpose of attention in a Transformer?,Anutiz rfoistofefsfewersfe  itimemerfoorere l lsforerersfersfil,64,769.7192000014184,83.14720485065472
+Factorized Low-Rank (r=128),3,general_explanation,Explain the difference between training and inference in a language model.,"Aner:
+Ar: d P?
+At n n iearn prng nscrmansweschanswe ng nswerour",64,871.5922999981558,73.4288267578034
+Factorized Low-Rank (r=128),4,general_explanation,What is an embedding in a neural network?,"Thors tthpeansionspleroferets pre
+Af therswo  0
+Aplivte coretre",64,602.0577999988745,106.3020859460996
+Factorized Low-Rank (r=128),5,machine_learning,What is overfitting and how can it be reduced?,l pupes ctaretha whefetrathe ochetedels    ceurrondeathe red ct,64,772.6674000005005,82.8299472709196
+Factorized Low-Rank (r=128),6,machine_learning,Explain the difference between supervised and unsupervised learning.,at n lsce panutcren mes ain eantencuuren wen mcheningen cton c,64,867.2951999978977,73.79263715532512
+Factorized Low-Rank (r=128),7,machine_learning,What is gradient descent and why is it used?,"Explatig d wensfis werenrepprs s atheds he d ceuer
+Anondetreret",64,572.0465000013064,111.87901682792193
+Factorized Low-Rank (r=128),8,machine_learning,Explain the purpose of a loss function.,"Answat resiemans Trerarereroositwhest, wecwhtwisionchlalelctthe",64,570.3353999997489,112.21467227885236
+Factorized Low-Rank (r=128),9,transformer_technical,What is the role of the MLP or FFN inside a Transformer block?,rokers lilere rfs Anplile on linger plig utatatokererokerspuero,64,705.5279999985942,90.71220419335239
+Factorized Low-Rank (r=128),10,transformer_technical,What is GQA and why can it reduce attention memory?,"bedelan dis?
+Ansetotietabens.
+Ansputhocswedtitthom:
+Arsizerswha",64,671.8906999994942,95.25358812087767
+Factorized Low-Rank (r=128),11,transformer_technical,What is the purpose of RMSNorm?,"totimlithonswe mlatemif be therf s pre(ren f pr:
+Anuth  welctim",64,544.9613999990106,117.43951039489438
+Factorized Low-Rank (r=128),12,transformer_technical,What is the purpose of the SwiGLU activation?,mppaieienistth linswharot rn acoreghatos iecbe min lfgr:   th,64,581.5746000007493,110.04607147546942
+Factorized Low-Rank (r=128),13,programming,Write Python code to reverse a string.,is lions twhplionncande the prees planen teplis nthaplingeleen,64,598.1947000000218,106.98857746482486
+Factorized Low-Rank (r=128),14,programming,Write Python code to find the largest number in a list.,can ratratot hesswese lere.1Qupenepuemionswententhetionswhation,64,688.6357000003045,92.93738329275072
+Factorized Low-Rank (r=128),15,programming,Write a Python function to check whether a number is prime.,iowed dedectiveg nsad cutcpron ivedioreg in ers ch ischonscensc,64,635.8537000014621,100.65208396184977
+Factorized Low-Rank (r=128),16,programming,Write Python code to reverse a singly linked list.,"xpannthendis?
+Antweraxd: omerar bls nlstuto intthon rand che ch",64,607.9731000027095,105.26781530254344
+Factorized Low-Rank (r=128),17,reasoning,"If a model processes 100 tokens per second, how many tokens can it process in 30 seconds?",fouranelecrore rathe ons ons ore ns ore ondere ond ond onde Tre,64,820.8277000012458,77.97007825138316
+Factorized Low-Rank (r=128),18,reasoning,A Transformer has 4 layers and each layer contains an attention block and an MLP block. How many MLP blocks are there?,Angreswere_ngeswerede thondedederedeses Tres mesere Tres Thons,64,996.5873999972246,64.21915428609496
+Factorized Low-Rank (r=128),19,reasoning,"If an architecture reduces its MLP parameters from 3.15 million to 0.79 million, approximately what percentage reduction is achieved?",(ngererond indererongerond dererongereranderermis d duching der,64,891.7403999985254,71.76976617870608
+Factorized Low-Rank (r=128),20,reasoning,Explain why fewer parameters do not necessarily mean faster inference.,Tr Ancesweplsns fioncrmaleansdetoreturangermscthermseranderande,64,677.6269000001776,94.44725408625784

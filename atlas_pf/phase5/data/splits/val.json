@@ -1,0 +1,366 @@
+[
+  {
+    "id": "math_gen_067",
+    "domain": "Mathematics & Arithmetic",
+    "question": "Calculate: 35 percent of 150.",
+    "answer": "35% of 150 = 52. Step-by-step: (35 / 100) * 150 = 52.",
+    "source": "synthetic_math_generator"
+  },
+  {
+    "id": "prog_gen_144",
+    "domain": "Python Programming",
+    "question": "Given the list [9, 26, 50, 99, 47, 88], what is the maximum value and how is it found?",
+    "answer": "The maximum value is 99. It is found by iterating through the list and tracking the highest number seen: max([9, 26, 50, 99, 47, 88]) = 99.",
+    "source": "synthetic_prog_generator"
+  },
+  {
+    "id": "mat_009",
+    "domain": "Mathematics & Arithmetic",
+    "question": "What is the sum of the first 5 positive integers (1 + 2 + 3 + 4 + 5)?",
+    "answer": "1 + 2 + 3 + 4 + 5 = 15. Using formula n*(n+1)/2: 5 * 6 / 2 = 15.",
+    "source": "phase5_synthetic_expansion"
+  },
+  {
+    "id": "pyt_009",
+    "domain": "Python Programming",
+    "question": "Write a Python function to find the two numbers in a list that sum to a target value.",
+    "answer": "```python\ndef two_sum(nums: list, target: int) -> list:\n    seen = {}\n    for i, num in enumerate(nums):\n        complement = target - num\n        if complement in seen:\n            return [seen[complement], i]\n        seen[num] = i\n    return []\n```",
+    "source": "phase5_synthetic_expansion"
+  },
+  {
+    "id": "math_gen_011",
+    "domain": "Mathematics & Arithmetic",
+    "question": "Calculate: 12 multiplied by 5.",
+    "answer": "12 * 5 = 60. Step-by-step: (10 * 5) + (2 * 5) = 60.",
+    "source": "synthetic_math_generator"
+  },
+  {
+    "id": "mac_007",
+    "domain": "Machine Learning & Optimization",
+    "question": "Explain the vanishing gradient problem and how residual connections solve it.",
+    "answer": "In deep networks, repeated matrix multiplications can cause gradients to shrink exponentially toward zero; residual skip connections provide identity gradient highways allowing gradients to flow unimpeded directly to earlier layers.",
+    "source": "phase5_synthetic_expansion"
+  },
+  {
+    "id": "math_gen_084",
+    "domain": "Mathematics & Arithmetic",
+    "question": "Calculate: 12 percent of 250.",
+    "answer": "12% of 250 = 30. Step-by-step: (12 / 100) * 250 = 30.",
+    "source": "synthetic_math_generator"
+  },
+  {
+    "id": "pyt_003",
+    "domain": "Python Programming",
+    "question": "Write a Python function to check if a number is prime.",
+    "answer": "```python\ndef is_prime(n: int) -> bool:\n    if n < 2:\n        return False\n    for i in range(2, int(n**0.5) + 1):\n        if n % i == 0:\n            return False\n    return True\n```",
+    "source": "phase5_synthetic_expansion"
+  },
+  {
+    "id": "math_gen_010",
+    "domain": "Mathematics & Arithmetic",
+    "question": "Calculate: 12 multiplied by 4.",
+    "answer": "12 * 4 = 48. Step-by-step: (10 * 4) + (2 * 4) = 48.",
+    "source": "synthetic_math_generator"
+  },
+  {
+    "id": "prog_gen_123",
+    "domain": "Python Programming",
+    "question": "Given the list [32, 80, 44, 5], what is the maximum value and how is it found?",
+    "answer": "The maximum value is 80. It is found by iterating through the list and tracking the highest number seen: max([32, 80, 44, 5]) = 80.",
+    "source": "synthetic_prog_generator"
+  },
+  {
+    "id": "math_gen_117",
+    "domain": "Mathematics & Arithmetic",
+    "question": "Calculate: 12 percent of 400.",
+    "answer": "12% of 400 = 48. Step-by-step: (12 / 100) * 400 = 48.",
+    "source": "synthetic_math_generator"
+  },
+  {
+    "id": "prog_gen_127",
+    "domain": "Python Programming",
+    "question": "Given the list [85, 14, 37, 70], what is the maximum value and how is it found?",
+    "answer": "The maximum value is 85. It is found by iterating through the list and tracking the highest number seen: max([85, 14, 37, 70]) = 85.",
+    "source": "synthetic_prog_generator"
+  },
+  {
+    "id": "mac_013",
+    "domain": "Machine Learning & Optimization",
+    "question": "Explain the trade-off between bias and variance.",
+    "answer": "High bias causes underfitting by oversimplifying the underlying data patterns, while high variance causes overfitting by modeling random noise; optimal models balance both to minimize generalization error.",
+    "source": "phase5_synthetic_expansion"
+  },
+  {
+    "id": "math_gen_054",
+    "domain": "Mathematics & Arithmetic",
+    "question": "Calculate: 17 multiplied by 8.",
+    "answer": "17 * 8 = 136. Step-by-step: (10 * 8) + (7 * 8) = 136.",
+    "source": "synthetic_math_generator"
+  },
+  {
+    "id": "math_gen_022",
+    "domain": "Mathematics & Arithmetic",
+    "question": "Calculate: 13 multiplied by 8.",
+    "answer": "13 * 8 = 104. Step-by-step: (10 * 8) + (3 * 8) = 104.",
+    "source": "synthetic_math_generator"
+  },
+  {
+    "id": "math_gen_075",
+    "domain": "Mathematics & Arithmetic",
+    "question": "Calculate: 20 percent of 200.",
+    "answer": "20% of 200 = 40. Step-by-step: (20 / 100) * 200 = 40.",
+    "source": "synthetic_math_generator"
+  },
+  {
+    "id": "math_gen_082",
+    "domain": "Mathematics & Arithmetic",
+    "question": "Calculate: 5 percent of 250.",
+    "answer": "5% of 250 = 12. Step-by-step: (5 / 100) * 250 = 12.",
+    "source": "synthetic_math_generator"
+  },
+  {
+    "id": "math_gen_086",
+    "domain": "Mathematics & Arithmetic",
+    "question": "Calculate: 20 percent of 250.",
+    "answer": "20% of 250 = 50. Step-by-step: (20 / 100) * 250 = 50.",
+    "source": "synthetic_math_generator"
+  },
+  {
+    "id": "mat_008",
+    "domain": "Mathematics & Arithmetic",
+    "question": "Solve for y: 4y - 12 = 28.",
+    "answer": "y = 10. Step-by-step: Add 12: 4y = 40. Divide by 4: y = 10.",
+    "source": "phase5_synthetic_expansion"
+  },
+  {
+    "id": "p4_033",
+    "domain": "Phase 4 Legacy Curriculum",
+    "question": "Write Python code to perform binary search on a sorted list.",
+    "answer": "```python\ndef binary_search(lst, target):\n    low, high = 0, len(lst) - 1\n    while low <= high:\n        mid = (low + high) // 2\n        if lst[mid] == target:\n            return mid\n        elif lst[mid] < target:\n            low = mid + 1\n        else:\n            high = mid - 1\n    return -1\n```",
+    "source": "curated_phase4"
+  },
+  {
+    "id": "log_017",
+    "domain": "Logical & Algorithmic Principles",
+    "question": "Explain the concept of a binary search and its precondition.",
+    "answer": "Binary search finds a target in O(log N) time by repeatedly dividing the search interval in half; its mandatory precondition is that the input array must be sorted.",
+    "source": "phase5_synthetic_expansion"
+  },
+  {
+    "id": "math_gen_025",
+    "domain": "Mathematics & Arithmetic",
+    "question": "Calculate: 14 multiplied by 3.",
+    "answer": "14 * 3 = 42. Step-by-step: (10 * 3) + (4 * 3) = 42.",
+    "source": "synthetic_math_generator"
+  },
+  {
+    "id": "sum_001",
+    "domain": "Summarization & Synthesis",
+    "question": "Summarize why autoregressive Transformers generate text sequentially.",
+    "answer": "Autoregressive generation requires each output token to condition on all prior tokens via causal attention masking. Because token n+1 depends on the sampled identity of token n, token generation is inherently sequential during inference.",
+    "source": "phase5_synthetic_expansion"
+  },
+  {
+    "id": "prog_gen_157",
+    "domain": "Python Programming",
+    "question": "Given the list [3, 78, 81, 43, 66, 96, 69], what is the maximum value and how is it found?",
+    "answer": "The maximum value is 96. It is found by iterating through the list and tracking the highest number seen: max([3, 78, 81, 43, 66, 96, 69]) = 96.",
+    "source": "synthetic_prog_generator"
+  },
+  {
+    "id": "mat_017",
+    "domain": "Mathematics & Arithmetic",
+    "question": "What is 18% of 500?",
+    "answer": "18% of 500 = 90. Step-by-step: 0.18 * 500 = 18 * 5 = 90.",
+    "source": "phase5_synthetic_expansion"
+  },
+  {
+    "id": "p4_028",
+    "domain": "Phase 4 Legacy Curriculum",
+    "question": "Write Python code to reverse a string.",
+    "answer": "```python\ndef reverse_string(s):\n    return s[::-1]\n```",
+    "source": "curated_phase4"
+  },
+  {
+    "id": "sum_006",
+    "domain": "Summarization & Synthesis",
+    "question": "Summarize the difference between pre-training and fine-tuning in modern language models.",
+    "answer": "Pre-training trains a randomly initialized model on massive raw text datasets using self-supervised next-token prediction to acquire general knowledge, while fine-tuning adapts the pre-trained weights to specific task domains or conversational alignment using curated instruction datasets.",
+    "source": "phase5_synthetic_expansion"
+  },
+  {
+    "id": "prog_gen_145",
+    "domain": "Python Programming",
+    "question": "Given the list [23, 74, 56, 70, 64, 13], what is the maximum value and how is it found?",
+    "answer": "The maximum value is 74. It is found by iterating through the list and tracking the highest number seen: max([23, 74, 56, 70, 64, 13]) = 74.",
+    "source": "synthetic_prog_generator"
+  },
+  {
+    "id": "log_018",
+    "domain": "Logical & Algorithmic Principles",
+    "question": "What is amortized time complexity in dynamic arrays?",
+    "answer": "Amortized time is the average time per operation over a sequence of operations; dynamic array appends are O(1) amortized because expensive O(N) resizes occur exponentially infrequently.",
+    "source": "phase5_synthetic_expansion"
+  },
+  {
+    "id": "math_gen_108",
+    "domain": "Mathematics & Arithmetic",
+    "question": "Calculate: 20 percent of 350.",
+    "answer": "20% of 350 = 70. Step-by-step: (20 / 100) * 350 = 70.",
+    "source": "synthetic_math_generator"
+  },
+  {
+    "id": "math_gen_056",
+    "domain": "Mathematics & Arithmetic",
+    "question": "Calculate: 18 multiplied by 2.",
+    "answer": "18 * 2 = 36. Step-by-step: (10 * 2) + (8 * 2) = 36.",
+    "source": "synthetic_math_generator"
+  },
+  {
+    "id": "math_gen_104",
+    "domain": "Mathematics & Arithmetic",
+    "question": "Calculate: 5 percent of 350.",
+    "answer": "5% of 350 = 17. Step-by-step: (5 / 100) * 350 = 17.",
+    "source": "synthetic_math_generator"
+  },
+  {
+    "id": "prog_gen_165",
+    "domain": "Python Programming",
+    "question": "Given the list [64, 29, 10, 91, 36, 8, 60, 93], what is the maximum value and how is it found?",
+    "answer": "The maximum value is 93. It is found by iterating through the list and tracking the highest number seen: max([64, 29, 10, 91, 36, 8, 60, 93]) = 93.",
+    "source": "synthetic_prog_generator"
+  },
+  {
+    "id": "math_gen_093",
+    "domain": "Mathematics & Arithmetic",
+    "question": "Calculate: 5 percent of 300.",
+    "answer": "5% of 300 = 15. Step-by-step: (5 / 100) * 300 = 15.",
+    "source": "synthetic_math_generator"
+  },
+  {
+    "id": "tra_007",
+    "domain": "Transformer Architecture",
+    "question": "Why do modern Transformers use Pre-LayerNorm instead of Post-LayerNorm?",
+    "answer": "Pre-LayerNorm applies normalization before attention and MLP sub-blocks rather than after the residual addition, ensuring clean identity paths through the residual stream and eliminating the need for warmups.",
+    "source": "phase5_synthetic_expansion"
+  },
+  {
+    "id": "p4_036",
+    "domain": "Phase 4 Legacy Curriculum",
+    "question": "Summarize the key trade-off of factorized low-rank MLPs in one sentence.",
+    "answer": "Factorized low-rank MLPs drastically reduce parameter memory footprints by decomposing dense projections while maintaining intermediate channel width, at the expense of adding sequential matrix kernel invocations.",
+    "source": "curated_phase4"
+  },
+  {
+    "id": "log_016",
+    "domain": "Logical & Algorithmic Principles",
+    "question": "What is Memoization in recursive algorithms?",
+    "answer": "Memoization is a top-down optimization technique that stores the return values of expensive function calls keyed by input arguments to avoid repeating identical subcomputations.",
+    "source": "phase5_synthetic_expansion"
+  },
+  {
+    "id": "mat_007",
+    "domain": "Mathematics & Arithmetic",
+    "question": "What is 35% of 600?",
+    "answer": "35% of 600 = 210. Step-by-step: 0.35 * 600 = 35 * 6 = 210.",
+    "source": "phase5_synthetic_expansion"
+  },
+  {
+    "id": "math_gen_001",
+    "domain": "Mathematics & Arithmetic",
+    "question": "Calculate: 11 multiplied by 3.",
+    "answer": "11 * 3 = 33. Step-by-step: (10 * 3) + (1 * 3) = 33.",
+    "source": "synthetic_math_generator"
+  },
+  {
+    "id": "math_gen_009",
+    "domain": "Mathematics & Arithmetic",
+    "question": "Calculate: 12 multiplied by 3.",
+    "answer": "12 * 3 = 36. Step-by-step: (10 * 3) + (2 * 3) = 36.",
+    "source": "synthetic_math_generator"
+  },
+  {
+    "id": "tra_003",
+    "domain": "Transformer Architecture",
+    "question": "What is Grouped-Query Attention (GQA) and how does it compare to MHA and MQA?",
+    "answer": "Multi-Head Attention has equal query and KV heads; Multi-Query Attention shares a single KV head across all query heads; Grouped-Query Attention groups multiple query heads per KV head (e.g. 2:1 or 8:1), balancing KV cache memory savings and representational capacity.",
+    "source": "phase5_synthetic_expansion"
+  },
+  {
+    "id": "math_gen_006",
+    "domain": "Mathematics & Arithmetic",
+    "question": "Calculate: 11 multiplied by 8.",
+    "answer": "11 * 8 = 88. Step-by-step: (10 * 8) + (1 * 8) = 88.",
+    "source": "synthetic_math_generator"
+  },
+  {
+    "id": "math_gen_052",
+    "domain": "Mathematics & Arithmetic",
+    "question": "Calculate: 17 multiplied by 6.",
+    "answer": "17 * 6 = 102. Step-by-step: (10 * 6) + (7 * 6) = 102.",
+    "source": "synthetic_math_generator"
+  },
+  {
+    "id": "prog_gen_137",
+    "domain": "Python Programming",
+    "question": "Given the list [62, 80, 74, 19, 63], what is the maximum value and how is it found?",
+    "answer": "The maximum value is 80. It is found by iterating through the list and tracking the highest number seen: max([62, 80, 74, 19, 63]) = 80.",
+    "source": "synthetic_prog_generator"
+  },
+  {
+    "id": "prog_gen_131",
+    "domain": "Python Programming",
+    "question": "Given the list [82, 37, 81, 46, 31], what is the maximum value and how is it found?",
+    "answer": "The maximum value is 82. It is found by iterating through the list and tracking the highest number seen: max([82, 37, 81, 46, 31]) = 82.",
+    "source": "synthetic_prog_generator"
+  },
+  {
+    "id": "nlp_011",
+    "domain": "NLP & Tokenization",
+    "question": "What is the difference between extractive and abstractive summarization?",
+    "answer": "Extractive summarization directly copies key sentences from the original source text, while abstractive summarization generates novel phrasing and synthetic sentences to synthesize the core message.",
+    "source": "phase5_synthetic_expansion"
+  },
+  {
+    "id": "prog_gen_153",
+    "domain": "Python Programming",
+    "question": "Given the list [7, 41, 20, 62, 84, 32, 54], what is the maximum value and how is it found?",
+    "answer": "The maximum value is 84. It is found by iterating through the list and tracking the highest number seen: max([7, 41, 20, 62, 84, 32, 54]) = 84.",
+    "source": "synthetic_prog_generator"
+  },
+  {
+    "id": "prog_gen_143",
+    "domain": "Python Programming",
+    "question": "Given the list [22, 71, 73, 42, 58, 2], what is the maximum value and how is it found?",
+    "answer": "The maximum value is 73. It is found by iterating through the list and tracking the highest number seen: max([22, 71, 73, 42, 58, 2]) = 73.",
+    "source": "synthetic_prog_generator"
+  },
+  {
+    "id": "pyt_008",
+    "domain": "Python Programming",
+    "question": "Write a Python function to remove duplicate elements from a list while preserving order.",
+    "answer": "```python\ndef remove_duplicates(items: list) -> list:\n    seen = set()\n    result = []\n    for item in items:\n        if item not in seen:\n            seen.add(item)\n            result.append(item)\n    return result\n```",
+    "source": "phase5_synthetic_expansion"
+  },
+  {
+    "id": "mat_016",
+    "domain": "Mathematics & Arithmetic",
+    "question": "Calculate: (15 * 4) + (20 * 3).",
+    "answer": "(15 * 4) + (20 * 3) = 60 + 60 = 120.",
+    "source": "phase5_synthetic_expansion"
+  },
+  {
+    "id": "p4_023",
+    "domain": "Phase 4 Legacy Curriculum",
+    "question": "What is the next number in the sequence: 2, 4, 8, 16, ...?",
+    "answer": "Each term doubles the previous term (powers of 2), so the next number is 16 * 2 = 32.",
+    "source": "curated_phase4"
+  },
+  {
+    "id": "p4_035",
+    "domain": "Phase 4 Legacy Curriculum",
+    "question": "Write Python code to compute the nth Fibonacci number using dynamic programming.",
+    "answer": "```python\ndef fibonacci(n):\n    if n <= 0:\n        return 0\n    if n == 1:\n        return 1\n    a, b = 0, 1\n    for _ in range(2, n + 1):\n        a, b = b, a + b\n    return b\n```",
+    "source": "curated_phase4"
+  }
+]

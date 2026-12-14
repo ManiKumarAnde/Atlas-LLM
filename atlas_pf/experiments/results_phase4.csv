@@ -1,0 +1,6 @@
+model_name,steps,val_loss,val_ppl,overall_quality,reasoning_quality,programming_quality,quality_retention_pct,quality_per_m_params,total_params,mlp_params,mlp_reduction_pct,total_reduction_pct
+Dense SwiGLU (R=1024),5000,4.6048,99.97,3.31,2.5,1.12,100.0,0.66,5024000,3145728,0.0,0.0
+Reduced-Width (R=256),5000,5.0621,157.92,3.24,2.65,1.12,98.11,1.22,2664704,786432,75.0,46.96
+Reduced-Width (R=384),5000,4.6015,99.64,3.27,2.65,1.0,98.78,1.07,3057920,1179648,62.5,39.13
+Factorized Low-Rank (r=32),5000,5.0512,156.21,3.24,2.45,1.44,98.12,1.37,2369792,491520,84.38,52.83
+Factorized Low-Rank (r=64),5000,5.1383,170.42,3.17,2.5,1.25,95.83,1.11,2861312,983040,68.75,43.05

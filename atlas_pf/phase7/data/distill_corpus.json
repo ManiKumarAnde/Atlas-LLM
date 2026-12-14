@@ -1,0 +1,62 @@
+[
+  {
+    "id": "distill_01",
+    "question": "What is the purpose of an activation function in neural networks?",
+    "answer": "Activation functions introduce non-linearities, enabling deep networks to learn complex functions beyond linear combinations.",
+    "text": "Question: What is the purpose of an activation function in neural networks?\nAnswer: Activation functions introduce non-linearities, enabling deep networks to learn complex functions beyond linear combinations."
+  },
+  {
+    "id": "distill_02",
+    "question": "How does causal self-attention differ from bidirectional self-attention?",
+    "answer": "Causal self-attention uses an upper-triangular mask to prevent tokens from attending to subsequent positions, preserving the autoregressive property.",
+    "text": "Question: How does causal self-attention differ from bidirectional self-attention?\nAnswer: Causal self-attention uses an upper-triangular mask to prevent tokens from attending to subsequent positions, preserving the autoregressive property."
+  },
+  {
+    "id": "distill_03",
+    "question": "Explain the difference between parameters and hyperparameters.",
+    "answer": "Parameters are internal weights learned during training, whereas hyperparameters are configuration settings defined before training begins.",
+    "text": "Question: Explain the difference between parameters and hyperparameters.\nAnswer: Parameters are internal weights learned during training, whereas hyperparameters are configuration settings defined before training begins."
+  },
+  {
+    "id": "distill_04",
+    "question": "What is the role of the learning rate in gradient descent?",
+    "answer": "The learning rate controls the step size taken along the gradient direction to update parameters at each iteration.",
+    "text": "Question: What is the role of the learning rate in gradient descent?\nAnswer: The learning rate controls the step size taken along the gradient direction to update parameters at each iteration."
+  },
+  {
+    "id": "distill_05",
+    "question": "What is the difference between batch gradient descent and stochastic gradient descent?",
+    "answer": "Batch gradient descent computes gradients over the entire dataset, while stochastic gradient descent updates parameters using a single example or mini-batch.",
+    "text": "Question: What is the difference between batch gradient descent and stochastic gradient descent?\nAnswer: Batch gradient descent computes gradients over the entire dataset, while stochastic gradient descent updates parameters using a single example or mini-batch."
+  },
+  {
+    "id": "distill_06",
+    "question": "Why are positional encodings necessary in Transformers?",
+    "answer": "Since self-attention is permutation-equivariant, positional encodings provide the model with information about the order of tokens in the sequence.",
+    "text": "Question: Why are positional encodings necessary in Transformers?\nAnswer: Since self-attention is permutation-equivariant, positional encodings provide the model with information about the order of tokens in the sequence."
+  },
+  {
+    "id": "distill_07",
+    "question": "What is weight decay in AdamW optimizer?",
+    "answer": "Weight decay applies L2 regularization directly to parameter updates rather than mixing it with momentum and second-moment estimates.",
+    "text": "Question: What is weight decay in AdamW optimizer?\nAnswer: Weight decay applies L2 regularization directly to parameter updates rather than mixing it with momentum and second-moment estimates."
+  },
+  {
+    "id": "distill_08",
+    "question": "What is cosine learning rate decay?",
+    "answer": "Cosine annealing gradually reduces the learning rate following a cosine curve from its peak value down to a minimum floor.",
+    "text": "Question: What is cosine learning rate decay?\nAnswer: Cosine annealing gradually reduces the learning rate following a cosine curve from its peak value down to a minimum floor."
+  },
+  {
+    "id": "distill_09",
+    "question": "What does perplexity measure in language modeling?",
+    "answer": "Perplexity is the exponentiated cross-entropy loss, representing how well a probability model predicts a sample of text.",
+    "text": "Question: What does perplexity measure in language modeling?\nAnswer: Perplexity is the exponentiated cross-entropy loss, representing how well a probability model predicts a sample of text."
+  },
+  {
+    "id": "distill_10",
+    "question": "How does low-rank matrix approximation work?",
+    "answer": "Low-rank approximation decomposes a large matrix into two smaller factor matrices whose product approximates the original matrix with fewer parameters.",
+    "text": "Question: How does low-rank matrix approximation work?\nAnswer: Low-rank approximation decomposes a large matrix into two smaller factor matrices whose product approximates the original matrix with fewer parameters."
+  }
+]

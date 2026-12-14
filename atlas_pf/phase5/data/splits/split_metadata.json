@@ -1,0 +1,55 @@
+{
+  "random_seed": 42,
+  "total_catalog_size": 350,
+  "train_size": 244,
+  "val_size": 52,
+  "test_size": 54,
+  "train_pct": 69.7,
+  "val_pct": 14.9,
+  "test_pct": 15.4,
+  "leakage_train_val": 0,
+  "leakage_train_test": 0,
+  "leakage_val_test": 0,
+  "domain_distribution": {
+    "Logical & Algorithmic Principles": 20,
+    "Mathematics & Arithmetic": 140,
+    "Machine Learning & Optimization": 20,
+    "Transformer Architecture": 20,
+    "Python Programming": 70,
+    "Summarization & Synthesis": 10,
+    "Structured Generation": 10,
+    "NLP & Tokenization": 20,
+    "Phase 4 Legacy Curriculum": 40
+  },
+  "train_domain_distribution": {
+    "Logical & Algorithmic Principles": 15,
+    "Mathematics & Arithmetic": 96,
+    "Machine Learning & Optimization": 15,
+    "Transformer Architecture": 16,
+    "Python Programming": 45,
+    "Summarization & Synthesis": 8,
+    "Structured Generation": 7,
+    "NLP & Tokenization": 13,
+    "Phase 4 Legacy Curriculum": 29
+  },
+  "val_domain_distribution": {
+    "Mathematics & Arithmetic": 24,
+    "Python Programming": 13,
+    "Machine Learning & Optimization": 2,
+    "Phase 4 Legacy Curriculum": 5,
+    "Logical & Algorithmic Principles": 3,
+    "Summarization & Synthesis": 2,
+    "Transformer Architecture": 2,
+    "NLP & Tokenization": 1
+  },
+  "test_domain_distribution": {
+    "Transformer Architecture": 2,
+    "Mathematics & Arithmetic": 20,
+    "Python Programming": 12,
+    "NLP & Tokenization": 6,
+    "Machine Learning & Optimization": 3,
+    "Phase 4 Legacy Curriculum": 6,
+    "Logical & Algorithmic Principles": 2,
+    "Structured Generation": 3
+  }
+}

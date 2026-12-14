@@ -1,0 +1,4 @@
+architecture,mlp_type,mlp_rank,total_parameters,mlp_parameters,mlp_reduction_percent,dataset_size,seed,learning_rate,weight_decay,dropout,best_step,best_val_loss,perplexity,quality_score,quality_retention,reasoning_score,programming_score,inference_tokens_per_second,memory_mb
+Dense SwiGLU (R=1024),dense_swiglu,1024,5024000,3145728,0.0,Dataset C (Large ~350ex),42,0.001,0.01,0.0,400,1.1831,3.26,2.3,100.0,1.42,1.0,325.83,19.17
+Reduced-Width (R=384),lowrank_gated,384,3057920,1179648,62.5,Dataset C (Large ~350ex),42,0.001,0.01,0.0,400,1.1724,3.23,2.24,97.39,1.0,1.0,442.51,11.67
+Factorized (r=32),factorized_gated,32,2369792,491520,84.38,Dataset C (Large ~350ex),42,0.001,0.01,0.0,400,1.1981,3.31,2.18,94.78,0.92,1.0,291.68,9.04

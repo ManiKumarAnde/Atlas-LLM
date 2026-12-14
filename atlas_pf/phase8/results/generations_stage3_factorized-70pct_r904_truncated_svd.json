@@ -1,0 +1,137 @@
+[
+    {
+        "prompt_id": "gen_01",
+        "category": "general_knowledge",
+        "prompt": "What is the capital of France and what river flows through it?",
+        "response": "\u82e5\u60a8 Rencontre\u82e5\u60a8",
+        "generated_tokens": 3,
+        "latency_seconds": 3.2453,
+        "tokens_per_second": 0.92
+    },
+    {
+        "prompt_id": "gen_02",
+        "category": "general_knowledge",
+        "prompt": "What element has the chemical symbol 'Au' on the periodic table?",
+        "response": "\u82e5\u60a8 Rencontre\u82e5\u60a8",
+        "generated_tokens": 3,
+        "latency_seconds": 3.2673,
+        "tokens_per_second": 0.92
+    },
+    {
+        "prompt_id": "gen_03",
+        "category": "general_knowledge",
+        "prompt": "Who proposed the general theory of relativity in 1915?",
+        "response": "\u82e5\u60a8 Rencontre\u82e5\u60a8",
+        "generated_tokens": 3,
+        "latency_seconds": 3.2891,
+        "tokens_per_second": 0.91
+    },
+    {
+        "prompt_id": "logic_01",
+        "category": "logical_reasoning",
+        "prompt": "All mammals are warm-blooded. All dogs are mammals. Are all dogs warm-blooded? Answer 'Yes' or 'No'.",
+        "response": "\u0e27\u0e32\u0e14 Rencontre\u82e5\u60a8",
+        "generated_tokens": 3,
+        "latency_seconds": 4.0424,
+        "tokens_per_second": 0.74
+    },
+    {
+        "prompt_id": "logic_02",
+        "category": "logical_reasoning",
+        "prompt": "If it rains, the grass gets wet. The grass is dry. Did it rain? Answer 'No' or 'Yes'.",
+        "response": "\u0e27\u0e32\u0e14 Rencontre\u82e5\u60a8",
+        "generated_tokens": 3,
+        "latency_seconds": 3.972,
+        "tokens_per_second": 0.76
+    },
+    {
+        "prompt_id": "logic_03",
+        "category": "logical_reasoning",
+        "prompt": "A is taller than B. B is taller than C. Is C taller than A? Answer 'Yes' or 'No'.",
+        "response": "\u0e27\u0e32\u0e14 Rencontre p\u00e9rdida",
+        "generated_tokens": 3,
+        "latency_seconds": 3.9608,
+        "tokens_per_second": 0.76
+    },
+    {
+        "prompt_id": "math_01",
+        "category": "mathematics",
+        "prompt": "Calculate: 45 + 57 = ?",
+        "response": "\u82e5\u60a8 Rencontre\u0e27\u0e32\u0e14",
+        "generated_tokens": 3,
+        "latency_seconds": 3.1007,
+        "tokens_per_second": 0.97
+    },
+    {
+        "prompt_id": "math_02",
+        "category": "mathematics",
+        "prompt": "Calculate: 144 / 12 = ?",
+        "response": "\u0e27\u0e32\u0e14 Rencontre p\u00e9rdida",
+        "generated_tokens": 3,
+        "latency_seconds": 3.1578,
+        "tokens_per_second": 0.95
+    },
+    {
+        "prompt_id": "math_03",
+        "category": "mathematics",
+        "prompt": "Calculate: 15 * 14 = ?",
+        "response": "\u82e5\u60a8 Rencontre\u0e27\u0e32\u0e14",
+        "generated_tokens": 3,
+        "latency_seconds": 3.0937,
+        "tokens_per_second": 0.97
+    },
+    {
+        "prompt_id": "py_01",
+        "category": "python",
+        "prompt": "Write a Python function `is_even(n)` that returns True if n is even, False otherwise.",
+        "response": "\u0e27\u0e32\u0e14 p\u00e9rdida Mourinho",
+        "generated_tokens": 3,
+        "latency_seconds": 3.6497,
+        "tokens_per_second": 0.82
+    },
+    {
+        "prompt_id": "py_02",
+        "category": "python",
+        "prompt": "Write a Python function `add(a, b)` that returns their sum.",
+        "response": "\u0e27\u0e32\u0e14 Rencontre p\u00e9rdida",
+        "generated_tokens": 3,
+        "latency_seconds": 3.273,
+        "tokens_per_second": 0.92
+    },
+    {
+        "prompt_id": "py_03",
+        "category": "python",
+        "prompt": "Write a Python function `reverse_str(s)` that returns the reversed string.",
+        "response": "\u0e27\u0e32\u0e14 Rencontre p\u00e9rdida",
+        "generated_tokens": 3,
+        "latency_seconds": 3.2852,
+        "tokens_per_second": 0.91
+    },
+    {
+        "prompt_id": "inst_01",
+        "category": "instruction_following",
+        "prompt": "Reply with exactly one word: 'CONFIRMED'. Do not add any punctuation or other words.",
+        "response": "\u0e27\u0e32\u0e14 Rencontre p\u00e9rdida",
+        "generated_tokens": 3,
+        "latency_seconds": 3.6248,
+        "tokens_per_second": 0.83
+    },
+    {
+        "prompt_id": "inst_02",
+        "category": "instruction_following",
+        "prompt": "List exactly 3 colors in a comma-separated format without spaces (e.g. red,blue,green).",
+        "response": "\u82e5\u60a8\u0e27\u0e32\u0e14 Rencontre",
+        "generated_tokens": 3,
+        "latency_seconds": 3.6743,
+        "tokens_per_second": 0.82
+    },
+    {
+        "prompt_id": "inst_03",
+        "category": "instruction_following",
+        "prompt": "Output the number 42 in JSON format: {\"value\": 42}. Output ONLY valid JSON.",
+        "response": "\u82e5\u60a8\u0e27\u0e32\u0e14 p\u00e9rdida",
+        "generated_tokens": 3,
+        "latency_seconds": 3.6843,
+        "tokens_per_second": 0.81
+    }
+]

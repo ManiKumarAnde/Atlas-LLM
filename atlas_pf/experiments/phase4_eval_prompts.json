@@ -1,0 +1,252 @@
+[
+  {
+    "id": 1,
+    "category": "general_knowledge",
+    "prompt": "Explain what a Transformer model is in simple terms."
+  },
+  {
+    "id": 2,
+    "category": "general_knowledge",
+    "prompt": "What is the purpose of attention in a Transformer?"
+  },
+  {
+    "id": 3,
+    "category": "general_knowledge",
+    "prompt": "Explain the difference between training and inference in a language model."
+  },
+  {
+    "id": 4,
+    "category": "general_knowledge",
+    "prompt": "What is an embedding in a neural network?"
+  },
+  {
+    "id": 5,
+    "category": "general_knowledge",
+    "prompt": "What is tokenization in natural language processing?"
+  },
+  {
+    "id": 6,
+    "category": "machine_learning",
+    "prompt": "What is overfitting and how can it be reduced?"
+  },
+  {
+    "id": 7,
+    "category": "machine_learning",
+    "prompt": "Explain the difference between supervised and unsupervised learning."
+  },
+  {
+    "id": 8,
+    "category": "machine_learning",
+    "prompt": "What is gradient descent and why is it used?"
+  },
+  {
+    "id": 9,
+    "category": "machine_learning",
+    "prompt": "Explain the purpose of a loss function."
+  },
+  {
+    "id": 10,
+    "category": "machine_learning",
+    "prompt": "What is weight decay in neural network optimization?"
+  },
+  {
+    "id": 11,
+    "category": "transformer_llm_concepts",
+    "prompt": "What is the role of the MLP or FFN inside a Transformer block?"
+  },
+  {
+    "id": 12,
+    "category": "transformer_llm_concepts",
+    "prompt": "What is GQA and why can it reduce attention memory?"
+  },
+  {
+    "id": 13,
+    "category": "transformer_llm_concepts",
+    "prompt": "What is the purpose of RMSNorm?"
+  },
+  {
+    "id": 14,
+    "category": "transformer_llm_concepts",
+    "prompt": "What is the purpose of the SwiGLU activation?"
+  },
+  {
+    "id": 15,
+    "category": "transformer_llm_concepts",
+    "prompt": "What is the KV cache in Transformer inference?"
+  },
+  {
+    "id": 16,
+    "category": "mathematics_arithmetic",
+    "prompt": "If a model processes 100 tokens per second, how many tokens can it process in 30 seconds?"
+  },
+  {
+    "id": 17,
+    "category": "mathematics_arithmetic",
+    "prompt": "A Transformer has 4 layers and each layer contains an attention block and an MLP block. How many MLP blocks are there?"
+  },
+  {
+    "id": 18,
+    "category": "mathematics_arithmetic",
+    "prompt": "If an architecture reduces its MLP parameters from 3.15 million to 0.79 million, approximately what percentage reduction is achieved?"
+  },
+  {
+    "id": 19,
+    "category": "mathematics_arithmetic",
+    "prompt": "What is 15 percent of 200?"
+  },
+  {
+    "id": 20,
+    "category": "mathematics_arithmetic",
+    "prompt": "Solve for x: 3 * x + 9 = 24."
+  },
+  {
+    "id": 21,
+    "category": "logical_reasoning",
+    "prompt": "Explain why fewer parameters do not necessarily mean faster inference."
+  },
+  {
+    "id": 22,
+    "category": "logical_reasoning",
+    "prompt": "What is the next number in the sequence: 2, 4, 8, 16, ...?"
+  },
+  {
+    "id": 23,
+    "category": "logical_reasoning",
+    "prompt": "Why is causal masking required in decoder-only language models?"
+  },
+  {
+    "id": 24,
+    "category": "logical_reasoning",
+    "prompt": "If all A are B, and all B are C, are all A necessarily C?"
+  },
+  {
+    "id": 25,
+    "category": "logical_reasoning",
+    "prompt": "What is the difference between Pre-Norm and Post-Norm in Transformers?"
+  },
+  {
+    "id": 26,
+    "category": "python_programming",
+    "prompt": "Write Python code to reverse a string."
+  },
+  {
+    "id": 27,
+    "category": "python_programming",
+    "prompt": "Write Python code to check if a string is a palindrome."
+  },
+  {
+    "id": 28,
+    "category": "python_programming",
+    "prompt": "Write Python code to find the largest number in a list."
+  },
+  {
+    "id": 29,
+    "category": "python_programming",
+    "prompt": "Write a Python function to check whether a number is prime."
+  },
+  {
+    "id": 30,
+    "category": "python_programming",
+    "prompt": "Write Python code to count the frequency of each element in a list."
+  },
+  {
+    "id": 31,
+    "category": "algorithmic_problems",
+    "prompt": "Write Python code to perform binary search on a sorted list."
+  },
+  {
+    "id": 32,
+    "category": "algorithmic_problems",
+    "prompt": "Write Python code to reverse a singly linked list."
+  },
+  {
+    "id": 33,
+    "category": "algorithmic_problems",
+    "prompt": "Write Python code to compute the nth Fibonacci number using dynamic programming."
+  },
+  {
+    "id": 34,
+    "category": "algorithmic_problems",
+    "prompt": "What is the time complexity of binary search on a sorted array?"
+  },
+  {
+    "id": 35,
+    "category": "algorithmic_problems",
+    "prompt": "What is autoregressive generation?"
+  },
+  {
+    "id": 36,
+    "category": "summarization",
+    "prompt": "Summarize the key trade-off of factorized low-rank MLPs in one sentence."
+  },
+  {
+    "id": 37,
+    "category": "summarization",
+    "prompt": "Explain what a Transformer model is in simple terms."
+  },
+  {
+    "id": 38,
+    "category": "summarization",
+    "prompt": "Explain the difference between training and inference in a language model."
+  },
+  {
+    "id": 39,
+    "category": "summarization",
+    "prompt": "What is overfitting and how can it be reduced?"
+  },
+  {
+    "id": 40,
+    "category": "summarization",
+    "prompt": "Explain why fewer parameters do not necessarily mean faster inference."
+  },
+  {
+    "id": 41,
+    "category": "instruction_following",
+    "prompt": "List three benefits of Grouped-Query Attention (GQA)."
+  },
+  {
+    "id": 42,
+    "category": "instruction_following",
+    "prompt": "Write Python code to reverse a string."
+  },
+  {
+    "id": 43,
+    "category": "instruction_following",
+    "prompt": "Write Python code to find the largest number in a list."
+  },
+  {
+    "id": 44,
+    "category": "instruction_following",
+    "prompt": "What is 15 percent of 200?"
+  },
+  {
+    "id": 45,
+    "category": "instruction_following",
+    "prompt": "Solve for x: 3 * x + 9 = 24."
+  },
+  {
+    "id": 46,
+    "category": "structured_generation",
+    "prompt": "Format the following key-value pairs as JSON: model: ATLAS-PF, params: 2.37M, rank: 32."
+  },
+  {
+    "id": 47,
+    "category": "structured_generation",
+    "prompt": "List three benefits of Grouped-Query Attention (GQA)."
+  },
+  {
+    "id": 48,
+    "category": "structured_generation",
+    "prompt": "Write Python code to reverse a string."
+  },
+  {
+    "id": 49,
+    "category": "structured_generation",
+    "prompt": "What is the next number in the sequence: 2, 4, 8, 16, ...?"
+  },
+  {
+    "id": 50,
+    "category": "structured_generation",
+    "prompt": "Explain the concept of temperature in language model sampling."
+  }
+]

@@ -1,0 +1,441 @@
+model_name,prompt_id,category,prompt,generated_response,latency_ms,tokens_per_sec,correctness,relevance,completeness,instruction_following,clarity,code_correctness,reasoning_correctness,overall_quality
+Dense SwiGLU (R=1024),1,general_knowledge,Explain what a Transformer model is in simple terms.,A Transformer is a deep neural network arctha nures thatontont,794.8558999996749,80.5177391273389,3.8,3.7,3.8,4.5,4.0,,,3.96
+Dense SwiGLU (R=1024),2,general_knowledge,What is the purpose of attention in a Transformer?,Attention dynamically calculates relevance weights between an a,658.9739000010013,97.1206902123176,3.8,3.8,3.0,4.5,3.2,,,3.66
+Dense SwiGLU (R=1024),3,general_knowledge,Explain the difference between training and inference in a language model.,Training updates model parameterns rs rarns rns rns rns rns rs,774.1855999993277,82.6675153865631,3.8,3.87,3.8,4.5,4.0,,,3.99
+Dense SwiGLU (R=1024),4,general_knowledge,What is an embedding in a neural network?,Gradient descent is an iteraing ithat tokeniffere ating fininin,586.3305999992008,109.15343664493587,2.8,1.0,3.0,4.5,3.2,,,2.9
+Dense SwiGLU (R=1024),5,general_knowledge,What is tokenization in natural language processing?,Tokenization is the process of breaking cof re re oss of ofofof,651.7308000002231,98.20005437824649,3.8,3.8,3.8,4.5,4.0,,,3.98
+Dense SwiGLU (R=1024),6,machine_learning,What is overfitting and how can it be reduced?,Overfiting hapurpos when a model learns noise in traing data ra,615.0452000001678,104.0573928550008,2.8,1.0,3.8,4.5,4.0,,,3.22
+Dense SwiGLU (R=1024),7,machine_learning,Explain the difference between supervised and unsupervised learning.,Supervised learning trains models on on pelamse lampelodelams p,716.1548999974912,89.36614131973991,3.8,3.95,3.0,4.5,3.2,,,3.69
+Dense SwiGLU (R=1024),8,machine_learning,What is gradient descent and why is it used?,Gradient descent is an iteraing ithappposite modelin on lang s,743.1532000009611,86.11952421104723,3.8,4.2,3.8,4.5,4.0,,,4.06
+Dense SwiGLU (R=1024),9,machine_learning,Explain the purpose of a loss function.,Traning upeurat model parameters by backpropagating loss gradis,606.8798999986029,105.45743894326922,3.8,3.8,3.0,4.5,3.2,,,3.66
+Dense SwiGLU (R=1024),10,machine_learning,What is weight decay in neural network optimization?,The KV cache stores precomputed Key and Value statates ofofofof,640.2545999990252,99.96023456933763,2.8,1.0,3.8,4.5,4.0,,,3.22
+Dense SwiGLU (R=1024),11,transformer_llm_concepts,What is the role of the MLP or FFN inside a Transformer block?,The MLP applies point-wise nonlinear transformatmatmatmatmatmat,675.236600000062,94.78159211155634,2.8,3.95,3.0,2.5,3.2,,,3.09
+Dense SwiGLU (R=1024),12,transformer_llm_concepts,What is GQA and why can it reduce attention memory?,Grouped-Query Attention shares key-value heads across mulizenqu,622.2675999997591,102.84964217970656,2.8,3.58,3.0,2.5,3.2,,,3.01
+Dense SwiGLU (R=1024),13,transformer_llm_concepts,What is the purpose of RMSNorm?,RMSNorm normalizes layer ing uation beformatel of pas tes thar,565.8863999997266,113.09690425504293,3.8,3.95,3.8,4.5,4.0,,,4.01
+Dense SwiGLU (R=1024),14,transformer_llm_concepts,What is the purpose of the SwiGLU activation?,SwiGLU combines the SiLU activation with elementwise multiplica,645.3876999985368,99.16519946095207,3.8,5.0,3.0,4.5,3.2,,,3.9
+Dense SwiGLU (R=1024),15,transformer_llm_concepts,What is the KV cache in Transformer inference?,The KV cache stores precomputed Key and Value states of past t,601.4053999970201,106.41740164008688,3.8,4.4,3.8,4.5,4.0,,,4.1
+Dense SwiGLU (R=1024),16,mathematics_arithmetic,"If a model processes 100 tokens per second, how many tokens can it process in 30 seconds?",100 tokens per seconeconeconeconeconeconeconeconeconeconeconeco,869.7462999989511,73.58467635916034,1.0,4.02,1.8,4.5,2.2,,1.0,2.54
+Dense SwiGLU (R=1024),17,mathematics_arithmetic,A Transformer has 4 layers and each layer contains an attention block and an MLP block. How many MLP blocks are there?,blofrererererererererererererererererererererererererererererer,904.5406999975967,70.75414074808359,1.5,1.0,1.8,3.0,2.2,,1.5,1.84
+Dense SwiGLU (R=1024),18,mathematics_arithmetic,"If an architecture reduces its MLP parameters from 3.15 million to 0.79 million, approximately what percentage reduction is achieved?",tis rl rl rl rl rl rl rl rl rl rl rl rl rl tis tis rl rl rl rl,925.6922000022314,69.13745195200492,1.0,1.0,3.0,4.5,2.5,,1.0,2.0
+Dense SwiGLU (R=1024),19,mathematics_arithmetic,What is 15 percent of 200?,15 percent of 20000 is calculated as (15 / 10) 15 * 200000000 2,681.0174999991432,93.97702702218449,3.0,5.0,3.8,4.5,4.0,,3.0,3.9
+Dense SwiGLU (R=1024),20,mathematics_arithmetic,Solve for x: 3 * x + 9 = 24.,Subtract 9 from both sides: 3 * x Dividsmid = 5.,432.55499999941094,113.28039208902157,5.0,1.0,3.8,4.5,4.0,,5.0,3.9
+Dense SwiGLU (R=1024),21,logical_reasoning,Explain why fewer parameters do not necessarily mean faster inference.,Overfiting happenened tween n parvis lisedisedisedisedisedisedi,711.8293999992602,89.90918329597866,2.5,1.0,3.0,3.0,3.2,,2.5,2.44
+Dense SwiGLU (R=1024),22,logical_reasoning,"What is the next number in the sequence: 2, 4, 8, 16, ...?","Each term doubles the previous term (powers of 2), of of of of",657.3960999994597,97.35378716127552,1.0,3.8,3.8,4.5,4.0,,1.0,2.86
+Dense SwiGLU (R=1024),23,logical_reasoning,Why is causal masking required in decoder-only language models?,Causal masking sequal conto mulantiparograt painsssssssssssssss,726.0026000003563,88.153954269542,2.0,3.95,3.0,3.0,3.2,,2.0,2.83
+Dense SwiGLU (R=1024),24,logical_reasoning,"If all A are B, and all B are C, are all A necessarily C?","Yes, by the transitive property of categorical logic, pahpahpah",675.7882999991125,94.7042143228642,5.0,1.0,3.0,4.5,3.2,,5.0,3.74
+Dense SwiGLU (R=1024),25,logical_reasoning,What is the difference between Pre-Norm and Post-Norm in Transformers?,Pre-Norm aplies norm balelization befor t-Nor tat-Nor thor thor,710.138200000074,90.12330275993227,3.0,3.87,3.0,4.5,3.2,,3.0,3.51
+Dense SwiGLU (R=1024),26,python_programming,Write Python code to reverse a string.,"````python
+def reverse_string(s):
+     return s[::-1]
+```",523.7961999991967,110.73008929825941,1.0,5.0,3.0,4.5,3.2,1.0,,2.94
+Dense SwiGLU (R=1024),27,python_programming,Write Python code to check if a string is a palindrome.,"```python
+def is_palindrome(s):
+    return s == s[:
+     1]  1]",665.0676999997813,96.23080477374114,1.0,4.2,3.0,4.5,3.2,1.0,,2.78
+Dense SwiGLU (R=1024),28,python_programming,Write Python code to find the largest number in a list.,"```python
+def fis_f fibonacci(n):
+      return s == s[:
+ 0, s[:",646.3451000017812,99.01831080613688,1.0,3.58,3.8,4.5,4.0,1.0,,2.81
+Dense SwiGLU (R=1024),29,python_programming,Write a Python function to check whether a number is prime.,"``````python
+def is_palindrome(s):
+      if n <= n <= <= <= <=",682.0360999990953,93.83667521423703,1.0,3.63,3.8,4.5,4.0,1.0,,2.83
+Dense SwiGLU (R=1024),30,python_programming,Write Python code to count the frequency of each element in a list.,"`````python
+def count_frequency(lst):",905.7533999985026,70.6594090622302,1.0,4.2,1.8,4.5,2.2,1.0,,2.58
+Dense SwiGLU (R=1024),31,algorithmic_problems,Write Python code to perform binary search on a sorted list.,"```python
+def reverse_string(s):
+  return s[::-1]",707.3409000004176,90.47971070238158,2.0,3.58,3.0,4.5,3.2,2.0,,3.05
+Dense SwiGLU (R=1024),32,algorithmic_problems,Write Python code to reverse a singly linked list.,"````python
+def reverse_linked_list(head):
+    prev = None
+ caca",646.6761000010592,98.9676284617526,1.0,4.91,3.0,4.5,3.2,1.0,,2.92
+Dense SwiGLU (R=1024),33,algorithmic_problems,Write Python code to compute the nth Fibonacci number using dynamic programming.,"```python
+def fis_f fibonaccccccccccccccccccccccccccccccccccccc",763.9809000029345,83.77172780072665,1.0,3.47,1.8,4.5,2.2,1.0,,2.43
+Dense SwiGLU (R=1024),34,algorithmic_problems,What is the time complexity of binary search on a sorted array?,Gradient descent is ang ithapperpose of cataior rauriorior iora,730.6272000023455,87.59597233691073,2.8,1.0,3.0,4.5,3.2,,,2.9
+Dense SwiGLU (R=1024),35,algorithmic_problems,What is autoregressive generation?,"Autoregressive grate process output sequences tokens by token,",678.4506000003603,94.33258663190217,3.8,4.2,3.0,4.5,3.2,,,3.74
+Dense SwiGLU (R=1024),36,summarization,Summarize the key trade-off of factorized low-rank MLPs in one sentence.,"With 4 layers and 1 15 pares of 2), 2):
+A 2):
+A 2):
+ 2):
+ 2):",769.9307999973826,83.12435351361131,2.8,1.0,3.8,4.5,4.0,,,3.22
+Dense SwiGLU (R=1024),37,summarization,Explain what a Transformer model is in simple terms.,A Transformer is a deep neural network arctha nures thatontont,702.4559000019508,91.10892228227034,3.8,3.7,3.8,4.5,4.0,,,3.96
+Dense SwiGLU (R=1024),38,summarization,Explain the difference between training and inference in a language model.,Training updates model parameterns rs rarns rns rns rns rns rs,761.431499999162,84.05220955538408,3.8,3.87,3.8,4.5,4.0,,,3.99
+Dense SwiGLU (R=1024),39,summarization,What is overfitting and how can it be reduced?,Overfiting hapurpos when a model learns noise in traing data ra,748.3922999999777,85.51664681745378,2.8,1.0,3.8,4.5,4.0,,,3.22
+Dense SwiGLU (R=1024),40,summarization,Explain why fewer parameters do not necessarily mean faster inference.,Overfiting happenened tween n parvis lisedisedisedisedisedisedi,775.2835999999661,82.55043702717663,2.8,1.0,3.0,2.5,3.2,,,2.5
+Dense SwiGLU (R=1024),41,instruction_following,List three benefits of Grouped-Query Attention (GQA).,"1. Reduces KV cache memory capacity during decoding.
+2. Lowecon",656.4082999975653,97.50029059693088,2.8,1.0,3.8,4.5,4.0,,,3.22
+Dense SwiGLU (R=1024),42,instruction_following,Write Python code to reverse a string.,"````python
+def reverse_string(s):
+     return s[::-1]
+```",533.6602999996103,108.68337030137403,2.8,5.0,3.0,2.5,3.2,,,3.3
+Dense SwiGLU (R=1024),43,instruction_following,Write Python code to find the largest number in a list.,"```python
+def fis_f fibonacci(n):
+      return s == s[:
+ 0, s[:",644.6795000010752,99.2741354423295,3.8,3.58,3.8,4.5,4.0,,,3.94
+Dense SwiGLU (R=1024),44,instruction_following,What is 15 percent of 200?,15 percent of 20000 is calculated as (15 / 10) 15 * 200000000 2,618.0179999973916,103.55685433154069,3.8,5.0,3.8,4.5,4.0,,,4.22
+Dense SwiGLU (R=1024),45,instruction_following,Solve for x: 3 * x + 9 = 24.,Subtract 9 from both sides: 3 * x Dividsmid = 5.,431.81380000169156,113.47483568104597,2.8,1.0,3.8,4.5,4.0,,,3.22
+Dense SwiGLU (R=1024),46,structured_generation,"Format the following key-value pairs as JSON: model: ATLAS-PF, params: 2.37M, rank: 32.","{""model"": ""ATLAS-PF"", "", "", "", "", "", "", "", "", "", "", "", "", "", "",",805.6256999989273,79.44135843740489,4.6,3.7,2.3,4.5,2.0,,,3.42
+Dense SwiGLU (R=1024),47,structured_generation,List three benefits of Grouped-Query Attention (GQA).,"1. Reduces KV cache memory capacity during decoding.
+2. Lowecon",627.5100999991992,101.99039027432654,2.8,1.0,3.8,4.5,4.0,,,3.22
+Dense SwiGLU (R=1024),48,structured_generation,Write Python code to reverse a string.,"````python
+def reverse_string(s):
+     return s[::-1]
+```",534.6725000017614,108.47761947698625,2.8,5.0,3.0,2.5,3.2,,,3.3
+Dense SwiGLU (R=1024),49,structured_generation,"What is the next number in the sequence: 2, 4, 8, 16, ...?","Each term doubles the previous term (powers of 2), of of of of",669.4099999986065,95.60657892791149,3.8,3.8,3.8,4.5,4.0,,,3.98
+Dense SwiGLU (R=1024),50,structured_generation,Explain the concept of temperature in language model sampling.,Temperarature scales the logit distribution befe trisope trisop,677.1364000014728,94.51566922094396,3.8,3.63,3.0,4.5,3.2,,,3.63
+Reduced-Width (R=256),1,general_knowledge,Explain what a Transformer model is in simple terms.,A Transformer is a deep neural network architecture that t t t,481.9134999997914,132.80391605553217,3.8,3.7,3.8,4.5,4.0,,,3.96
+Reduced-Width (R=256),2,general_knowledge,What is the purpose of attention in a Transformer?,Attention dynamicalllly calculates relevance weights betontwent,468.0932000010216,136.72490862900875,2.8,3.8,3.0,2.5,3.2,,,3.06
+Reduced-Width (R=256),3,general_knowledge,Explain the difference between training and inference in a language model.,Themodeler is trateteto d model is in in in in is is pary parye,559.0191999981471,114.48622873814018,3.8,3.87,3.8,4.5,4.0,,,3.99
+Reduced-Width (R=256),4,general_knowledge,What is an embedding in a neural network?,The pramethe redinedededediredededuce tentwe gredy al stof f pe,467.7633999999671,136.82130752428364,2.8,1.0,3.0,4.5,3.2,,,2.9
+Reduced-Width (R=256),5,general_knowledge,What is tokenization in natural language processing?,Tokenization is the process of breaking continuous raw textexte,478.4713000008196,133.75932892921765,3.8,3.8,3.0,4.5,3.2,,,3.66
+Reduced-Width (R=256),6,machine_learning,What is overfitting and how can it be reduced?,Overfiting happpens when a a model learns noise in training dap,452.41799999712384,141.46209921003776,2.8,1.0,3.8,4.5,4.0,,,3.22
+Reduced-Width (R=256),7,machine_learning,Explain the difference between supervised and unsupervised learning.,Subtract 9 from bothat s s preseses tof gredif grabmabmaby gif,538.3700000020326,118.87735200653522,2.8,1.0,3.8,4.5,4.0,,,3.22
+Reduced-Width (R=256),8,machine_learning,What is gradient descent and why is it used?,"Gradiededed d d and wieeeedused?
+AntiGrention dy-Query d d Expl",506.0640000010608,126.4662177113287,3.8,4.2,3.8,4.5,4.0,,,4.06
+Reduced-Width (R=256),9,machine_learning,Explain the purpose of a loss function.,"`````python
+def reverse_linked_list(head):
+   prev = None
+    c",442.10779999775696,144.76107410980921,2.8,1.0,3.0,2.5,3.2,,,2.5
+Reduced-Width (R=256),10,machine_learning,What is weight decay in neural network optimization?,The pral rametereduction is trimelof lon the losof ntmelax: ins,480.7723999983864,133.11912247919142,2.8,1.0,3.8,4.5,4.0,,,3.22
+Reduced-Width (R=256),11,transformer_llm_concepts,What is the role of the MLP or FFN inside a Transformer block?,The KV cache s precomputed Ked V stalutates oreleleleleleles or,515.679000000091,124.10821460635144,3.8,3.58,3.8,4.5,4.0,,,3.94
+Reduced-Width (R=256),12,transformer_llm_concepts,What is GQA and why can it reduce attention memory?,Grouped-Query Atention shares key-value heads acros multit hela,472.42650000043795,135.47080868651668,2.8,1.0,3.0,4.5,3.2,,,2.9
+Reduced-Width (R=256),13,transformer_llm_concepts,What is the purpose of RMSNorm?,RMSNorm normalizes layer inputs by their root mearean square wi,422.56089999864344,151.45745855853076,3.8,4.7,3.8,4.5,4.0,,,4.16
+Reduced-Width (R=256),14,transformer_llm_concepts,What is the purpose of the SwiGLU activation?,SwiGLU combines the SiLU activation with elementwise multiplica,449.7728999995161,142.29403327783612,3.8,5.0,3.0,4.5,3.2,,,3.9
+Reduced-Width (R=256),15,transformer_llm_concepts,What is the KV cache in Transformer inference?,The KV cache s precomputed Key and Valuere st of past tokens ac,452.3425000006682,141.48571049570947,3.8,4.4,3.8,4.5,4.0,,,4.1
+Reduced-Width (R=256),16,mathematics_arithmetic,"If a model processes 100 tokens per second, how many tokens can it process in 30 seconds?",10 tokens per second second tond tond tond tond tond tond tond,632.8116999975464,101.13593032532134,1.0,4.02,3.8,4.5,4.0,,1.0,2.9
+Reduced-Width (R=256),17,mathematics_arithmetic,A Transformer has 4 layers and each layer contains an attention block and an MLP block. How many MLP blocks are there?,"the?
+ the?
+ theachethethethethethethethethethethethethethetheth",707.3095000014291,90.48372742041595,1.5,3.4,1.8,3.0,2.2,,1.5,2.32
+Reduced-Width (R=256),18,mathematics_arithmetic,"If an architecture reduces its MLP parameters from 3.15 million to 0.79 million, approximately what percentage reduction is achieved?",we we at we we we we we we we we we we at we we we we we we we,729.0796999986924,87.78189819318078,1.0,1.0,3.0,4.5,2.5,,1.0,2.0
+Reduced-Width (R=256),19,mathematics_arithmetic,What is 15 percent of 200?,"15 pent of 200000 is calculated as (15 / 10.15 = 0.7492, which",413.0712999976822,154.93693219635233,3.0,4.2,3.8,4.5,4.0,,3.0,3.74
+Reduced-Width (R=256),20,mathematics_arithmetic,Solve for x: 3 * x + 9 = 24.,Subtract 9 from both sides: 3 * x = 15. Divide by 3: 3: x = 5.,422.97680000046967,151.30853512516273,5.0,1.0,3.8,4.5,4.0,,5.0,3.9
+Reduced-Width (R=256),21,logical_reasoning,Explain why fewer parameters do not necessarily mean faster inference.,"```python
+def count_frequency(lst):
+       couretouretretretret",544.2093999990902,117.60179078146572,2.5,1.0,1.8,3.0,2.2,,2.5,2.24
+Reduced-Width (R=256),22,logical_reasoning,"What is the next number in the sequence: 2, 4, 8, 16, ...?","Each term doubles the previous term (powers of 2), 2), 2), 2),",496.5200000006007,128.89712398276518,1.0,3.8,3.8,4.5,4.0,,1.0,2.86
+Reduced-Width (R=256),23,logical_reasoning,Why is causal masking required in decoder-only language models?,Causal masking sets future attention.,280.69760000289534,135.3770035782566,3.5,3.95,3.0,3.0,3.2,,3.5,3.43
+Reduced-Width (R=256),24,logical_reasoning,"If all A are B, and all B are C, are all A necessarily C?","Yes, by the transititive property of ceategorical logititititit",497.03470000167727,128.7636456766178,5.0,1.0,3.0,4.5,3.2,,5.0,3.74
+Reduced-Width (R=256),25,logical_reasoning,What is the difference between Pre-Norm and Post-Norm in Transformers?,Pre-Norm aplies normalization before theforefore the the the th,692.9387999989558,92.36024884173962,3.0,4.2,3.0,4.5,3.2,,3.0,3.58
+Reduced-Width (R=256),26,python_programming,Write Python code to reverse a string.,"`````python
+def reverse_string(s):
+      return s[::-1]
+`````",428.73750000217115,144.61063004679093,1.0,5.0,3.0,4.5,3.2,1.0,,2.94
+Reduced-Width (R=256),27,python_programming,Write Python code to check if a string is a palindrome.,"```python
+def is_palindrome(s):
+    return s === s[:
+ aret
+ are",489.04960000072606,130.86607166206656,1.0,4.2,3.0,4.5,3.2,1.0,,2.78
+Reduced-Width (R=256),28,python_programming,Write Python code to find the largest number in a list.,"```python
+def is_palindrome(s):
+      return s ==== s[:
+ s[:
+ s",489.552700000786,130.73158415814527,1.0,3.58,3.0,4.5,3.2,1.0,,2.65
+Reduced-Width (R=256),29,python_programming,Write a Python function to check whether a number is prime.,"```python
+def is_prime(n):",499.96570000075735,128.0087814022103,1.0,4.06,1.8,4.5,2.2,1.0,,2.55
+Reduced-Width (R=256),30,python_programming,Write Python code to count the frequency of each element in a list.,"```python
+def count_frequency(lst):
+    courethethethethethethe",529.773499998555,120.80634459853987,2.0,4.53,1.8,4.5,2.2,2.0,,3.05
+Reduced-Width (R=256),31,algorithmic_problems,Write Python code to perform binary search on a sorted list.,"```python
+def reverse_string(s):
+        return ===============",507.8188000006776,126.02920569288614,1.0,3.58,3.0,4.5,3.2,1.0,,2.65
+Reduced-Width (R=256),32,algorithmic_problems,Write Python code to reverse a singly linked list.,"````python
+def reverse_linked_list(head):
+ prev = None
+       c",470.5651000003854,136.00668642861015,1.0,4.91,3.0,4.5,3.2,1.0,,2.92
+Reduced-Width (R=256),33,algorithmic_problems,Write Python code to compute the nth Fibonacci number using dynamic programming.,"```python
+def fibonaci(n):
+               returetareth + + + +",575.5362000018067,111.20065080145974,1.0,3.47,3.0,4.5,3.2,1.0,,2.63
+Reduced-Width (R=256),34,algorithmic_problems,What is the time complexity of binary search on a sorted array?,"Groent d-ve lany wers rs , heacrent creductententententententen",574.4231999997282,111.41611271973395,2.8,1.0,3.0,4.5,3.2,,,2.9
+Reduced-Width (R=256),35,algorithmic_problems,What is autoregressive generation?,Autoregregregregregresive generation produces output sequences,430.69629999808967,148.59658650488493,2.8,4.2,3.0,2.5,3.2,,,3.14
+Reduced-Width (R=256),36,summarization,Summarize the key trade-off of factorized low-rank MLPs in one sentence.,Subtracthes met qusen id trontalin f relabelabelabelabelabelon,557.0480999995198,114.89133523667915,2.8,3.47,3.0,2.5,3.2,,,2.99
+Reduced-Width (R=256),37,summarization,Explain what a Transformer model is in simple terms.,A Transformer is a deep neural network architecture that t t t,480.6633999978658,133.14930989187894,3.8,3.7,3.8,4.5,4.0,,,3.96
+Reduced-Width (R=256),38,summarization,Explain the difference between training and inference in a language model.,Themodeler is trateteto d model is in in in in is is pary parye,589.4972999994934,108.56707910291532,3.8,3.87,3.8,4.5,4.0,,,3.99
+Reduced-Width (R=256),39,summarization,What is overfitting and how can it be reduced?,Overfiting happpens when a a model learns noise in training dap,451.6116000013426,141.7146946619833,2.8,1.0,3.8,4.5,4.0,,,3.22
+Reduced-Width (R=256),40,summarization,Explain why fewer parameters do not necessarily mean faster inference.,"```python
+def count_frequency(lst):
+       couretouretretretret",546.9143000009353,117.02016202518483,2.8,1.0,1.8,2.5,2.2,,,2.06
+Reduced-Width (R=256),41,instruction_following,List three benefits of Grouped-Query Attention (GQA).,"1. Reduces KV cache memory capacity during decoding.
+2. Lowerer",479.9170000005688,133.35639287611014,2.8,1.0,3.8,4.5,4.0,,,3.22
+Reduced-Width (R=256),42,instruction_following,Write Python code to reverse a string.,"`````python
+def reverse_string(s):
+      return s[::-1]
+`````",430.0805000020773,144.15905859414815,2.8,5.0,3.0,2.5,3.2,,,3.3
+Reduced-Width (R=256),43,instruction_following,Write Python code to find the largest number in a list.,"```python
+def is_palindrome(s):
+      return s ==== s[:
+ s[:
+ s",490.3880999991088,130.50887654108308,3.8,3.58,3.0,4.5,3.2,,,3.61
+Reduced-Width (R=256),44,instruction_following,What is 15 percent of 200?,"15 pent of 200000 is calculated as (15 / 10.15 = 0.7492, which",413.324899996951,154.8418689521781,3.8,4.2,3.8,4.5,4.0,,,4.06
+Reduced-Width (R=256),45,instruction_following,Solve for x: 3 * x + 9 = 24.,Subtract 9 from both sides: 3 * x = 15. Divide by 3: 3: x = 5.,422.9148999984318,151.3306814213387,2.8,1.0,3.8,4.5,4.0,,,3.22
+Reduced-Width (R=256),46,structured_generation,"Format the following key-value pairs as JSON: model: ATLAS-PF, params: 2.37M, rank: 32.","{""model"": ""ATLAS-PF"", "", ""pac"", ""pac"", "", "", "", "", "", "", ""pac"",",606.4862999992329,105.52587915024783,3.8,3.7,2.3,4.5,2.0,,,3.26
+Reduced-Width (R=256),47,structured_generation,List three benefits of Grouped-Query Attention (GQA).,"1. Reduces KV cache memory capacity during decoding.
+2. Lowerer",499.37189999764087,128.1609958435834,2.8,1.0,3.8,4.5,4.0,,,3.22
+Reduced-Width (R=256),48,structured_generation,Write Python code to reverse a string.,"`````python
+def reverse_string(s):
+      return s[::-1]
+`````",448.48580000325455,138.2429499430084,2.8,5.0,3.0,2.5,3.2,,,3.3
+Reduced-Width (R=256),49,structured_generation,"What is the next number in the sequence: 2, 4, 8, 16, ...?","Each term doubles the previous term (powers of 2), 2), 2), 2),",552.6758000014524,115.80025758289364,3.8,3.8,3.8,4.5,4.0,,,3.98
+Reduced-Width (R=256),50,structured_generation,Explain the concept of temperature in language model sampling.,Temperature scales the logit distribution befont-Qarararararara,513.714800003072,124.58274513332549,2.8,4.06,3.0,2.5,3.2,,,3.11
+Reduced-Width (R=384),1,general_knowledge,Explain what a Transformer model is in simple terms.,A Transforans mepeurate neduces the logit distribetion ditn dis,537.6047999998264,119.04655613197775,2.8,1.0,3.0,4.5,3.2,,,2.9
+Reduced-Width (R=384),2,general_knowledge,What is the purpose of attention in a Transformer?,Attentention dyng amicalcalculates relevance wenthe allenelelen,501.90289999954985,127.51470453758566,2.8,3.8,3.0,2.5,3.2,,,3.06
+Reduced-Width (R=384),3,general_knowledge,Explain the difference between training and inference in a language model.,Training updates model parameters rs rs rs rs rs rs rs lececece,591.5100000020175,108.19766360633245,3.8,3.87,3.8,4.5,4.0,,,3.99
+Reduced-Width (R=384),4,general_knowledge,What is an embedding in a neural network?,Overfitting happens when a model learns noise in training d dat,469.1378999996232,136.42044268870924,2.8,1.0,3.8,4.5,4.0,,,3.22
+Reduced-Width (R=384),5,general_knowledge,What is tokenization in natural language processing?,Tokenation in can ithe process of breaking continuous raw dinga,515.6664000023738,124.1112471157814,2.8,1.0,3.8,4.5,4.0,,,3.22
+Reduced-Width (R=384),6,machine_learning,What is overfitting and how can it be reduced?,Overfitting h h KV cache in Transforans inference in in in be i,531.9449999988137,120.31319027369884,3.8,3.7,3.8,4.5,4.0,,,3.96
+Reduced-Width (R=384),7,machine_learning,Explain the difference between supervised and unsupervised learning.,Supervised leat trning din data rather t t t t t ninininininini,564.6637000027113,113.34179972910017,3.8,3.95,3.8,4.5,4.0,,,4.01
+Reduced-Width (R=384),8,machine_learning,What is gradient descent and why is it used?,Gradient descent is an iterative optimization algorithm that up,477.6759000014863,133.9820577085862,3.8,4.2,3.0,4.5,3.2,,,3.74
+Reduced-Width (R=384),9,machine_learning,Explain the purpose of a loss function.,"```python
+def count_f imemon(n):
+      if n <= 0:
+        retur",470.6932000008237,135.96967196443035,2.8,1.0,3.0,4.5,3.2,,,2.9
+Reduced-Width (R=384),10,machine_learning,What is weight decay in neural network optimization?,Causal masking sets future atention weights to degation ives iv,573.9719999983208,111.50369704478133,3.8,3.7,3.8,4.5,4.0,,,3.96
+Reduced-Width (R=384),11,transformer_llm_concepts,What is the role of the MLP or FFN inside a Transformer block?,The MLP applint-wise nonlinear transformations tons ns ns ans a,626.9104999992123,102.08793759249592,3.8,3.95,3.8,4.5,4.0,,,4.01
+Reduced-Width (R=384),12,transformer_llm_concepts,What is GQA and why can it reduce attention memory?,Grouped-Query Attention shares key-value heads across multineal,501.4846000012767,127.621067525976,2.8,3.58,3.0,2.5,3.2,,,3.01
+Reduced-Width (R=384),13,transformer_llm_concepts,What is the purpose of RMSNorm?,RMSNorm normalizes layer inputs by their r ron eans s an seand,454.74409999951604,140.7384944632995,3.8,4.7,3.8,4.5,4.0,,,4.16
+Reduced-Width (R=384),14,transformer_llm_concepts,What is the purpose of the SwiGLU activation?,SwiGLU combines the SiLU activation with elementwise multiplica,478.65079999974114,133.7091675184385,3.8,5.0,3.0,4.5,3.2,,,3.9
+Reduced-Width (R=384),15,transformer_llm_concepts,What is the KV cache in Transformer inference?,The KV cache stores pastes pacromputed Key and Value states ofo,482.02110000056564,132.77427066973812,3.8,4.4,3.8,4.5,4.0,,,4.1
+Reduced-Width (R=384),16,mathematics_arithmetic,"If a model processes 100 tokens per second, how many tokens can it process in 30 seconds?",100 tokens per second s second second second second second seco,708.0687999987276,90.38669688611475,1.0,4.29,3.8,4.5,4.0,,1.0,2.96
+Reduced-Width (R=384),17,mathematics_arithmetic,A Transformer has 4 layers and each layer contains an attention block and an MLP block. How many MLP blocks are there?,therererererererererererererererererererererererererererererere,762.1677999995882,83.97101005846034,1.5,3.4,1.8,3.0,2.2,,1.5,2.32
+Reduced-Width (R=384),18,mathematics_arithmetic,"If an architecture reduces its MLP parameters from 3.15 million to 0.79 million, approximately what percentage reduction is achieved?",thinthinthinthinthinthinthinthinthinthinthinthinthinthinthinthi,779.92599999925,82.05906714234625,1.0,1.0,1.8,3.0,2.2,,1.0,1.64
+Reduced-Width (R=384),19,mathematics_arithmetic,What is 15 percent of 200?,15 pentof 200 is calculated as (15 / 100 10 * 200 = 0 15 * 2000,437.1304999986023,146.40936745480957,3.0,4.2,3.8,4.5,4.0,,3.0,3.74
+Reduced-Width (R=384),20,mathematics_arithmetic,Solve for x: 3 * x + 9 = 24.,Subtract 9 from both sides: 3 * x = 15. Divide by 3: x = 5 5 5,461.04489999925136,138.81511323540056,5.0,1.0,3.8,4.5,4.0,,5.0,3.9
+Reduced-Width (R=384),21,logical_reasoning,Explain why fewer parameters do not necessarily mean faster inference.,"```python
+def reverse_string(s):",759.9951999982295,84.21105817530044,2.5,1.0,1.8,3.0,2.2,,2.5,2.24
+Reduced-Width (R=384),22,logical_reasoning,"What is the next number in the sequence: 2, 4, 8, 16, ...?","Each term doubles the previous term (powers of 2), sora sora so",561.0936000011861,114.06296560834896,1.0,3.8,3.8,4.5,4.0,,1.0,2.86
+Reduced-Width (R=384),23,logical_reasoning,Why is causal masking required in decoder-only language models?,Causal masking sets future attention weights ats ats ats ats at,635.1549999999406,100.76280592927078,3.5,3.95,3.8,4.5,4.0,,3.5,3.89
+Reduced-Width (R=384),24,logical_reasoning,"If all A are B, and all B are C, are all A necessarily C?","Yes, by the transitive property of categorical logic, logic, lo",533.0323000016506,120.06777075198224,5.0,1.0,3.8,4.5,4.0,,5.0,3.9
+Reduced-Width (R=384),25,logical_reasoning,What is the difference between Pre-Norm and Post-Norm in Transformers?,Pre-Norm applies normalization before the the the the the the t,607.5844999977562,105.33514268424614,3.0,4.2,3.8,4.5,4.0,,3.0,3.74
+Reduced-Width (R=384),26,python_programming,Write Python code to reverse a string.,"```python
+def reverse_string(s):
+    return  prn s[::-1]
+``",475.01629999896977,126.31145499666039,1.0,5.0,3.0,4.5,3.2,1.0,,2.94
+Reduced-Width (R=384),27,python_programming,Write Python code to check if a string is a palindrome.,"```python
+def is_palindrome(s):
+        return s == s[:-1]
+ s[:",518.8130999995337,123.3584888277831,1.0,4.2,3.0,4.5,3.2,1.0,,2.78
+Reduced-Width (R=384),28,python_programming,Write Python code to find the largest number in a list.,"```python
+def is_palindrome(s):
+        return s == s[:-1]
+ s[:",517.9544999991776,123.56297705706122,1.0,3.58,3.0,4.5,3.2,1.0,,2.65
+Reduced-Width (R=384),29,python_programming,Write a Python function to check whether a number is prime.,"```python
+def is_prime(n):
+    if n <= 1:",536.9666999977198,119.18802413682593,1.0,4.06,3.0,4.5,3.2,1.0,,2.75
+Reduced-Width (R=384),30,python_programming,Write Python code to count the frequency of each element in a list.,"```python
+def count_frequency(lst):",568.8597000007576,112.50577251282657,1.0,4.2,1.8,4.5,2.2,1.0,,2.58
+Reduced-Width (R=384),31,algorithmic_problems,Write Python code to perform binary search on a sorted list.,"```python
+def count_f inf i(n):
+    if n n <= 0:
+ 0:
+ 0:
+ 0:
+ 0",618.6487000013585,103.45128018511873,1.0,3.58,3.8,4.5,4.0,1.0,,2.81
+Reduced-Width (R=384),32,algorithmic_problems,Write Python code to reverse a singly linked list.,"```python
+def reverse_linked_list(head):
+      prev = None
+ cur",493.90610000045854,129.5792864269961,1.0,4.91,3.0,4.5,3.2,1.0,,2.92
+Reduced-Width (R=384),33,algorithmic_problems,Write Python code to compute the nth Fibonacci number using dynamic programming.,"```python
+def fibonacci(n):
+ if if if if if if if if if = if =",614.4437000002654,104.1592582037579,1.0,3.75,2.3,4.5,2.0,1.0,,2.45
+Reduced-Width (R=384),34,algorithmic_problems,What is the time complexity of binary search on a sorted array?,Cauch gate pent of as tentio din a Transformepraneeeeeeeeeeeeee,550.0646000000415,116.34997053072524,2.8,1.0,3.0,4.5,3.2,,,2.9
+Reduced-Width (R=384),35,algorithmic_problems,What is autoregressive generation?,Autoregressive generation produces outputput sequences token by,594.0541999989364,107.7342774449109,2.8,5.0,3.0,2.5,3.2,,,3.3
+Reduced-Width (R=384),36,summarization,Summarize the key trade-off of factorized low-rank MLPs in one sentence.,"```python
+def ibonacci(n):
+    if n n n n n n n n n n n n n n n",581.5294000021822,110.05462492482725,2.8,1.0,2.3,4.5,2.0,,,2.52
+Reduced-Width (R=384),37,summarization,Explain what a Transformer model is in simple terms.,A Transforans mepeurate neduces the logit distribetion ditn dis,528.2242000030237,121.1606738192488,2.8,1.0,3.0,4.5,3.2,,,2.9
+Reduced-Width (R=384),38,summarization,Explain the difference between training and inference in a language model.,Training updates model parameters rs rs rs rs rs rs rs lececece,661.5382000018144,96.74422429396287,3.8,3.87,3.8,4.5,4.0,,,3.99
+Reduced-Width (R=384),39,summarization,What is overfitting and how can it be reduced?,Overfitting h h KV cache in Transforans inference in in in be i,482.3441000007733,132.68535885459653,3.8,3.7,3.8,4.5,4.0,,,3.96
+Reduced-Width (R=384),40,summarization,Explain why fewer parameters do not necessarily mean faster inference.,"```python
+def reverse_string(s):",585.5273000015586,109.30318705862159,1.5,1.0,1.8,2.5,2.2,,,1.8
+Reduced-Width (R=384),41,instruction_following,List three benefits of Grouped-Query Attention (GQA).,"1. Reduces KV cache memory capacity during decoding.
+2.",545.4112999977951,117.34263664918333,2.8,1.0,3.0,4.5,3.2,,,2.9
+Reduced-Width (R=384),42,instruction_following,Write Python code to reverse a string.,"```python
+def reverse_string(s):
+    return  prn s[::-1]
+``",442.5690999996732,135.57204965291137,2.8,5.0,3.0,2.5,3.2,,,3.3
+Reduced-Width (R=384),43,instruction_following,Write Python code to find the largest number in a list.,"```python
+def is_palindrome(s):
+        return s == s[:-1]
+ s[:",558.8969000018551,114.51128106058124,3.8,3.58,3.0,4.5,3.2,,,3.61
+Reduced-Width (R=384),44,instruction_following,What is 15 percent of 200?,15 pentof 200 is calculated as (15 / 100 10 * 200 = 0 15 * 2000,440.1971000006597,145.38941760385083,4.6,4.2,3.8,4.5,4.0,,,4.22
+Reduced-Width (R=384),45,instruction_following,Solve for x: 3 * x + 9 = 24.,Subtract 9 from both sides: 3 * x = 15. Divide by 3: x = 5 5 5,523.7913000019034,122.186069145798,2.8,1.0,3.8,4.5,4.0,,,3.22
+Reduced-Width (R=384),46,structured_generation,"Format the following key-value pairs as JSON: model: ATLAS-PF, params: 2.37M, rank: 32.","{""model"": "": "": ""milil""capl"" ""caplon""caplonke "" ""caplonke ""capl",650.9666999991168,98.31532089135563,3.8,3.45,3.0,4.5,3.2,,,3.59
+Reduced-Width (R=384),47,structured_generation,List three benefits of Grouped-Query Attention (GQA).,"1. Reduces KV cache memory capacity during decoding.
+2.",505.19330000315676,126.68418207367375,2.8,1.0,3.0,4.5,3.2,,,2.9
+Reduced-Width (R=384),48,structured_generation,Write Python code to reverse a string.,"```python
+def reverse_string(s):
+    return  prn s[::-1]
+``",437.4634999985574,137.1542997306012,2.8,5.0,3.0,2.5,3.2,,,3.3
+Reduced-Width (R=384),49,structured_generation,"What is the next number in the sequence: 2, 4, 8, 16, ...?","Each term doubles the previous term (powers of 2), sora sora so",528.5030999984883,121.09673528912708,3.8,3.8,3.8,4.5,4.0,,,3.98
+Reduced-Width (R=384),50,structured_generation,Explain the concept of temperature in language model sampling.,Temperature scales the logit distribution befon sofofofofofon s,546.3702999986708,117.13667452303996,3.8,4.06,3.0,4.5,3.2,,,3.71
+Factorized Low-Rank (r=32),1,general_knowledge,Explain what a Transformer model is in simple terms.,A Transformer is a deeeeeep neural network architecturre ture t,563.9693000011903,113.48135439263258,3.8,3.7,3.8,4.5,4.0,,,3.96
+Factorized Low-Rank (r=32),2,general_knowledge,What is the purpose of attention in a Transformer?,Atention dynamicallly culates relevance weights betweeeeeeeeeee,552.4226000015915,115.85333402329235,2.8,1.0,3.0,2.5,3.2,,,2.5
+Factorized Low-Rank (r=32),3,general_knowledge,Explain the difference between training and inference in a language model.,Traininininining updates model pararararararararametetetetetete,641.4734000027238,99.77031003893264,2.8,3.53,1.8,2.5,2.2,,,2.57
+Factorized Low-Rank (r=32),4,general_knowledge,What is an embedding in a neural network?,Caual matesal il ds cheant rection befowenating strarin sof sep,519.0151999995578,123.3104541062661,2.8,1.0,3.8,4.5,4.0,,,3.22
+Factorized Low-Rank (r=32),5,general_knowledge,What is tokenization in natural language processing?,Tokenization is the process of breaking continus raw textextext,652.8426999975636,98.03280330811518,3.8,3.8,3.0,4.5,3.2,,,3.66
+Factorized Low-Rank (r=32),6,machine_learning,What is overfitting and how can it be reduced?,Overfittttttteng hapens when model learns ndel steredisth loowe,512.5072000009823,124.87629442060002,2.8,1.0,3.0,4.5,3.2,,,2.9
+Factorized Low-Rank (r=32),7,machine_learning,Explain the difference between supervised and unsupervised learning.,Supervised learning trains models on labelelelelelelelelelelele,606.7063000009512,105.4876140232921,2.8,3.95,3.0,2.5,3.2,,,3.09
+Factorized Low-Rank (r=32),8,machine_learning,What is gradient descent and why is it used?,Gradient descent is an iterative optimization algorithm that up,521.373899999162,122.75259655326605,3.8,4.2,3.0,4.5,3.2,,,3.74
+Factorized Low-Rank (r=32),9,machine_learning,Explain the purpose of a loss function.,"The parate ratescures sequequences ive leriting.
+Answer: ```pyt",519.8782000006759,123.10575823321078,3.8,3.8,3.0,4.5,3.2,,,3.66
+Factorized Low-Rank (r=32),10,machine_learning,What is weight decay in neural network optimization?,Gradient descent ient anterative optimization algorithm t t t t,535.4321000013442,119.52962849974689,3.8,3.7,3.8,4.5,4.0,,,3.96
+Factorized Low-Rank (r=32),11,transformer_llm_concepts,What is the role of the MLP or FFN inside a Transformer block?,The MLP apppplies point-wise nonlinear thisonsesesesese t t t t,586.2483999990218,109.16874144152341,3.8,3.95,3.8,4.5,4.0,,,4.01
+Factorized Low-Rank (r=32),12,transformer_llm_concepts,What is GQA and why can it reduce attention memory?,Gratention descent an iten an ive iten okens withe atiproptimop,538.6631000001216,118.81266788088055,2.8,1.0,3.8,4.5,4.0,,,3.22
+Factorized Low-Rank (r=32),13,transformer_llm_concepts,What is the purpose of RMSNorm?,RMSNorm normalizes layer inputs ts by their roooooooooooooooooo,508.1494999976712,125.94718680288636,3.8,4.7,3.0,4.5,3.2,,,3.84
+Factorized Low-Rank (r=32),14,transformer_llm_concepts,What is the purpose of the SwiGLU activation?,SwiGLU combineses the SiLU activation with elementwise multipli,543.011400000978,117.86124563846123,3.8,5.0,3.0,4.5,3.2,,,3.9
+Factorized Low-Rank (r=32),15,transformer_llm_concepts,What is the KV cache in Transformer inference?,The KV cache stores precomputed Key and Value stiove leatend le,727.6706000011472,87.95188372307346,3.8,4.4,3.8,4.5,4.0,,,4.1
+Factorized Low-Rank (r=32),16,mathematics_arithmetic,"If a model processes 100 tokens per second, how many tokens can it process in 30 seconds?",10 tokens per second s s s s s s s s s s s tend tend tend s s s,687.0019999987562,93.15838964095573,1.0,4.02,3.0,4.5,2.5,,1.0,2.6
+Factorized Low-Rank (r=32),17,mathematics_arithmetic,A Transformer has 4 layers and each layer contains an attention block and an MLP block. How many MLP blocks are there?,bex tadumex t t t t t t t bex t t t t t t t t t t t t t t t t t,882.7029999993101,72.50456835430492,1.5,1.0,3.0,4.5,2.5,,1.5,2.2
+Factorized Low-Rank (r=32),18,mathematics_arithmetic,"If an architecture reduces its MLP parameters from 3.15 million to 0.79 million, approximately what percentage reduction is achieved?",itie ie ie ie ie ie ie ie ie ie ie ie ie ie by ie ien ien ie ie,819.4535000002361,78.10083183485281,1.0,1.0,3.0,4.5,2.5,,1.0,2.0
+Factorized Low-Rank (r=32),19,mathematics_arithmetic,What is 15 percent of 200?,15 percent of 20 is calculated (15 / 10 * 20 = 0 = b b bstoke *,486.7941000011342,131.4724233507573,1.0,4.2,3.8,4.5,4.0,,1.0,2.94
+Factorized Low-Rank (r=32),20,mathematics_arithmetic,Solve for x: 3 * x + 9 = 24.,Subtract 9 from both sides: 3 * x = 15. Divide by 3: x = 5.,480.7769999970333,124.79798326536053,5.0,1.0,3.8,4.5,4.0,,5.0,3.9
+Factorized Low-Rank (r=32),21,logical_reasoning,Explain why fewer parameters do not necessarily mean faster inference.,"``python
+def ibonary_sequarfoncheres(ls):
+ int):
+ int):
+ it):",678.8911000003282,94.27137872328723,2.5,1.0,3.0,3.0,3.2,,2.5,2.44
+Factorized Low-Rank (r=32),22,logical_reasoning,"What is the next number in the sequence: 2, 4, 8, 16, ...?","Each term doubles the previous term (powers of 2), soraloralora",603.7313999986509,106.00740660522712,1.0,3.8,3.8,4.5,4.0,,1.0,2.86
+Factorized Low-Rank (r=32),23,logical_reasoning,Why is causal masking required in decoder-only language models?,Causal masking sets future atention weights ts pontsirat sirat,583.71790000092,109.64200344018766,3.5,3.95,3.0,4.5,3.2,,3.5,3.73
+Factorized Low-Rank (r=32),24,logical_reasoning,"If all A are B, and all B are C, are all A necessarily C?","Yes, by the transitive property of categorical lossssssssssssss",562.8618999980972,113.70462275065404,5.0,1.0,3.0,4.5,3.2,,5.0,3.74
+Factorized Low-Rank (r=32),25,logical_reasoning,What is the difference between Pre-Norm and Post-Norm in Transformers?,Pre-Norm aplies normalization before the the the the the attttt,631.6574000011315,101.32074760761982,3.0,4.2,3.8,4.5,4.0,,3.0,3.74
+Factorized Low-Rank (r=32),26,python_programming,Write Python code to reverse a string.,"``python
+def reverse_linked_list(head):
+  prnsurnd
+   for binar",508.8106999974116,125.78351831108422,1.0,4.4,3.0,4.5,3.2,1.0,,2.82
+Factorized Low-Rank (r=32),27,python_programming,Write Python code to check if a string is a palindrome.,"``python
+def is_palindrome(s):
+   inket:
+     if n n n n n n n",564.3737999998848,113.40001963240155,1.0,4.2,3.8,4.5,4.0,1.0,,2.94
+Factorized Low-Rank (r=32),28,python_programming,Write Python code to find the largest number in a list.,"O
+Answer: ```python
+def ibinary_sequen:
+denarverf incor incouen",548.7636999969254,116.62578993537396,1.0,3.58,3.0,4.5,3.2,1.0,,2.65
+Factorized Low-Rank (r=32),29,python_programming,Write a Python function to check whether a number is prime.,"```python
+def is_prime(n):
+  if n <= 1:
+      retuetetetetetete",570.5760999990162,112.16733403328733,2.5,4.06,3.0,4.5,3.2,2.5,,3.35
+Factorized Low-Rank (r=32),30,python_programming,Write Python code to count the frequency of each element in a list.,"``python
+def count_frequency(lst):
+  counts  = =  = = = =  =  =",662.6243999999133,96.58563735354203,1.0,4.2,3.8,4.5,4.0,1.0,,2.94
+Factorized Low-Rank (r=32),31,algorithmic_problems,Write Python code to perform binary search on a sorted list.,"``python
+def is_parome(s):
+   if n <= 1:
+    ret",636.6056999977445,100.53318718356866,2.0,3.58,3.0,4.5,3.2,2.0,,3.05
+Factorized Low-Rank (r=32),32,algorithmic_problems,Write Python code to reverse a singly linked list.,"```python
+def reverse_linked_linked_list(head):
+ prev = Nonere",560.5609000012919,114.17135943632977,2.0,4.91,3.0,4.5,3.2,2.0,,3.32
+Factorized Low-Rank (r=32),33,algorithmic_problems,Write Python code to compute the nth Fibonacci number using dynamic programming.,"``python
+def fibonaci(n):",641.3324999994074,99.79222945984982,1.0,3.47,1.8,4.5,2.2,1.0,,2.43
+Factorized Low-Rank (r=32),34,algorithmic_problems,What is the time complexity of binary search on a sorted array?,Overfitttttttttttttttttttteng aprons; it mizatin 3.,637.1708000006038,81.61077061276305,2.8,1.0,3.0,2.5,3.2,,,2.5
+Factorized Low-Rank (r=32),35,algorithmic_problems,What is autoregressive generation?,"Autoregresive generation produces out sequences token by token,",493.307000000641,129.73665486181392,3.8,4.2,3.0,4.5,3.2,,,3.74
+Factorized Low-Rank (r=32),36,summarization,Summarize the key trade-off of factorized low-rank MLPs in one sentence.,With 4 layer layed 16 fot iren an al blandedededededed bededede,694.8324000004504,92.10854300973661,2.8,1.0,3.8,4.5,4.0,,,3.22
+Factorized Low-Rank (r=32),37,summarization,Explain what a Transformer model is in simple terms.,A Transformer is a deeeeeep neural network architecturre ture t,636.5637000017159,100.53982028794209,3.8,3.7,3.8,4.5,4.0,,,3.96
+Factorized Low-Rank (r=32),38,summarization,Explain the difference between training and inference in a language model.,Traininininining updates model pararararararararametetetetetete,617.5419999999576,103.63667572408741,2.8,3.53,1.8,2.5,2.2,,,2.57
+Factorized Low-Rank (r=32),39,summarization,What is overfitting and how can it be reduced?,Overfittttttteng hapens when model learns ndel steredisth loowe,497.10939999931725,128.7442965272592,2.8,1.0,3.0,4.5,3.2,,,2.9
+Factorized Low-Rank (r=32),40,summarization,Explain why fewer parameters do not necessarily mean faster inference.,"``python
+def ibonary_sequarfoncheres(ls):
+ int):
+ int):
+ it):",604.2909999996482,105.90923909182374,2.8,1.0,3.0,2.5,3.2,,,2.5
+Factorized Low-Rank (r=32),41,instruction_following,List three benefits of Grouped-Query Attention (GQA).,"1. Reduces KV cache mory capacity during decoding.
+2. Lowererer",531.4298000012059,120.42982911356265,2.8,1.0,3.8,4.5,4.0,,,3.22
+Factorized Low-Rank (r=32),42,instruction_following,Write Python code to reverse a string.,"``python
+def reverse_linked_list(head):
+  prnsurnd
+   for binar",523.1473999992886,122.33645813796844,2.8,4.4,3.0,2.5,3.2,,,3.18
+Factorized Low-Rank (r=32),43,instruction_following,Write Python code to find the largest number in a list.,"O
+Answer: ```python
+def ibinary_sequen:
+denarverf incor incouen",607.2334999989835,105.39602969880143,3.8,3.58,3.0,4.5,3.2,,,3.61
+Factorized Low-Rank (r=32),44,instruction_following,What is 15 percent of 200?,15 percent of 20 is calculated (15 / 10 * 20 = 0 = b b bstoke *,534.8321000019496,119.66372250238291,4.6,4.2,3.8,4.5,4.0,,,4.22
+Factorized Low-Rank (r=32),45,instruction_following,Solve for x: 3 * x + 9 = 24.,Subtract 9 from both sides: 3 * x = 15. Divide by 3: x = 5.,451.6948999989836,132.8330251241159,2.8,1.0,3.8,4.5,4.0,,,3.22
+Factorized Low-Rank (r=32),46,structured_generation,"Format the following key-value pairs as JSON: model: ATLAS-PF, params: 2.37M, rank: 32.","{"": ""ATLAS-PF""7M"", ""F""parmormormormoral"": "": "": "": "": "": "": "":",641.2085999982082,99.81151219771357,3.8,3.45,3.8,4.5,4.0,,,3.91
+Factorized Low-Rank (r=32),47,structured_generation,List three benefits of Grouped-Query Attention (GQA).,"1. Reduces KV cache mory capacity during decoding.
+2. Lowererer",556.7240000018501,114.95821987158325,2.8,1.0,3.8,4.5,4.0,,,3.22
+Factorized Low-Rank (r=32),48,structured_generation,Write Python code to reverse a string.,"``python
+def reverse_linked_list(head):
+  prnsurnd
+   for binar",512.1811000026355,124.95580176556822,2.8,4.4,3.0,2.5,3.2,,,3.18
+Factorized Low-Rank (r=32),49,structured_generation,"What is the next number in the sequence: 2, 4, 8, 16, ...?","Each term doubles the previous term (powers of 2), soraloralora",599.0915000002133,106.82842270333866,3.8,3.8,3.8,4.5,4.0,,,3.98
+Factorized Low-Rank (r=32),50,structured_generation,Explain the concept of temperature in language model sampling.,Temperature scales the low ditribur olover abedstedstedstedsted,741.2875999980315,86.33626139189425,2.8,4.06,3.0,2.5,3.2,,,3.11
+Factorized Low-Rank (r=64),1,general_knowledge,Explain what a Transformer model is in simple terms.,A Transformer is a deep neural network architecture that nt pro,256.4959999981511,249.5165616635789,3.8,3.7,3.8,4.5,4.0,,,3.96
+Factorized Low-Rank (r=64),2,general_knowledge,What is the purpose of attention in a Transformer?,Atention dynamicallllllculates relevance weights betwen al pair,290.1257000012265,220.5940390655824,2.8,1.0,3.0,2.5,3.2,,,2.5
+Factorized Low-Rank (r=64),3,general_knowledge,Explain the difference between training and inference in a language model.,Traing updates model parameters by bamprampramprameramprampramp,307.83750000045984,207.90189629237634,2.8,3.53,3.0,2.5,3.2,,,3.01
+Factorized Low-Rank (r=64),4,general_knowledge,What is an embedding in a neural network?,Grouped-Query Attention shares key-value heads acros multiple q,255.39410000055796,250.5931029724656,2.8,1.0,3.0,4.5,3.2,,,2.9
+Factorized Low-Rank (r=64),5,general_knowledge,What is tokenization in natural language processing?,Tokenization is the proces of breaking continuous raw textextex,256.40650000059395,249.60365669299236,3.8,3.8,3.0,4.5,3.2,,,3.66
+Factorized Low-Rank (r=64),6,machine_learning,What is overfitting and how can it be reduced?,Overfittttttttttttttttttttttttttttttt a project tres atttttenti,249.25140000050305,256.76886869991836,2.8,1.0,3.0,2.5,3.2,,,2.5
+Factorized Low-Rank (r=64),7,machine_learning,Explain the difference between supervised and unsupervised learning.,Supervised learning trains models on labelabelanelabelanelabela,299.17359999672044,213.9226188430449,2.8,3.95,3.0,2.5,3.2,,,3.09
+Factorized Low-Rank (r=64),8,machine_learning,What is gradient descent and why is it used?,Grouped-Query Atention shares key-value heads acros multiple qu,235.57269999946584,271.67833963844333,2.8,1.0,3.0,4.5,3.2,,,2.9
+Factorized Low-Rank (r=64),9,machine_learning,Explain the purpose of a loss function.,The parameter reduction is (3.15 - 0.79) / 3.15 = * 2.3.3.36 3.,269.26409999941825,237.68486032909055,3.8,3.8,3.8,4.5,4.0,,,3.98
+Factorized Low-Rank (r=64),10,machine_learning,What is weight decay in neural network optimization?,Transformer is a deeeep neural nevateged processequences t t t,262.3822999994445,243.9188923953159,3.8,3.7,3.8,4.5,4.0,,,3.96
+Factorized Low-Rank (r=64),11,transformer_llm_concepts,What is the role of the MLP or FFN inside a Transformer block?,The MLP applies 4 4 nont-wise nonlinear trans ransfokens Traten,271.8324000015855,235.43918973465532,3.8,3.95,3.8,4.5,4.0,,,4.01
+Factorized Low-Rank (r=64),12,transformer_llm_concepts,What is GQA and why can it reduce attention memory?,Grouped-Query Atention shares key-value heads acros multipleque,281.15149999939604,227.63527848913301,2.8,1.0,3.0,2.5,3.2,,,2.5
+Factorized Low-Rank (r=64),13,transformer_llm_concepts,What is the purpose of RMSNorm?,RMSNorm normalizes layer inputs by their roooot mean square wit,238.54889999711304,268.28880787450515,3.8,4.7,3.8,4.5,4.0,,,4.16
+Factorized Low-Rank (r=64),14,transformer_llm_concepts,What is the purpose of the SwiGLU activation?,SwiGLU combines the SiLU activation with elementwise multten pr,265.8100000007835,240.77348481927453,3.8,5.0,3.0,4.5,3.2,,,3.9
+Factorized Low-Rank (r=64),15,transformer_llm_concepts,What is the KV cache in Transformer inference?,The KV cache stores precompred Key prey of each lomerer in an l,236.96209999980056,270.0853849626327,3.8,4.4,3.8,4.5,4.0,,,4.1
+Factorized Low-Rank (r=64),16,mathematics_arithmetic,"If a model processes 100 tokens per second, how many tokens can it process in 30 seconds?",10 tokens per second m m m m m m m m m m m m m m mur m m m m m,308.27549999958137,207.6065078155316,1.0,4.02,3.0,4.5,2.5,,1.0,2.6
+Factorized Low-Rank (r=64),17,mathematics_arithmetic,A Transformer has 4 layers and each layer contains an attention block and an MLP block. How many MLP blocks are there?,s s s s m m m m m s m m m m m m wirerererererererererererererer,335.2602000013576,190.8965036701071,1.5,1.0,2.3,4.5,2.0,,1.5,2.1
+Factorized Low-Rank (r=64),18,mathematics_arithmetic,"If an architecture reduces its MLP parameters from 3.15 million to 0.79 million, approximately what percentage reduction is achieved?",wes wh wh wh wh wh wh wh woned wones wones woned wones wones wo,351.2665000016568,182.1978469330213,1.0,1.0,2.3,4.5,2.0,,1.0,1.9
+Factorized Low-Rank (r=64),19,mathematics_arithmetic,What is 15 percent of 200?,15 percent of 200 is calculated as (15 / 10) * 20 = 0.15 * 20 =,214.44930000143358,298.43883845539324,3.0,5.0,3.8,4.5,4.0,,3.0,3.9
+Factorized Low-Rank (r=64),20,mathematics_arithmetic,Solve for x: 3 * x + 9 = 24.,Subtract 9 from both sides: 3 * x = 15. Divide by 3: x = 5.,208.28289999917615,288.06973592281133,5.0,1.0,3.8,4.5,4.0,,5.0,3.9
+Factorized Low-Rank (r=64),21,logical_reasoning,Explain why fewer parameters do not necessarily mean faster inference.,"``python
+def is_prime(n):
+    if n <= 1:",275.86019999944256,232.00157181111783,2.5,1.0,3.0,4.5,3.2,,2.5,2.74
+Factorized Low-Rank (r=64),22,logical_reasoning,"What is the next number in the sequence: 2, 4, 8, 16, ...?","Each term doubles the previous term (powers of 2), sof sor sof",240.19449999832432,266.4507305556392,1.0,3.8,3.8,4.5,4.0,,1.0,2.86
+Factorized Low-Rank (r=64),23,logical_reasoning,Why is causal masking required in decoder-only language models?,Causal masking sets futtttttttttturen atention ion wers g g g g,266.10470000014175,240.50683809780853,2.0,3.95,3.8,4.5,4.0,,2.0,3.29
+Factorized Low-Rank (r=64),24,logical_reasoning,"If all A are B, and all B are C, are all A necessarily C?","Yes, by the transitttttttttive property of categorintintintinti",287.6550999972096,222.48866785473587,5.0,1.0,3.0,3.0,3.2,,5.0,3.44
+Factorized Low-Rank (r=64),25,logical_reasoning,What is the difference between Pre-Norm and Post-Norm in Transformers?,Pre-Norm aplies normalization before the ates s tes tes tes tes,257.79319999855943,248.26100921342237,3.0,4.2,3.8,4.5,4.0,,3.0,3.74
+Factorized Low-Rank (r=64),26,python_programming,Write Python code to reverse a string.,"``python
+def reverse_string(s):
+    return s[:::::::::::::-1]
+`",219.52450000026147,291.53921316264825,1.0,5.0,3.0,4.5,3.2,1.0,,2.94
+Factorized Low-Rank (r=64),27,python_programming,Write Python code to check if a string is a palindrome.,"```python
+def is_palindrome(s):
+    return s = s[::::::::::::::",245.16679999942426,261.04676489700194,1.0,4.2,3.0,4.5,3.2,1.0,,2.78
+Factorized Low-Rank (r=64),28,python_programming,Write Python code to find the largest number in a list.,"```python
+def is_prime(n):
+      if n <= 1:
+        ret",269.6443000022555,237.34972331870046,2.0,3.58,3.0,4.5,3.2,2.0,,3.05
+Factorized Low-Rank (r=64),29,python_programming,Write a Python function to check whether a number is prime.,"```python
+def is_prime(n):
+    if n <= 1:",263.5473999980604,242.8405668220252,1.0,4.06,3.0,4.5,3.2,1.0,,2.75
+Factorized Low-Rank (r=64),30,python_programming,Write Python code to count the frequency of each element in a list.,"```python
+def count_frequency(lst):
+    cour",263.8206999981776,242.58900078895286,2.0,4.2,1.8,4.5,2.2,2.0,,2.98
+Factorized Low-Rank (r=64),31,algorithmic_problems,Write Python code to perform binary search on a sorted list.,"``python
+def reverse_linked_linked_list(hean* n 1
+         =",271.90750000227126,235.3741621671539,1.0,3.95,3.0,4.5,3.2,1.0,,2.73
+Factorized Low-Rank (r=64),32,algorithmic_problems,Write Python code to reverse a singly linked list.,"````python
+def reverse_linked_link   prooof theat s anurateatea",217.15469999980996,294.7207681899402,1.0,4.49,3.0,4.5,3.2,1.0,,2.84
+Factorized Low-Rank (r=64),33,algorithmic_problems,Write Python code to compute the nth Fibonacci number using dynamic programming.,"```python
+def fibonaci(n):",262.0083000001614,244.2670709285186,1.0,3.47,1.8,4.5,2.2,1.0,,2.43
+Factorized Low-Rank (r=64),34,algorithmic_problems,What is the time complexity of binary search on a sorted array?,Overfusttttttttttttttatttttor prevional ooooortarocearowegororo,268.1601000003866,238.6633954861582,1.5,1.0,1.8,2.5,2.2,,,1.8
+Factorized Low-Rank (r=64),35,algorithmic_problems,What is autoregressive generation?,Autoregresive generation produces outpurt sequences token bloct,211.59819999957108,302.4600398308196,2.8,4.2,3.0,2.5,3.2,,,3.14
+Factorized Low-Rank (r=64),36,summarization,Summarize the key trade-off of factorized low-rank MLPs in one sentence.,"``python
+def is_prome(pul):
+     returetureturetureturn",243.1838999982574,263.1753171178627,2.8,1.0,1.8,2.5,2.2,,,2.06
+Factorized Low-Rank (r=64),37,summarization,Explain what a Transformer model is in simple terms.,A Transformer is a deep neural network architecture that nt pro,245.79860000085318,260.3757710571901,3.8,3.7,3.8,4.5,4.0,,,3.96
+Factorized Low-Rank (r=64),38,summarization,Explain the difference between training and inference in a language model.,Traing updates model parameters by bamprampramprameramprampramp,277.6725000003353,230.48735470715582,2.8,3.53,3.0,2.5,3.2,,,3.01
+Factorized Low-Rank (r=64),39,summarization,What is overfitting and how can it be reduced?,Overfittttttttttttttttttttttttttttttt a project tres atttttenti,217.50389999942854,294.24759740017606,2.8,1.0,3.0,2.5,3.2,,,2.5
+Factorized Low-Rank (r=64),40,summarization,Explain why fewer parameters do not necessarily mean faster inference.,"``python
+def is_prime(n):
+    if n <= 1:",248.4297000009974,257.618151129849,2.8,1.0,3.0,2.5,3.2,,,2.5
+Factorized Low-Rank (r=64),41,instruction_following,List three benefits of Grouped-Query Attention (GQA).,"1. Reduces KV cache memory capacity during decoding.
+2.      Lo",232.34700000102748,275.45008112743864,2.8,1.0,3.8,4.5,4.0,,,3.22
+Factorized Low-Rank (r=64),42,instruction_following,Write Python code to reverse a string.,"``python
+def reverse_string(s):
+    return s[:::::::::::::-1]
+`",231.58919999696082,276.35140153703145,2.8,5.0,3.0,2.5,3.2,,,3.3
+Factorized Low-Rank (r=64),43,instruction_following,Write Python code to find the largest number in a list.,"```python
+def is_prime(n):
+      if n <= 1:
+        ret",227.23879999830388,281.6420435263595,3.8,3.58,3.0,4.5,3.2,,,3.61
+Factorized Low-Rank (r=64),44,instruction_following,What is 15 percent of 200?,15 percent of 200 is calculated as (15 / 10) * 20 = 0.15 * 20 =,192.61420000111684,332.27041412122736,4.6,5.0,3.8,4.5,4.0,,,4.38
+Factorized Low-Rank (r=64),45,instruction_following,Solve for x: 3 * x + 9 = 24.,Subtract 9 from both sides: 3 * x = 15. Divide by 3: x = 5.,181.13489999814192,331.24483465425755,2.8,1.0,3.8,4.5,4.0,,,3.22
+Factorized Low-Rank (r=64),46,structured_generation,"Format the following key-value pairs as JSON: model: ATLAS-PF, params: 2.37M, rank: 32.","{""model"": ""ATLAS-PF, "", "", "", "", "", "", "", "", "", "", "", "", "", "",",284.6717000029457,224.8203808082705,4.6,3.7,2.3,4.5,2.0,,,3.42
+Factorized Low-Rank (r=64),47,structured_generation,List three benefits of Grouped-Query Attention (GQA).,"1. Reduces KV cache memory capacity during decoding.
+2.      Lo",224.2353000001458,285.4144731001693,2.8,1.0,3.8,4.5,4.0,,,3.22
+Factorized Low-Rank (r=64),48,structured_generation,Write Python code to reverse a string.,"``python
+def reverse_string(s):
+    return s[:::::::::::::-1]
+`",216.25440000207163,295.9477356270527,2.8,5.0,3.0,2.5,3.2,,,3.3
+Factorized Low-Rank (r=64),49,structured_generation,"What is the next number in the sequence: 2, 4, 8, 16, ...?","Each term doubles the previous term (powers of 2), sof sor sof",314.48919999820646,203.5046036568664,3.8,3.8,3.8,4.5,4.0,,,3.98
+Factorized Low-Rank (r=64),50,structured_generation,Explain the concept of temperature in language model sampling.,Temperature scales the logit distribution before sore sore sore,323.8539000012679,197.6199761674923,3.8,4.06,3.0,4.5,3.2,,,3.71

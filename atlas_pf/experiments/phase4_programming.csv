@@ -1,0 +1,139 @@
+model_name,prompt_id,prompt,generated_response,code_score
+Dense SwiGLU (R=1024),26,Write Python code to reverse a string.,"````python
+def reverse_string(s):
+     return s[::-1]
+```",1.0
+Dense SwiGLU (R=1024),27,Write Python code to check if a string is a palindrome.,"```python
+def is_palindrome(s):
+    return s == s[:
+     1]  1]",1.0
+Dense SwiGLU (R=1024),28,Write Python code to find the largest number in a list.,"```python
+def fis_f fibonacci(n):
+      return s == s[:
+ 0, s[:",1.0
+Dense SwiGLU (R=1024),29,Write a Python function to check whether a number is prime.,"``````python
+def is_palindrome(s):
+      if n <= n <= <= <= <=",1.0
+Dense SwiGLU (R=1024),30,Write Python code to count the frequency of each element in a list.,"`````python
+def count_frequency(lst):",1.0
+Dense SwiGLU (R=1024),31,Write Python code to perform binary search on a sorted list.,"```python
+def reverse_string(s):
+  return s[::-1]",2.0
+Dense SwiGLU (R=1024),32,Write Python code to reverse a singly linked list.,"````python
+def reverse_linked_list(head):
+    prev = None
+ caca",1.0
+Dense SwiGLU (R=1024),33,Write Python code to compute the nth Fibonacci number using dynamic programming.,"```python
+def fis_f fibonaccccccccccccccccccccccccccccccccccccc",1.0
+Reduced-Width (R=256),26,Write Python code to reverse a string.,"`````python
+def reverse_string(s):
+      return s[::-1]
+`````",1.0
+Reduced-Width (R=256),27,Write Python code to check if a string is a palindrome.,"```python
+def is_palindrome(s):
+    return s === s[:
+ aret
+ are",1.0
+Reduced-Width (R=256),28,Write Python code to find the largest number in a list.,"```python
+def is_palindrome(s):
+      return s ==== s[:
+ s[:
+ s",1.0
+Reduced-Width (R=256),29,Write a Python function to check whether a number is prime.,"```python
+def is_prime(n):",1.0
+Reduced-Width (R=256),30,Write Python code to count the frequency of each element in a list.,"```python
+def count_frequency(lst):
+    courethethethethethethe",2.0
+Reduced-Width (R=256),31,Write Python code to perform binary search on a sorted list.,"```python
+def reverse_string(s):
+        return ===============",1.0
+Reduced-Width (R=256),32,Write Python code to reverse a singly linked list.,"````python
+def reverse_linked_list(head):
+ prev = None
+       c",1.0
+Reduced-Width (R=256),33,Write Python code to compute the nth Fibonacci number using dynamic programming.,"```python
+def fibonaci(n):
+               returetareth + + + +",1.0
+Reduced-Width (R=384),26,Write Python code to reverse a string.,"```python
+def reverse_string(s):
+    return  prn s[::-1]
+``",1.0
+Reduced-Width (R=384),27,Write Python code to check if a string is a palindrome.,"```python
+def is_palindrome(s):
+        return s == s[:-1]
+ s[:",1.0
+Reduced-Width (R=384),28,Write Python code to find the largest number in a list.,"```python
+def is_palindrome(s):
+        return s == s[:-1]
+ s[:",1.0
+Reduced-Width (R=384),29,Write a Python function to check whether a number is prime.,"```python
+def is_prime(n):
+    if n <= 1:",1.0
+Reduced-Width (R=384),30,Write Python code to count the frequency of each element in a list.,"```python
+def count_frequency(lst):",1.0
+Reduced-Width (R=384),31,Write Python code to perform binary search on a sorted list.,"```python
+def count_f inf i(n):
+    if n n <= 0:
+ 0:
+ 0:
+ 0:
+ 0",1.0
+Reduced-Width (R=384),32,Write Python code to reverse a singly linked list.,"```python
+def reverse_linked_list(head):
+      prev = None
+ cur",1.0
+Reduced-Width (R=384),33,Write Python code to compute the nth Fibonacci number using dynamic programming.,"```python
+def fibonacci(n):
+ if if if if if if if if if = if =",1.0
+Factorized Low-Rank (r=32),26,Write Python code to reverse a string.,"``python
+def reverse_linked_list(head):
+  prnsurnd
+   for binar",1.0
+Factorized Low-Rank (r=32),27,Write Python code to check if a string is a palindrome.,"``python
+def is_palindrome(s):
+   inket:
+     if n n n n n n n",1.0
+Factorized Low-Rank (r=32),28,Write Python code to find the largest number in a list.,"O
+Answer: ```python
+def ibinary_sequen:
+denarverf incor incouen",1.0
+Factorized Low-Rank (r=32),29,Write a Python function to check whether a number is prime.,"```python
+def is_prime(n):
+  if n <= 1:
+      retuetetetetetete",2.5
+Factorized Low-Rank (r=32),30,Write Python code to count the frequency of each element in a list.,"``python
+def count_frequency(lst):
+  counts  = =  = = = =  =  =",1.0
+Factorized Low-Rank (r=32),31,Write Python code to perform binary search on a sorted list.,"``python
+def is_parome(s):
+   if n <= 1:
+    ret",2.0
+Factorized Low-Rank (r=32),32,Write Python code to reverse a singly linked list.,"```python
+def reverse_linked_linked_list(head):
+ prev = Nonere",2.0
+Factorized Low-Rank (r=32),33,Write Python code to compute the nth Fibonacci number using dynamic programming.,"``python
+def fibonaci(n):",1.0
+Factorized Low-Rank (r=64),26,Write Python code to reverse a string.,"``python
+def reverse_string(s):
+    return s[:::::::::::::-1]
+`",1.0
+Factorized Low-Rank (r=64),27,Write Python code to check if a string is a palindrome.,"```python
+def is_palindrome(s):
+    return s = s[::::::::::::::",1.0
+Factorized Low-Rank (r=64),28,Write Python code to find the largest number in a list.,"```python
+def is_prime(n):
+      if n <= 1:
+        ret",2.0
+Factorized Low-Rank (r=64),29,Write a Python function to check whether a number is prime.,"```python
+def is_prime(n):
+    if n <= 1:",1.0
+Factorized Low-Rank (r=64),30,Write Python code to count the frequency of each element in a list.,"```python
+def count_frequency(lst):
+    cour",2.0
+Factorized Low-Rank (r=64),31,Write Python code to perform binary search on a sorted list.,"``python
+def reverse_linked_linked_list(hean* n 1
+         =",1.0
+Factorized Low-Rank (r=64),32,Write Python code to reverse a singly linked list.,"````python
+def reverse_linked_link   prooof theat s anurateatea",1.0
+Factorized Low-Rank (r=64),33,Write Python code to compute the nth Fibonacci number using dynamic programming.,"```python
+def fibonaci(n):",1.0

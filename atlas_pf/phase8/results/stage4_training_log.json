@@ -1,0 +1,27 @@
+{
+    "sanity_check": {
+        "status": "PASSED",
+        "initial_loss": 0.5486384034156799,
+        "final_loss": 0.414790540933609,
+        "loss_decreased": true,
+        "cumulative_tokens": 6400,
+        "teacher_frozen_verified": true,
+        "student_trainable_verified": true
+    },
+    "dataset_metadata": {
+        "dataset_name": "ATLAS-PF-Stage4-MultiDomain-Instruction-Corpus",
+        "source": "Curated STEM, Code, Logic & Reasoning Corpus",
+        "train_examples_count": 16,
+        "val_examples_count": 3,
+        "domains": [
+            "mathematics",
+            "logical_reasoning",
+            "python",
+            "instruction_following",
+            "general_knowledge"
+        ],
+        "preprocessing": "Normalized whitespace, Markdown code fencing, chat template formatting, right-padded masking (-100 ignore index)",
+        "deduplication": "Unique prompt/id hashing, strict exclusion of evaluation benchmark suite",
+        "train_val_split": "16 train / 3 validation"
+    }
+}

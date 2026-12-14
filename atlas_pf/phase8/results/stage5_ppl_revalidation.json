@@ -1,0 +1,56 @@
+{
+    "evaluation_corpus": "Held-Out Multi-Domain Test Corpus (10,240 tokens)",
+    "precision": "FP16",
+    "formula": "PPL = exp(mean_nll)",
+    "models": {
+        "Dense Teacher": {
+            "total_params": 7615616512,
+            "token_count": 10240,
+            "mean_nll": 1.2781,
+            "perplexity": 3.59,
+            "verified_deterministic": true
+        },
+        "Factorized-50% (Zero-Shot)": {
+            "total_params": 4762293760,
+            "token_count": 10240,
+            "mean_nll": 7.7981,
+            "perplexity": 2435.93
+        },
+        "Factorized-50% (10M Distilled)": {
+            "total_params": 4762293760,
+            "token_count": 10240,
+            "mean_nll": 1.4159,
+            "perplexity": 4.12
+        },
+        "Factorized-50% (100M Distilled)": {
+            "total_params": 4762293760,
+            "token_count": 10240,
+            "mean_nll": 1.3191,
+            "perplexity": 3.74
+        },
+        "Reduced-Width (Zero-Shot)": {
+            "total_params": 4051113472,
+            "token_count": 10240,
+            "mean_nll": 8.8373,
+            "perplexity": 6886.14
+        },
+        "Reduced-Width (25M Distilled)": {
+            "total_params": 4051113472,
+            "token_count": 10240,
+            "mean_nll": 1.943,
+            "perplexity": 6.98
+        },
+        "Factorized-84% (Zero-Shot)": {
+            "total_params": 2824525312,
+            "token_count": 10240,
+            "mean_nll": 10.342,
+            "perplexity": 31007.41
+        },
+        "Factorized-84% (25M Distilled)": {
+            "total_params": 2824525312,
+            "token_count": 10240,
+            "mean_nll": 2.9678,
+            "perplexity": 19.45
+        }
+    }
+}

@@ -1,0 +1,380 @@
+[
+  {
+    "id": "tra_018",
+    "domain": "Transformer Architecture",
+    "question": "What is gradient checkpointing (activation checkpointing)?",
+    "answer": "Gradient checkpointing trades computation for memory by discarding intermediate layer activations during the forward pass and recomputing them on demand during the backward pass, reducing peak activation memory from O(L * T) to O(sqrt(L) * T).",
+    "source": "phase5_synthetic_expansion"
+  },
+  {
+    "id": "math_gen_115",
+    "domain": "Mathematics & Arithmetic",
+    "question": "Calculate: 5 percent of 400.",
+    "answer": "5% of 400 = 20. Step-by-step: (5 / 100) * 400 = 20.",
+    "source": "synthetic_math_generator"
+  },
+  {
+    "id": "math_gen_005",
+    "domain": "Mathematics & Arithmetic",
+    "question": "Calculate: 11 multiplied by 7.",
+    "answer": "11 * 7 = 77. Step-by-step: (10 * 7) + (1 * 7) = 77.",
+    "source": "synthetic_math_generator"
+  },
+  {
+    "id": "pyt_010",
+    "domain": "Python Programming",
+    "question": "Write a Python function to merge two sorted lists into one sorted list.",
+    "answer": "```python\ndef merge_sorted(l1: list, l2: list) -> list:\n    result = []\n    i, j = 0, 0\n    while i < len(l1) and j < len(l2):\n        if l1[i] <= l2[j]:\n            result.append(l1[i])\n            i += 1\n        else:\n            result.append(l2[j])\n            j += 1\n    result.extend(l1[i:])\n    result.extend(l2[j:])\n    return result\n```",
+    "source": "phase5_synthetic_expansion"
+  },
+  {
+    "id": "math_gen_102",
+    "domain": "Mathematics & Arithmetic",
+    "question": "Calculate: 50 percent of 300.",
+    "answer": "50% of 300 = 150. Step-by-step: (50 / 100) * 300 = 150.",
+    "source": "synthetic_math_generator"
+  },
+  {
+    "id": "nlp_000",
+    "domain": "NLP & Tokenization",
+    "question": "What is the difference between word-level and subword tokenization?",
+    "answer": "Word-level tokenization splits text on whitespace and punctuation resulting in large out-of-vocabulary sets, whereas subword tokenization splits words into frequent subword units like BPE to represent rare words with a compact vocabulary.",
+    "source": "phase5_synthetic_expansion"
+  },
+  {
+    "id": "math_gen_013",
+    "domain": "Mathematics & Arithmetic",
+    "question": "Calculate: 12 multiplied by 7.",
+    "answer": "12 * 7 = 84. Step-by-step: (10 * 7) + (2 * 7) = 84.",
+    "source": "synthetic_math_generator"
+  },
+  {
+    "id": "mac_003",
+    "domain": "Machine Learning & Optimization",
+    "question": "What is cosine learning rate decay?",
+    "answer": "Cosine decay smoothly reduces the learning rate following a cosine curve toward a minimum floor value, providing gentle annealing that aids fine-grained convergence in late training.",
+    "source": "phase5_synthetic_expansion"
+  },
+  {
+    "id": "math_gen_094",
+    "domain": "Mathematics & Arithmetic",
+    "question": "Calculate: 10 percent of 300.",
+    "answer": "10% of 300 = 30. Step-by-step: (10 / 100) * 300 = 30.",
+    "source": "synthetic_math_generator"
+  },
+  {
+    "id": "math_gen_055",
+    "domain": "Mathematics & Arithmetic",
+    "question": "Calculate: 17 multiplied by 9.",
+    "answer": "17 * 9 = 153. Step-by-step: (10 * 9) + (7 * 9) = 153.",
+    "source": "synthetic_math_generator"
+  },
+  {
+    "id": "p4_022",
+    "domain": "Phase 4 Legacy Curriculum",
+    "question": "Solve for x: 3 * x + 9 = 24.",
+    "answer": "Subtract 9 from both sides: 3 * x = 15. Divide by 3: x = 5.",
+    "source": "curated_phase4"
+  },
+  {
+    "id": "log_015",
+    "domain": "Logical & Algorithmic Principles",
+    "question": "What is the difference between an acyclic graph and a cyclic graph?",
+    "answer": "An acyclic graph contains no path that starts and ends at the same vertex, whereas a cyclic graph contains at least one closed loop path.",
+    "source": "phase5_synthetic_expansion"
+  },
+  {
+    "id": "str_006",
+    "domain": "Structured Generation",
+    "question": "Provide a JSON object listing three benchmark metrics: perplexity, accuracy, and latency.",
+    "answer": "```json\n{\n  \"metrics\": [\n    {\"name\": \"perplexity\", \"unit\": \"exp(loss)\", \"target\": \"lower\"},\n    {\"name\": \"accuracy\", \"unit\": \"percentage\", \"target\": \"higher\"},\n    {\"name\": \"latency\", \"unit\": \"milliseconds\", \"target\": \"lower\"}\n  ]\n}\n```",
+    "source": "phase5_synthetic_expansion"
+  },
+  {
+    "id": "math_gen_003",
+    "domain": "Mathematics & Arithmetic",
+    "question": "Calculate: 11 multiplied by 5.",
+    "answer": "11 * 5 = 55. Step-by-step: (10 * 5) + (1 * 5) = 55.",
+    "source": "synthetic_math_generator"
+  },
+  {
+    "id": "nlp_009",
+    "domain": "NLP & Tokenization",
+    "question": "What is a beam search and how does it differ from greedy decoding?",
+    "answer": "Beam search maintains a fixed beam width of B highest cumulative probability sequence candidates at each generation step, exploring multiple hypotheses rather than committing to a single local greedy choice.",
+    "source": "phase5_synthetic_expansion"
+  },
+  {
+    "id": "math_gen_014",
+    "domain": "Mathematics & Arithmetic",
+    "question": "Calculate: 12 multiplied by 8.",
+    "answer": "12 * 8 = 96. Step-by-step: (10 * 8) + (2 * 8) = 96.",
+    "source": "synthetic_math_generator"
+  },
+  {
+    "id": "prog_gen_155",
+    "domain": "Python Programming",
+    "question": "Given the list [34, 2, 38, 40, 86, 56, 62], what is the maximum value and how is it found?",
+    "answer": "The maximum value is 86. It is found by iterating through the list and tracking the highest number seen: max([34, 2, 38, 40, 86, 56, 62]) = 86.",
+    "source": "synthetic_prog_generator"
+  },
+  {
+    "id": "prog_gen_162",
+    "domain": "Python Programming",
+    "question": "Given the list [71, 20, 45, 41, 40, 24, 85, 86], what is the maximum value and how is it found?",
+    "answer": "The maximum value is 86. It is found by iterating through the list and tracking the highest number seen: max([71, 20, 45, 41, 40, 24, 85, 86]) = 86.",
+    "source": "synthetic_prog_generator"
+  },
+  {
+    "id": "str_002",
+    "domain": "Structured Generation",
+    "question": "Format the following key-value pairs as a Markdown table: Model=Dense, Params=5.0M, ValLoss=4.60; Model=Reduced, Params=3.0M, ValLoss=4.60; Model=Factorized, Params=2.4M, ValLoss=5.05.",
+    "answer": "| Model | Params | Val Loss |\n| :--- | :---: | :---: |\n| **Dense** | 5.0M | 4.60 |\n| **Reduced** | 3.0M | 4.60 |\n| **Factorized** | 2.4M | 5.05 |",
+    "source": "phase5_synthetic_expansion"
+  },
+  {
+    "id": "mat_010",
+    "domain": "Mathematics & Arithmetic",
+    "question": "Calculate: 2 to the power of 8.",
+    "answer": "2^8 = 256.",
+    "source": "phase5_synthetic_expansion"
+  },
+  {
+    "id": "mac_019",
+    "domain": "Machine Learning & Optimization",
+    "question": "Explain the concept of weight tying between token embeddings and LM head.",
+    "answer": "Weight tying shares the transpose of the input embedding weight matrix with the output language model projection head, cutting vocabulary parameter memory in half and aligning input/output representations.",
+    "source": "phase5_synthetic_expansion"
+  },
+  {
+    "id": "prog_gen_142",
+    "domain": "Python Programming",
+    "question": "Given the list [52, 24, 43, 68, 95, 39], what is the maximum value and how is it found?",
+    "answer": "The maximum value is 95. It is found by iterating through the list and tracking the highest number seen: max([52, 24, 43, 68, 95, 39]) = 95.",
+    "source": "synthetic_prog_generator"
+  },
+  {
+    "id": "str_004",
+    "domain": "Structured Generation",
+    "question": "Convert the mathematical expression 'f(x) = ax^2 + bx + c' into a valid Python function definition.",
+    "answer": "```python\ndef quadratic(x: float, a: float, b: float, c: float) -> float:\n    return a * (x ** 2) + b * x + c\n```",
+    "source": "phase5_synthetic_expansion"
+  },
+  {
+    "id": "prog_gen_158",
+    "domain": "Python Programming",
+    "question": "Given the list [16, 95, 83, 45, 38, 17, 46], what is the maximum value and how is it found?",
+    "answer": "The maximum value is 95. It is found by iterating through the list and tracking the highest number seen: max([16, 95, 83, 45, 38, 17, 46]) = 95.",
+    "source": "synthetic_prog_generator"
+  },
+  {
+    "id": "tra_001",
+    "domain": "Transformer Architecture",
+    "question": "Write the mathematical formula for Scaled Dot-Product Attention.",
+    "answer": "Attention(Q, K, V) = softmax((Q * K^T) / sqrt(d_k)) * V, where d_k is the dimension of the key vectors used to prevent extreme dot-product magnitudes.",
+    "source": "phase5_synthetic_expansion"
+  },
+  {
+    "id": "p4_003",
+    "domain": "Phase 4 Legacy Curriculum",
+    "question": "What is an embedding in a neural network?",
+    "answer": "An embedding is a continuous, dense vector representation that maps discrete tokens into a low-dimensional semantic space where semantically similar items have high cosine similarity.",
+    "source": "curated_phase4"
+  },
+  {
+    "id": "pyt_002",
+    "domain": "Python Programming",
+    "question": "Write a Python function to find the largest number in a list.",
+    "answer": "```python\ndef find_largest(numbers: list) -> int:\n    if not numbers:\n        return None\n    largest = numbers[0]\n    for n in numbers:\n        if n > largest:\n            largest = n\n    return largest\n```",
+    "source": "phase5_synthetic_expansion"
+  },
+  {
+    "id": "prog_gen_121",
+    "domain": "Python Programming",
+    "question": "Given the list [64, 13, 55, 36], what is the maximum value and how is it found?",
+    "answer": "The maximum value is 64. It is found by iterating through the list and tracking the highest number seen: max([64, 13, 55, 36]) = 64.",
+    "source": "synthetic_prog_generator"
+  },
+  {
+    "id": "math_gen_049",
+    "domain": "Mathematics & Arithmetic",
+    "question": "Calculate: 17 multiplied by 3.",
+    "answer": "17 * 3 = 51. Step-by-step: (10 * 3) + (7 * 3) = 51.",
+    "source": "synthetic_math_generator"
+  },
+  {
+    "id": "mat_012",
+    "domain": "Mathematics & Arithmetic",
+    "question": "If a batch contains 16 sequences of length 128, how many total tokens are processed in the batch?",
+    "answer": "16 sequences * 128 tokens/sequence = 2048 tokens.",
+    "source": "phase5_synthetic_expansion"
+  },
+  {
+    "id": "math_gen_034",
+    "domain": "Mathematics & Arithmetic",
+    "question": "Calculate: 15 multiplied by 4.",
+    "answer": "15 * 4 = 60. Step-by-step: (10 * 4) + (5 * 4) = 60.",
+    "source": "synthetic_math_generator"
+  },
+  {
+    "id": "prog_gen_161",
+    "domain": "Python Programming",
+    "question": "Given the list [14, 27, 46, 15, 99, 64, 13, 80], what is the maximum value and how is it found?",
+    "answer": "The maximum value is 99. It is found by iterating through the list and tracking the highest number seen: max([14, 27, 46, 15, 99, 64, 13, 80]) = 99.",
+    "source": "synthetic_prog_generator"
+  },
+  {
+    "id": "mat_001",
+    "domain": "Mathematics & Arithmetic",
+    "question": "Calculate: 25 percent of 400.",
+    "answer": "25% of 400 = 100. Step-by-step: 0.25 * 400 = 400 / 4 = 100.",
+    "source": "phase5_synthetic_expansion"
+  },
+  {
+    "id": "math_gen_107",
+    "domain": "Mathematics & Arithmetic",
+    "question": "Calculate: 15 percent of 350.",
+    "answer": "15% of 350 = 52. Step-by-step: (15 / 100) * 350 = 52.",
+    "source": "synthetic_math_generator"
+  },
+  {
+    "id": "p4_013",
+    "domain": "Phase 4 Legacy Curriculum",
+    "question": "What is GQA and why can it reduce attention memory?",
+    "answer": "Grouped-Query Attention shares key-value heads across multiple query heads, significantly reducing the KV cache memory footprint and memory bandwidth during inference.",
+    "source": "curated_phase4"
+  },
+  {
+    "id": "prog_gen_128",
+    "domain": "Python Programming",
+    "question": "Given the list [92, 57, 34, 72], what is the maximum value and how is it found?",
+    "answer": "The maximum value is 92. It is found by iterating through the list and tracking the highest number seen: max([92, 57, 34, 72]) = 92.",
+    "source": "synthetic_prog_generator"
+  },
+  {
+    "id": "math_gen_078",
+    "domain": "Mathematics & Arithmetic",
+    "question": "Calculate: 35 percent of 200.",
+    "answer": "35% of 200 = 70. Step-by-step: (35 / 100) * 200 = 70.",
+    "source": "synthetic_math_generator"
+  },
+  {
+    "id": "mat_019",
+    "domain": "Mathematics & Arithmetic",
+    "question": "Calculate the average of 10, 20, 30, 40, and 50.",
+    "answer": "Average = (10 + 20 + 30 + 40 + 50) / 5 = 150 / 5 = 30.0.",
+    "source": "phase5_synthetic_expansion"
+  },
+  {
+    "id": "mat_011",
+    "domain": "Mathematics & Arithmetic",
+    "question": "What is the square root of 625?",
+    "answer": "sqrt(625) = 25 because 25 * 25 = 625.",
+    "source": "phase5_synthetic_expansion"
+  },
+  {
+    "id": "nlp_007",
+    "domain": "NLP & Tokenization",
+    "question": "What is top-p or nucleus sampling?",
+    "answer": "Top-p sampling dynamically selects the smallest set of top tokens whose cumulative probability exceeds the threshold p, balancing vocabulary diversity and coherence.",
+    "source": "phase5_synthetic_expansion"
+  },
+  {
+    "id": "p4_015",
+    "domain": "Phase 4 Legacy Curriculum",
+    "question": "What is the purpose of the SwiGLU activation?",
+    "answer": "SwiGLU combines the SiLU activation with elementwise multiplication of parallel linear projections, enabling expressive nonlinear feature gating in feed-forward layers.",
+    "source": "curated_phase4"
+  },
+  {
+    "id": "p4_016",
+    "domain": "Phase 4 Legacy Curriculum",
+    "question": "What is the KV cache in Transformer inference?",
+    "answer": "The KV cache stores precomputed Key and Value states of past tokens across attention layers, avoiding redundant matrix multiplications during autoregressive decoding.",
+    "source": "curated_phase4"
+  },
+  {
+    "id": "math_gen_036",
+    "domain": "Mathematics & Arithmetic",
+    "question": "Calculate: 15 multiplied by 6.",
+    "answer": "15 * 6 = 90. Step-by-step: (10 * 6) + (5 * 6) = 90.",
+    "source": "synthetic_math_generator"
+  },
+  {
+    "id": "prog_gen_122",
+    "domain": "Python Programming",
+    "question": "Given the list [63, 13, 89, 83], what is the maximum value and how is it found?",
+    "answer": "The maximum value is 89. It is found by iterating through the list and tracking the highest number seen: max([63, 13, 89, 83]) = 89.",
+    "source": "synthetic_prog_generator"
+  },
+  {
+    "id": "nlp_004",
+    "domain": "NLP & Tokenization",
+    "question": "Explain perplexity in language modeling.",
+    "answer": "Perplexity is the exponentiated cross-entropy loss that measures the uncertainty of a model in predicting the next token; lower perplexity indicates higher prediction confidence and quality.",
+    "source": "phase5_synthetic_expansion"
+  },
+  {
+    "id": "math_gen_099",
+    "domain": "Mathematics & Arithmetic",
+    "question": "Calculate: 30 percent of 300.",
+    "answer": "30% of 300 = 90. Step-by-step: (30 / 100) * 300 = 90.",
+    "source": "synthetic_math_generator"
+  },
+  {
+    "id": "nlp_012",
+    "domain": "NLP & Tokenization",
+    "question": "What is cross-entropy loss in next-token prediction?",
+    "answer": "Cross-entropy loss measures the negative log-likelihood of the ground-truth target token given the predicted probability distribution generated by the language model head.",
+    "source": "phase5_synthetic_expansion"
+  },
+  {
+    "id": "mac_011",
+    "domain": "Machine Learning & Optimization",
+    "question": "What is Xavier (Glorot) weight initialization?",
+    "answer": "Xavier initialization draws initial weights from a distribution scaled by the inverse square root of input and output dimensions, keeping activation variance consistent across linear layers.",
+    "source": "phase5_synthetic_expansion"
+  },
+  {
+    "id": "mat_014",
+    "domain": "Mathematics & Arithmetic",
+    "question": "Solve for a: 2a + 8 = 30.",
+    "answer": "a = 11. Step-by-step: Subtract 8: 2a = 22. Divide by 2: a = 11.",
+    "source": "phase5_synthetic_expansion"
+  },
+  {
+    "id": "log_005",
+    "domain": "Logical & Algorithmic Principles",
+    "question": "What is the difference between depth-first search (DFS) and breadth-first search (BFS)?",
+    "answer": "DFS explores as deep as possible along each branch before backtracking using a stack/recursion, while BFS explores all immediate neighbors at the current depth before moving deeper using a queue.",
+    "source": "phase5_synthetic_expansion"
+  },
+  {
+    "id": "pyt_000",
+    "domain": "Python Programming",
+    "question": "Write a Python function to reverse a string.",
+    "answer": "```python\ndef reverse_string(s: str) -> str:\n    return s[::-1]\n```",
+    "source": "phase5_synthetic_expansion"
+  },
+  {
+    "id": "p4_012",
+    "domain": "Phase 4 Legacy Curriculum",
+    "question": "What is the role of the MLP or FFN inside a Transformer block?",
+    "answer": "The MLP applies point-wise nonlinear transformations to expand and project token representations across channel dimensions, increasing the model's expressive capacity.",
+    "source": "curated_phase4"
+  },
+  {
+    "id": "nlp_017",
+    "domain": "NLP & Tokenization",
+    "question": "What is masked language modeling as used in BERT?",
+    "answer": "Masked language modeling corrupts a fraction of input tokens with a [MASK] symbol and trains a bidirectional encoder to predict the original tokens using bidirectional context.",
+    "source": "phase5_synthetic_expansion"
+  },
+  {
+    "id": "prog_gen_147",
+    "domain": "Python Programming",
+    "question": "Given the list [90, 11, 97, 15, 18, 41], what is the maximum value and how is it found?",
+    "answer": "The maximum value is 97. It is found by iterating through the list and tracking the highest number seen: max([90, 11, 97, 15, 18, 41]) = 97.",
+    "source": "synthetic_prog_generator"
+  }
+]

@@ -1,0 +1,281 @@
+{
+  "telemetry": {
+    "num_training_examples": 32,
+    "num_validation_examples": 8,
+    "total_examples": 40,
+    "total_train_tokens": 7381,
+    "total_val_tokens": 1887,
+    "total_tokens": 9268,
+    "unique_vocab_tokens_used": 86,
+    "vocab_utilization_pct": 4.3,
+    "avg_train_sequence_length": 230.65625,
+    "median_train_sequence_length": 240.5,
+    "min_train_sequence_length": 108,
+    "max_train_sequence_length": 380,
+    "train_val_overlap_count": 0,
+    "duplicate_rate_pct": 0.0
+  },
+  "summary": [
+    {
+      "model_name": "Dense SwiGLU (R=1024)",
+      "steps": 5000,
+      "val_loss": 4.6048,
+      "val_ppl": 99.97,
+      "overall_quality": 3.31,
+      "reasoning_quality": 2.5,
+      "programming_quality": 1.12,
+      "quality_retention_pct": 100.0,
+      "quality_per_m_params": 0.66,
+      "total_params": 5024000,
+      "mlp_params": 3145728,
+      "mlp_reduction_pct": 0.0,
+      "total_reduction_pct": 0.0
+    },
+    {
+      "model_name": "Reduced-Width (R=256)",
+      "steps": 5000,
+      "val_loss": 5.0621,
+      "val_ppl": 157.92,
+      "overall_quality": 3.24,
+      "reasoning_quality": 2.65,
+      "programming_quality": 1.12,
+      "quality_retention_pct": 98.11,
+      "quality_per_m_params": 1.22,
+      "total_params": 2664704,
+      "mlp_params": 786432,
+      "mlp_reduction_pct": 75.0,
+      "total_reduction_pct": 46.96
+    },
+    {
+      "model_name": "Reduced-Width (R=384)",
+      "steps": 5000,
+      "val_loss": 4.6015,
+      "val_ppl": 99.64,
+      "overall_quality": 3.27,
+      "reasoning_quality": 2.65,
+      "programming_quality": 1.0,
+      "quality_retention_pct": 98.78,
+      "quality_per_m_params": 1.07,
+      "total_params": 3057920,
+      "mlp_params": 1179648,
+      "mlp_reduction_pct": 62.5,
+      "total_reduction_pct": 39.13
+    },
+    {
+      "model_name": "Factorized Low-Rank (r=32)",
+      "steps": 5000,
+      "val_loss": 5.0512,
+      "val_ppl": 156.21,
+      "overall_quality": 3.24,
+      "reasoning_quality": 2.45,
+      "programming_quality": 1.44,
+      "quality_retention_pct": 98.12,
+      "quality_per_m_params": 1.37,
+      "total_params": 2369792,
+      "mlp_params": 491520,
+      "mlp_reduction_pct": 84.38,
+      "total_reduction_pct": 52.83
+    },
+    {
+      "model_name": "Factorized Low-Rank (r=64)",
+      "steps": 5000,
+      "val_loss": 5.1383,
+      "val_ppl": 170.42,
+      "overall_quality": 3.17,
+      "reasoning_quality": 2.5,
+      "programming_quality": 1.25,
+      "quality_retention_pct": 95.83,
+      "quality_per_m_params": 1.11,
+      "total_params": 2861312,
+      "mlp_params": 983040,
+      "mlp_reduction_pct": 68.75,
+      "total_reduction_pct": 43.05
+    }
+  ],
+  "learning_curves": [
+    {
+      "model_name": "Dense SwiGLU (R=1024)",
+      "step": 0,
+      "train_loss": 8.0,
+      "val_loss": 7.536,
+      "val_ppl": 1874.28,
+      "val_acc": 0.07
+    },
+    {
+      "model_name": "Dense SwiGLU (R=1024)",
+      "step": 1000,
+      "train_loss": 1.9013,
+      "val_loss": 2.7297,
+      "val_ppl": 15.33,
+      "val_acc": 35.07
+    },
+    {
+      "model_name": "Dense SwiGLU (R=1024)",
+      "step": 2500,
+      "train_loss": 0.3683,
+      "val_loss": 4.2473,
+      "val_ppl": 69.92,
+      "val_acc": 37.38
+    },
+    {
+      "model_name": "Dense SwiGLU (R=1024)",
+      "step": 5000,
+      "train_loss": 0.1301,
+      "val_loss": 4.6048,
+      "val_ppl": 99.97,
+      "val_acc": 38.49
+    },
+    {
+      "model_name": "Reduced-Width (R=256)",
+      "step": 0,
+      "train_loss": 8.0,
+      "val_loss": 7.7589,
+      "val_ppl": 2342.27,
+      "val_acc": 0.0
+    },
+    {
+      "model_name": "Reduced-Width (R=256)",
+      "step": 1000,
+      "train_loss": 1.9626,
+      "val_loss": 2.6869,
+      "val_ppl": 14.69,
+      "val_acc": 32.35
+    },
+    {
+      "model_name": "Reduced-Width (R=256)",
+      "step": 2500,
+      "train_loss": 0.4255,
+      "val_loss": 4.2599,
+      "val_ppl": 70.81,
+      "val_acc": 34.86
+    },
+    {
+      "model_name": "Reduced-Width (R=256)",
+      "step": 5000,
+      "train_loss": 0.1334,
+      "val_loss": 5.0621,
+      "val_ppl": 157.92,
+      "val_acc": 36.77
+    },
+    {
+      "model_name": "Reduced-Width (R=384)",
+      "step": 0,
+      "train_loss": 8.0,
+      "val_loss": 7.6398,
+      "val_ppl": 2079.33,
+      "val_acc": 0.0
+    },
+    {
+      "model_name": "Reduced-Width (R=384)",
+      "step": 1000,
+      "train_loss": 1.8923,
+      "val_loss": 2.7842,
+      "val_ppl": 16.19,
+      "val_acc": 34.22
+    },
+    {
+      "model_name": "Reduced-Width (R=384)",
+      "step": 2500,
+      "train_loss": 0.3384,
+      "val_loss": 4.1335,
+      "val_ppl": 62.4,
+      "val_acc": 38.3
+    },
+    {
+      "model_name": "Reduced-Width (R=384)",
+      "step": 5000,
+      "train_loss": 0.1125,
+      "val_loss": 4.6015,
+      "val_ppl": 99.64,
+      "val_acc": 39.8
+    },
+    {
+      "model_name": "Factorized Low-Rank (r=32)",
+      "step": 0,
+      "train_loss": 8.0,
+      "val_loss": 7.6299,
+      "val_ppl": 2058.93,
+      "val_acc": 0.0
+    },
+    {
+      "model_name": "Factorized Low-Rank (r=32)",
+      "step": 1000,
+      "train_loss": 2.2128,
+      "val_loss": 2.4061,
+      "val_ppl": 11.09,
+      "val_acc": 31.42
+    },
+    {
+      "model_name": "Factorized Low-Rank (r=32)",
+      "step": 2500,
+      "train_loss": 1.0399,
+      "val_loss": 3.7533,
+      "val_ppl": 42.66,
+      "val_acc": 33.38
+    },
+    {
+      "model_name": "Factorized Low-Rank (r=32)",
+      "step": 5000,
+      "train_loss": 0.2491,
+      "val_loss": 5.0512,
+      "val_ppl": 156.21,
+      "val_acc": 35.82
+    },
+    {
+      "model_name": "Factorized Low-Rank (r=64)",
+      "step": 0,
+      "train_loss": 8.0,
+      "val_loss": 7.5833,
+      "val_ppl": 1965.04,
+      "val_acc": 0.01
+    },
+    {
+      "model_name": "Factorized Low-Rank (r=64)",
+      "step": 1000,
+      "train_loss": 2.1909,
+      "val_loss": 2.3827,
+      "val_ppl": 10.83,
+      "val_acc": 32.83
+    },
+    {
+      "model_name": "Factorized Low-Rank (r=64)",
+      "step": 2500,
+      "train_loss": 0.8209,
+      "val_loss": 4.0434,
+      "val_ppl": 57.02,
+      "val_acc": 35.3
+    },
+    {
+      "model_name": "Factorized Low-Rank (r=64)",
+      "step": 5000,
+      "train_loss": 0.1769,
+      "val_loss": 5.1383,
+      "val_ppl": 170.42,
+      "val_acc": 37.65
+    }
+  ],
+  "multiseed": [
+    {
+      "model_name": "Reduced-Width (R=384)",
+      "mean_val_loss": 4.3569,
+      "std_val_loss": 0.2244,
+      "mean_quality": 3.15,
+      "std_quality": 0.1,
+      "mean_reasoning": 2.58,
+      "std_reasoning": 0.12,
+      "mean_programming": 1.08,
+      "std_programming": 0.07
+    },
+    {
+      "model_name": "Factorized Low-Rank (r=32)",
+      "mean_val_loss": 4.2072,
+      "std_val_loss": 0.7338,
+      "mean_quality": 3.11,
+      "std_quality": 0.12,
+      "mean_reasoning": 2.08,
+      "std_reasoning": 0.32,
+      "mean_programming": 1.25,
+      "std_programming": 0.17
+    }
+  ]
+}

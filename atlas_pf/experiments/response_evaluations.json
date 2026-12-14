@@ -1,0 +1,2282 @@
+[
+  {
+    "model_name": "Dense SwiGLU (R=1024)",
+    "prompt_id": 1,
+    "category": "general_explanation",
+    "prompt": "Explain what a Transformer model is in simple terms.",
+    "generated_response": "A Transformer inke deep neural network architecture relye ar an",
+    "full_text": "Question: Explain what a Transformer model is in simple terms.\nAnswer: A Transformer inke deep neural network architecture relye ar an",
+    "generated_token_count": 64,
+    "latency_ms": 719.352500000241,
+    "tokens_per_sec": 88.96889911410409,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Dense SwiGLU (R=1024)",
+    "prompt_id": 2,
+    "category": "general_explanation",
+    "prompt": "What is the purpose of attention in a Transformer?",
+    "generated_response": "Auces an dis wenss adinea n in Gdinde_loueplin cong-ranlansinsw",
+    "full_text": "Question: What is the purpose of attention in a Transformer?\nAnswer:\nAuces an dis wenss adinea n in Gdinde_loueplin cong-ranlansinsw",
+    "generated_token_count": 64,
+    "latency_ms": 673.5614000026544,
+    "tokens_per_sec": 95.01732136038049,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Dense SwiGLU (R=1024)",
+    "prompt_id": 3,
+    "category": "general_explanation",
+    "prompt": "Explain the difference between training and inference in a language model.",
+    "generated_response": "feen led netwiok stizaing5 ncrarinswedind harang we bethththtsw",
+    "full_text": "Question: Explain the difference between training and inference in a language model.\nAnswer: feen led netwiok stizaing5 ncrarinswedind harang we bethththtsw",
+    "generated_token_count": 64,
+    "latency_ms": 800.5926999976509,
+    "tokens_per_sec": 79.94077387938684,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Dense SwiGLU (R=1024)",
+    "prompt_id": 4,
+    "category": "general_explanation",
+    "prompt": "What is an embedding in a neural network?",
+    "generated_response": "ly rs landucescan discthe izeth ns mantins ly a cten atwectom n",
+    "full_text": "Question: What is an embedding in a neural network?\nAnswer: ly rs landucescan discthe izeth ns mantins ly a cten atwectom n",
+    "generated_token_count": 64,
+    "latency_ms": 696.8422999998438,
+    "tokens_per_sec": 91.84287463607525,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Dense SwiGLU (R=1024)",
+    "prompt_id": 5,
+    "category": "machine_learning",
+    "prompt": "What is overfitting and how can it be reduced?",
+    "generated_response": "besision a hincran nspuetrgea eantins win es eddin con ccuean a",
+    "full_text": "Question: What is overfitting and how can it be reduced?\nAnswer: besision a hincran nspuetrgea eantins win es eddin con ccuean a",
+    "generated_token_count": 64,
+    "latency_ms": 662.6123999994888,
+    "tokens_per_sec": 96.587386532533,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Dense SwiGLU (R=1024)",
+    "prompt_id": 6,
+    "category": "machine_learning",
+    "prompt": "Explain the difference between supervised and unsupervised learning.",
+    "generated_response": "dd rnghan  Tr ralpradioadding werle  s rachanthetranthins Thans",
+    "full_text": "Question: Explain the difference between supervised and unsupervised learning.\nAnswer:\ndd rnghan  Tr ralpradioadding werle  s rachanthetranthins Thans",
+    "generated_token_count": 64,
+    "latency_ms": 897.7962999997544,
+    "tokens_per_sec": 71.28565800507032,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Dense SwiGLU (R=1024)",
+    "prompt_id": 7,
+    "category": "machine_learning",
+    "prompt": "What is gradient descent and why is it used?",
+    "generated_response": "rgr a ser: a o A Transf arprgs ansarerns fe etion an aning ang,",
+    "full_text": "Question: What is gradient descent and why is it used?\nAnswer: rgr a ser: a o A Transf arprgs ansarerns fe etion an aning ang,",
+    "generated_token_count": 64,
+    "latency_ms": 777.0720999978948,
+    "tokens_per_sec": 82.36043991307034,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Dense SwiGLU (R=1024)",
+    "prompt_id": 8,
+    "category": "machine_learning",
+    "prompt": "Explain the purpose of a loss function.",
+    "generated_response": "swe `e mppaxpateran iorly ins adiorns lse\nAnepr: `` smur vecthe",
+    "full_text": "Question: Explain the purpose of a loss function.\nAnswer: swe `e mppaxpateran iorly ins adiorns lse\nAnepr: `` smur vecthe",
+    "generated_token_count": 64,
+    "latency_ms": 690.2316000014252,
+    "tokens_per_sec": 92.72250067929062,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Dense SwiGLU (R=1024)",
+    "prompt_id": 9,
+    "category": "transformer_technical",
+    "prompt": "What is the role of the MLP or FFN inside a Transformer block?",
+    "generated_response": "an dis adiora ner anchetwerk seche cemincre blinsquettansiontet",
+    "full_text": "Question: What is the role of the MLP or FFN inside a Transformer block?\nAnswer: an dis adiora ner anchetwerk seche cemincre blinsquettansiontet",
+    "generated_token_count": 64,
+    "latency_ms": 826.88010000129,
+    "tokens_per_sec": 77.3993714444212,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Dense SwiGLU (R=1024)",
+    "prompt_id": 10,
+    "category": "transformer_technical",
+    "prompt": "What is GQA and why can it reduce attention memory?",
+    "generated_response": "altiscemnch wenswectrges sioro:\nAur: embeduhtiondincranswe answ",
+    "full_text": "Question: What is GQA and why can it reduce attention memory?\nAnswer: altiscemnch wenswectrges sioro:\nAur: embeduhtiondincranswe answ",
+    "generated_token_count": 64,
+    "latency_ms": 706.3316999992821,
+    "tokens_per_sec": 90.6089872506997,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Dense SwiGLU (R=1024)",
+    "prompt_id": 11,
+    "category": "transformer_technical",
+    "prompt": "What is the purpose of RMSNorm?",
+    "generated_response": "s nswitiswion mbe(haxpad ans dins ins rprgete ctho:  win eturn",
+    "full_text": "Question: What is the purpose of RMSNorm?\nAnswer: s nswitiswion mbe(haxpad ans dins ins rprgete ctho:  win eturn ",
+    "generated_token_count": 64,
+    "latency_ms": 590.5232000004617,
+    "tokens_per_sec": 108.37846844958838,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Dense SwiGLU (R=1024)",
+    "prompt_id": 12,
+    "category": "transformer_technical",
+    "prompt": "What is the purpose of the SwiGLU activation?",
+    "generated_response": "iswer:\nAn rans dins s rorloges nsqur diff sidein Traner ne ng,",
+    "full_text": "Question: What is the purpose of the SwiGLU activation?\nAnswer: iswer:\nAn rans dins s rorloges nsqur diff sidein Traner ne ng, ",
+    "generated_token_count": 64,
+    "latency_ms": 677.0322999982454,
+    "tokens_per_sec": 94.53020188278441,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Dense SwiGLU (R=1024)",
+    "prompt_id": 13,
+    "category": "programming",
+    "prompt": "Write Python code to reverse a string.",
+    "generated_response": "iswion mllansion can ig loke n hl ans n la racuswiocandch Tean",
+    "full_text": "Question: Write Python code to reverse a string.\nAnswer: iswion mllansion can ig loke n hl ans n la racuswiocandch Tean ",
+    "generated_token_count": 64,
+    "latency_ms": 645.6399000016972,
+    "tokens_per_sec": 99.126463528403,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Dense SwiGLU (R=1024)",
+    "prompt_id": 14,
+    "category": "programming",
+    "prompt": "Write Python code to find the largest number in a list.",
+    "generated_response": "ran discho if rprins ner arn Trandice be Tnerancanlanswe anctwe",
+    "full_text": "Question: Write Python code to find the largest number in a list.\nAnswer: ran discho if rprins ner arn Trandice be Tnerancanlanswe anctwe",
+    "generated_token_count": 64,
+    "latency_ms": 938.8861000006727,
+    "tokens_per_sec": 68.1658829542307,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Dense SwiGLU (R=1024)",
+    "prompt_id": 15,
+    "category": "programming",
+    "prompt": "Write a Python function to check whether a number is prime.",
+    "generated_response": "diswe n  be rgesrionhonswetuhetue Thtueeng-range nce   swe a r",
+    "full_text": "Question: Write a Python function to check whether a number is prime.\nAnswer: diswe n  be rgesrionhonswetuhetue Thtueeng-range nce   swe a r ",
+    "generated_token_count": 64,
+    "latency_ms": 785.0504000016372,
+    "tokens_per_sec": 81.52342830456048,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Dense SwiGLU (R=1024)",
+    "prompt_id": 16,
+    "category": "programming",
+    "prompt": "Write Python code to reverse a singly linked list.",
+    "generated_response": "Auce in: disthoppyer:\ndest(herer  rethok  n he conturang,",
+    "full_text": "Question: Write Python code to reverse a singly linked list.\nAnswer:\nAuce in: disthoppyer:\ndest(herer  rethok  n he conturang,      ",
+    "generated_token_count": 64,
+    "latency_ms": 718.190899999172,
+    "tokens_per_sec": 89.112797168655,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Dense SwiGLU (R=1024)",
+    "prompt_id": 17,
+    "category": "reasoning",
+    "prompt": "If a model processes 100 tokens per second, how many tokens can it process in 30 seconds?",
+    "generated_response": "A sn hitectheranl puranswer for ster bether stonstheto sthoswer",
+    "full_text": "Question: If a model processes 100 tokens per second, how many tokens can it process in 30 seconds?\nAnswer: A sn hitectheranl puranswer for ster bether stonstheto sthoswer",
+    "generated_token_count": 64,
+    "latency_ms": 850.4351999981736,
+    "tokens_per_sec": 75.25558678678568,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Dense SwiGLU (R=1024)",
+    "prompt_id": 18,
+    "category": "reasoning",
+    "prompt": "A Transformer has 4 layers and each layer contains an attention block and an MLP block. How many MLP blocks are there?",
+    "generated_response": "Tr adinse ans ansether betower bether be r answeinseinstonswer",
+    "full_text": "Question: A Transformer has 4 layers and each layer contains an attention block and an MLP block. How many MLP blocks are there?\nAnswer: Tr adinse ans ansether betower bether be r answeinseinstonswer ",
+    "generated_token_count": 64,
+    "latency_ms": 970.0234999982058,
+    "tokens_per_sec": 65.97778301259544,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Dense SwiGLU (R=1024)",
+    "prompt_id": 19,
+    "category": "reasoning",
+    "prompt": "If an architecture reduces its MLP parameters from 3.15 million to 0.79 million, approximately what percentage reduction is achieved?",
+    "generated_response": "ctuthe cthe mbe answe nswe che nswe be ntwe nswetonsthe ace mbe",
+    "full_text": "Question: If an architecture reduces its MLP parameters from 3.15 million to 0.79 million, approximately what percentage reduction is achieved?\nAnswer: ctuthe cthe mbe answe nswe che nswe be ntwe nswetonsthe ace mbe",
+    "generated_token_count": 64,
+    "latency_ms": 1082.9006999992998,
+    "tokens_per_sec": 59.10052509896926,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Dense SwiGLU (R=1024)",
+    "prompt_id": 20,
+    "category": "reasoning",
+    "prompt": "Explain why fewer parameters do not necessarily mean faster inference.",
+    "generated_response": "in ns s be\nddifferetueddin con ncang, s wetancetancetancetancet",
+    "full_text": "Question: Explain why fewer parameters do not necessarily mean faster inference.\nAnswer: in ns s be\nddifferetueddin con ncang, s wetancetancetancetancet",
+    "generated_token_count": 64,
+    "latency_ms": 819.0213999987463,
+    "tokens_per_sec": 78.14203633763167,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Reduced-Width (R=256)",
+    "prompt_id": 1,
+    "category": "general_explanation",
+    "prompt": "Explain what a Transformer model is in simple terms.",
+    "generated_response": "A Transformer is a deep neural nstwork al t arodor prely indepr",
+    "full_text": "Question: Explain what a Transformer model is in simple terms.\nAnswer: A Transformer is a deep neural nstwork al t arodor prely indepr",
+    "generated_token_count": 64,
+    "latency_ms": 516.4220000006026,
+    "tokens_per_sec": 123.92965442975962,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Reduced-Width (R=256)",
+    "prompt_id": 2,
+    "category": "general_explanation",
+    "prompt": "What is the purpose of attention in a Transformer?",
+    "generated_response": "izat insf iswinsweca dedunseeropackeleede a Trared aranshad?\nAn",
+    "full_text": "Question: What is the purpose of attention in a Transformer?\nAnswer: izat insf iswinsweca dedunseeropackeleede a Trared aranshad?\nAn",
+    "generated_token_count": 64,
+    "latency_ms": 471.21729999707895,
+    "tokens_per_sec": 135.81844299943302,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Reduced-Width (R=256)",
+    "prompt_id": 3,
+    "category": "general_explanation",
+    "prompt": "Explain the difference between training and inference in a language model.",
+    "generated_response": "in atathel amem athemitectucrerelamong ams ameandereand andeam",
+    "full_text": "Question: Explain the difference between training and inference in a language model.\nAnswer: in atathel amem athemitectucrerelamong ams ameandereand andeam ",
+    "generated_token_count": 64,
+    "latency_ms": 578.7919999966107,
+    "tokens_per_sec": 110.57512888978212,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Reduced-Width (R=256)",
+    "prompt_id": 4,
+    "category": "general_explanation",
+    "prompt": "What is an embedding in a neural network?",
+    "generated_response": "ack is tiselfon: in: An: iswe de at What im instelel peng r: re",
+    "full_text": "Question: What is an embedding in a neural network?\nAnswer: ack is tiselfon: in: An: iswe de at What im instelel peng r: re",
+    "generated_token_count": 64,
+    "latency_ms": 466.47029999803635,
+    "tokens_per_sec": 137.20058919135775,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Reduced-Width (R=256)",
+    "prompt_id": 5,
+    "category": "machine_learning",
+    "prompt": "What is overfitting and how can it be reduced?",
+    "generated_response": "a, is at Tder: wederermsin)eer amelis welin sta weupenterang.\nA",
+    "full_text": "Question: What is overfitting and how can it be reduced?\nAnswer: a, is at Tder: wederermsin)eer amelis welin sta weupenterang.\nA",
+    "generated_token_count": 64,
+    "latency_ms": 467.67090000139433,
+    "tokens_per_sec": 136.8483692267558,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Reduced-Width (R=256)",
+    "prompt_id": 6,
+    "category": "machine_learning",
+    "prompt": "Explain the difference between supervised and unsupervised learning.",
+    "generated_response": "nsweceateleranel answelal Trand caranl  wecan becupamond besswe",
+    "full_text": "Question: Explain the difference between supervised and unsupervised learning.\nAnswer: nsweceateleranel answelal Trand caranl  wecan becupamond besswe",
+    "generated_token_count": 64,
+    "latency_ms": 552.5785999998334,
+    "tokens_per_sec": 115.82062714701456,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Reduced-Width (R=256)",
+    "prompt_id": 7,
+    "category": "machine_learning",
+    "prompt": "What is gradient descent and why is it used?",
+    "generated_response": "touembe at nf ins alorsworme is atorout, anfok ad aderde A ang.",
+    "full_text": "Question: What is gradient descent and why is it used?\nAnswer: touembe at nf ins alorsworme is atorout, anfok ad aderde A ang.",
+    "generated_token_count": 64,
+    "latency_ms": 591.2881000003836,
+    "tokens_per_sec": 108.23826828234576,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Reduced-Width (R=256)",
+    "prompt_id": 8,
+    "category": "machine_learning",
+    "prompt": "Explain the purpose of a loss function.",
+    "generated_response": "Answer:\nAn iokAnswat iswerswecyweswit athathecatad tt aryang in",
+    "full_text": "Question: Explain the purpose of a loss function.\nAnswer:\nAnswer:\nAn iokAnswat iswerswecyweswit athathecatad tt aryang in",
+    "generated_token_count": 64,
+    "latency_ms": 444.7580999985803,
+    "tokens_per_sec": 143.89844726876092,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Reduced-Width (R=256)",
+    "prompt_id": 9,
+    "category": "transformer_technical",
+    "prompt": "What is the role of the MLP or FFN inside a Transformer block?",
+    "generated_response": "ithepare beepud arsfel eled tepate ten t-heaiisweelel werswersw",
+    "full_text": "Question: What is the role of the MLP or FFN inside a Transformer block?\nAnswer: ithepare beepud arsfel eled tepate ten t-heaiisweelel werswersw",
+    "generated_token_count": 64,
+    "latency_ms": 522.9443999996874,
+    "tokens_per_sec": 122.38394750959806,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Reduced-Width (R=256)",
+    "prompt_id": 10,
+    "category": "transformer_technical",
+    "prompt": "What is GQA and why can it reduce attention memory?",
+    "generated_response": "An\nAnfon isthon in inte osevhinfouelede acer: ren ary ain istis",
+    "full_text": "Question: What is GQA and why can it reduce attention memory?\nAnswer:\nAn\nAnfon isthon in inte osevhinfouelede acer: ren ary ain istis",
+    "generated_token_count": 64,
+    "latency_ms": 486.71159999867086,
+    "tokens_per_sec": 131.49470857110202,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Reduced-Width (R=256)",
+    "prompt_id": 11,
+    "category": "transformer_technical",
+    "prompt": "What is the purpose of RMSNorm?",
+    "generated_response": "ara\nAnsilsweweionsweswermambeswerspesf weedieswer: wer Wheer: w",
+    "full_text": "Question: What is the purpose of RMSNorm?\nAnswer: ara\nAnsilsweweionsweswermambeswerspesf weedieswer: wer Wheer: w",
+    "generated_token_count": 64,
+    "latency_ms": 430.9995000003255,
+    "tokens_per_sec": 148.49205161479694,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Reduced-Width (R=256)",
+    "prompt_id": 12,
+    "category": "transformer_technical",
+    "prompt": "What is the purpose of the SwiGLU activation?",
+    "generated_response": "iorymion aT.15 iswer: in imentee aTr: ckyensfuta mitesfon leerm",
+    "full_text": "Question: What is the purpose of the SwiGLU activation?\nAnswer: iorymion aT.15 iswer: in imentee aTr: ckyensfuta mitesfon leerm",
+    "generated_token_count": 64,
+    "latency_ms": 453.76459999897634,
+    "tokens_per_sec": 141.04229373588063,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Reduced-Width (R=256)",
+    "prompt_id": 13,
+    "category": "programming",
+    "prompt": "Write Python code to reverse a string.",
+    "generated_response": "Whatin it Tranced aat is puthecupue in athinfurelemiv apr: an i",
+    "full_text": "Question: Write Python code to reverse a string.\nAnswer: Whatin it Tranced aat is puthecupue in athinfurelemiv apr: an i",
+    "generated_token_count": 64,
+    "latency_ms": 447.2559000023466,
+    "tokens_per_sec": 143.0948143996853,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Reduced-Width (R=256)",
+    "prompt_id": 14,
+    "category": "programming",
+    "prompt": "Write Python code to find the largest number in a list.",
+    "generated_response": "Whang wwe bededede in = ns): ingremv)\n benstwhere ber ing in in",
+    "full_text": "Question: Write Python code to find the largest number in a list.\nAnswer: Whang wwe bededede in = ns): ingremv)\n benstwhere ber ing in in",
+    "generated_token_count": 64,
+    "latency_ms": 490.54640000031213,
+    "tokens_per_sec": 130.4667611462632,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Reduced-Width (R=256)",
+    "prompt_id": 15,
+    "category": "programming",
+    "prompt": "Write a Python function to check whether a number is prime.",
+    "generated_response": "wisthytin: we ed ne_lins) answe ac",
+    "full_text": "Question: Write a Python function to check whether a number is prime.\nAnswer: wisthytin: we ed ne_lins) answe ac",
+    "generated_token_count": 35,
+    "latency_ms": 254.56080000003567,
+    "tokens_per_sec": 137.49171121396182,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Reduced-Width (R=256)",
+    "prompt_id": 16,
+    "category": "programming",
+    "prompt": "Write Python code to reverse a singly linked list.",
+    "generated_response": "belfonfat isiman dederen Wre l pureatwes ad,we reoc",
+    "full_text": "Question: Write Python code to reverse a singly linked list.\nAnswer: belfonfat isiman dederen Wre l pureatwes ad,we reoc",
+    "generated_token_count": 52,
+    "latency_ms": 378.1020999995235,
+    "tokens_per_sec": 137.52899018562852,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Reduced-Width (R=256)",
+    "prompt_id": 17,
+    "category": "reasoning",
+    "prompt": "If a model processes 100 tokens per second, how many tokens can it process in 30 seconds?",
+    "generated_response": "cter Transengreticanswer iswel imer answer anstokel iswerel isw",
+    "full_text": "Question: If a model processes 100 tokens per second, how many tokens can it process in 30 seconds?\nAnswer: cter Transengreticanswer iswel imer answer anstokel iswerel isw",
+    "generated_token_count": 64,
+    "latency_ms": 662.9520999995293,
+    "tokens_per_sec": 96.53789466847671,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Reduced-Width (R=256)",
+    "prompt_id": 18,
+    "category": "reasoning",
+    "prompt": "A Transformer has 4 layers and each layer contains an attention block and an MLP block. How many MLP blocks are there?",
+    "generated_response": "wepucrepupuimsweprswepepupatiswepuprswepreprswiswepreprepreprep",
+    "full_text": "Question: A Transformer has 4 layers and each layer contains an attention block and an MLP block. How many MLP blocks are there?\nAnswer: wepucrepupuimsweprswepepupatiswepuprswepreprswiswepreprepreprep",
+    "generated_token_count": 64,
+    "latency_ms": 706.7857000001823,
+    "tokens_per_sec": 90.55078505406023,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Reduced-Width (R=256)",
+    "prompt_id": 19,
+    "category": "reasoning",
+    "prompt": "If an architecture reduces its MLP parameters from 3.15 million to 0.79 million, approximately what percentage reduction is achieved?",
+    "generated_response": "welimon welswelelimon imon welels): welimonswel wen won welswel",
+    "full_text": "Question: If an architecture reduces its MLP parameters from 3.15 million to 0.79 million, approximately what percentage reduction is achieved?\nAnswer: welimon welswelelimon imon welels): welimonswel wen won welswel",
+    "generated_token_count": 64,
+    "latency_ms": 754.0413999995508,
+    "tokens_per_sec": 84.87597630586083,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Reduced-Width (R=256)",
+    "prompt_id": 20,
+    "category": "reasoning",
+    "prompt": "Explain why fewer parameters do not necessarily mean faster inference.",
+    "generated_response": "iswe.",
+    "full_text": "Question: Explain why fewer parameters do not necessarily mean faster inference.\nAnswer: iswe.",
+    "generated_token_count": 6,
+    "latency_ms": 53.948299999319715,
+    "tokens_per_sec": 111.21759165860017,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Reduced-Width (R=384)",
+    "prompt_id": 1,
+    "category": "general_explanation",
+    "prompt": "Explain what a Transformer model is in simple terms.",
+    "generated_response": "A Transformer is a deep ns wor network architecture prken en Tr",
+    "full_text": "Question: Explain what a Transformer model is in simple terms.\nAnswer: A Transformer is a deep ns wor network architecture prken en Tr",
+    "generated_token_count": 64,
+    "latency_ms": 539.7521999984747,
+    "tokens_per_sec": 118.57293031909988,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Reduced-Width (R=384)",
+    "prompt_id": 2,
+    "category": "general_explanation",
+    "prompt": "What is the purpose of attention in a Transformer?",
+    "generated_response": "ig inung ber weturaniceprons ledicketoniprnict4.\nAnioncans ns n",
+    "full_text": "Question: What is the purpose of attention in a Transformer?\nAnswer: ig inung ber weturaniceprons ledicketoniprnict4.\nAnioncans ns n",
+    "generated_token_count": 64,
+    "latency_ms": 544.1442000010284,
+    "tokens_per_sec": 117.61588196635937,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Reduced-Width (R=384)",
+    "prompt_id": 3,
+    "category": "general_explanation",
+    "prompt": "Explain the difference between training and inference in a language model.",
+    "generated_response": "=  were  A ll arev  <= denellingor ure ur Ans Ans urens Ans ur",
+    "full_text": "Question: Explain the difference between training and inference in a language model.\nAnswer: =  were  A ll arev  <= denellingor ure ur Ans Ans urens Ans ur ",
+    "generated_token_count": 64,
+    "latency_ms": 646.6060999991896,
+    "tokens_per_sec": 98.97834245621904,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Reduced-Width (R=384)",
+    "prompt_id": 4,
+    "category": "general_explanation",
+    "prompt": "What is an embedding in a neural network?",
+    "generated_response": ".",
+    "full_text": "Question: What is an embedding in a neural network?\nAnswer:.",
+    "generated_token_count": 1,
+    "latency_ms": 14.339500001369743,
+    "tokens_per_sec": 69.7374385372208,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Reduced-Width (R=384)",
+    "prompt_id": 5,
+    "category": "machine_learning",
+    "prompt": "What is overfitting and how can it be reduced?",
+    "generated_response": "tin we we  ctitito le te be betithor.",
+    "full_text": "Question: What is overfitting and how can it be reduced?\nAnswer: tin we we  ctitito le te be betithor.",
+    "generated_token_count": 38,
+    "latency_ms": 301.734699998633,
+    "tokens_per_sec": 125.93844857807922,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Reduced-Width (R=384)",
+    "prompt_id": 6,
+    "category": "machine_learning",
+    "prompt": "Explain the difference between supervised and unsupervised learning.",
+    "generated_response": "tet me ans wedatis to eacthelonthererectitit thons Trerepleans",
+    "full_text": "Question: Explain the difference between supervised and unsupervised learning.\nAnswer: tet me ans wedatis to eacthelonthererectitit thons Trerepleans ",
+    "generated_token_count": 64,
+    "latency_ms": 583.3024999992631,
+    "tokens_per_sec": 109.72008520464227,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Reduced-Width (R=384)",
+    "prompt_id": 7,
+    "category": "machine_learning",
+    "prompt": "What is gradient descent and why is it used?",
+    "generated_response": "e rbet MLP Ture A blaliprant nesinsitor millo ntaiton Turove las",
+    "full_text": "Question: What is gradient descent and why is it used?\nAnswer:e rbet MLP Ture A blaliprant nesinsitor millo ntaiton Turove las",
+    "generated_token_count": 64,
+    "latency_ms": 485.5941999994684,
+    "tokens_per_sec": 131.7972908244581,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Reduced-Width (R=384)",
+    "prompt_id": 8,
+    "category": "machine_learning",
+    "prompt": "Explain the purpose of a loss function.",
+    "generated_response": "atin\nuereted) ler Trnceriout red_lenswe? il cwe femevins insfur",
+    "full_text": "Question: Explain the purpose of a loss function.\nAnswer: atin\nuereted) ler Trnceriout red_lenswe? il cwe femevins insfur",
+    "generated_token_count": 64,
+    "latency_ms": 491.2979999971867,
+    "tokens_per_sec": 130.26716982435605,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Reduced-Width (R=384)",
+    "prompt_id": 9,
+    "category": "transformer_technical",
+    "prompt": "What is the role of the MLP or FFN inside a Transformer block?",
+    "generated_response": ".) retorat reeven\nAn mouctonclation anion ctilin\nAn\nAn\nAn\nAn\nAn",
+    "full_text": "Question: What is the role of the MLP or FFN inside a Transformer block?\nAnswer:.) retorat reeven\nAn mouctonclation anion ctilin\nAn\nAn\nAn\nAn\nAn\n",
+    "generated_token_count": 64,
+    "latency_ms": 593.4674000018276,
+    "tokens_per_sec": 107.84080136466284,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Reduced-Width (R=384)",
+    "prompt_id": 10,
+    "category": "transformer_technical",
+    "prompt": "What is GQA and why can it reduce attention memory?",
+    "generated_response": "can in: Atithe fere beenc 4 wer qde meiprn <= fo cre we laren T",
+    "full_text": "Question: What is GQA and why can it reduce attention memory?\nAnswer: can in: Atithe fere beenc 4 wer qde meiprn <= fo cre we laren T",
+    "generated_token_count": 64,
+    "latency_ms": 548.2707000010123,
+    "tokens_per_sec": 116.73065877837688,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Reduced-Width (R=384)",
+    "prompt_id": 11,
+    "category": "transformer_technical",
+    "prompt": "What is the purpose of RMSNorm?",
+    "generated_response": "atupas ir:.er: wesedeve ung atorendo rat isitu rnscen llo iprtu",
+    "full_text": "Question: What is the purpose of RMSNorm?\nAnswer: atupas ir:.er: wesedeve ung atorendo rat isitu rnscen llo iprtu",
+    "generated_token_count": 64,
+    "latency_ms": 468.55409999989206,
+    "tokens_per_sec": 136.59041720052122,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Reduced-Width (R=384)",
+    "prompt_id": 12,
+    "category": "transformer_technical",
+    "prompt": "What is the purpose of the SwiGLU activation?",
+    "generated_response": "-werion: lion: berevenswedweres ion al atoton: Trcong an alindal",
+    "full_text": "Question: What is the purpose of the SwiGLU activation?\nAnswer:-werion: lion: berevenswedweres ion al atoton: Trcong an alindal",
+    "generated_token_count": 64,
+    "latency_ms": 587.0902999995451,
+    "tokens_per_sec": 109.01219114001644,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Reduced-Width (R=384)",
+    "prompt_id": 13,
+    "category": "programming",
+    "prompt": "Write Python code to reverse a string.",
+    "generated_response": "iswionswer: liorelion intorst ret imev swe wens ansiswisprorswe",
+    "full_text": "Question: Write Python code to reverse a string.\nAnswer: iswionswer: liorelion intorst ret imev swe wens ansiswisprorswe",
+    "generated_token_count": 64,
+    "latency_ms": 516.2670999998227,
+    "tokens_per_sec": 123.96683809605916,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Reduced-Width (R=384)",
+    "prompt_id": 14,
+    "category": "programming",
+    "prompt": "Write Python code to find the largest number in a list.",
+    "generated_response": "Triotioron): potheswionswesweretofo tothtionion ntuponimonswefi",
+    "full_text": "Question: Write Python code to find the largest number in a list.\nAnswer: Triotioron): potheswionswesweretofo tothtionion ntuponimonswefi",
+    "generated_token_count": 64,
+    "latency_ms": 562.0162999985041,
+    "tokens_per_sec": 113.87570075844837,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Reduced-Width (R=384)",
+    "prompt_id": 15,
+    "category": "programming",
+    "prompt": "Write a Python function to check whether a number is prime.",
+    "generated_response": "iorefiod_lode Tonswer toton tucio lion m n Whalatutonctutur mo",
+    "full_text": "Question: Write a Python function to check whether a number is prime.\nAnswer:\n iorefiod_lode Tonswer toton tucio lion m n Whalatutonctutur mo",
+    "generated_token_count": 64,
+    "latency_ms": 558.363800002553,
+    "tokens_per_sec": 114.62061114941078,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Reduced-Width (R=384)",
+    "prompt_id": 16,
+    "category": "programming",
+    "prompt": "Write Python code to reverse a singly linked list.",
+    "generated_response": "Answelyoiswer t rot r MLAnswer l  = liswinswecontione nswect",
+    "full_text": "Question: Write Python code to reverse a singly linked list.\nAnswer:   Answelyoiswer t rot r MLAnswer l  = liswinswecontione nswect ",
+    "generated_token_count": 64,
+    "latency_ms": 515.1054000016302,
+    "tokens_per_sec": 124.24641636410229,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Reduced-Width (R=384)",
+    "prompt_id": 17,
+    "category": "reasoning",
+    "prompt": "If a model processes 100 tokens per second, how many tokens can it process in 30 seconds?",
+    "generated_response": "g 3=A 74 lo ior 30.3.36 3.3.3.3.300 wea 3.3.30.3.30 lore 3.30 l",
+    "full_text": "Question: If a model processes 100 tokens per second, how many tokens can it process in 30 seconds?\nAnswer: g 3=A 74 lo ior 30.3.36 3.3.3.3.300 wea 3.3.30.3.30 lore 3.30 l",
+    "generated_token_count": 64,
+    "latency_ms": 642.8913999989163,
+    "tokens_per_sec": 99.5502506334785,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Reduced-Width (R=384)",
+    "prompt_id": 18,
+    "category": "reasoning",
+    "prompt": "A Transformer has 4 layers and each layer contains an attention block and an MLP block. How many MLP blocks are there?",
+    "generated_response": "tineans meanchanenctine ctindiswean ctindin Tran MSNondsweane me",
+    "full_text": "Question: A Transformer has 4 layers and each layer contains an attention block and an MLP block. How many MLP blocks are there?\nAnswer:tineans meanchanenctine ctindiswean ctindin Tran MSNondsweane me",
+    "generated_token_count": 64,
+    "latency_ms": 915.4951000018627,
+    "tokens_per_sec": 69.90752872393286,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Reduced-Width (R=384)",
+    "prompt_id": 19,
+    "category": "reasoning",
+    "prompt": "If an architecture reduces its MLP parameters from 3.15 million to 0.79 million, approximately what percentage reduction is achieved?",
+    "generated_response": "monswenswe ctitre tititre ctititaitrenswenswenswenswenswe ctiti",
+    "full_text": "Question: If an architecture reduces its MLP parameters from 3.15 million to 0.79 million, approximately what percentage reduction is achieved?\nAnswer: monswenswe ctitre tititre ctititaitrenswenswenswenswenswe ctiti",
+    "generated_token_count": 64,
+    "latency_ms": 786.1827999986417,
+    "tokens_per_sec": 81.406003794678,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Reduced-Width (R=384)",
+    "prompt_id": 20,
+    "category": "reasoning",
+    "prompt": "Explain why fewer parameters do not necessarily mean faster inference.",
+    "generated_response": "f 30 onsfa llifererkl f kes inen melatins MLP MLP Trans Trens m",
+    "full_text": "Question: Explain why fewer parameters do not necessarily mean faster inference.\nAnswer: f 30 onsfa llifererkl f kes inen melatins MLP MLP Trans Trens m",
+    "generated_token_count": 64,
+    "latency_ms": 572.1903999983624,
+    "tokens_per_sec": 111.85088040656251,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=32)",
+    "prompt_id": 1,
+    "category": "general_explanation",
+    "prompt": "Explain what a Transformer model is in simple terms.",
+    "generated_response": "A Transformer is a deep neural network architecture relytinswep",
+    "full_text": "Question: Explain what a Transformer model is in simple terms.\nAnswer: A Transformer is a deep neural network architecture relytinswep",
+    "generated_token_count": 64,
+    "latency_ms": 654.5939999996335,
+    "tokens_per_sec": 97.77052646378645,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=32)",
+    "prompt_id": 2,
+    "category": "general_explanation",
+    "prompt": "What is the purpose of attention in a Transformer?",
+    "generated_response": "cer:  cl    rs ron l rereeeaf =  mpulern afenterer r thachen ch",
+    "full_text": "Question: What is the purpose of attention in a Transformer?\nAnswer: cer:  cl    rs ron l rereeeaf =  mpulern afenterer r thachen ch",
+    "generated_token_count": 64,
+    "latency_ms": 578.1244999998307,
+    "tokens_per_sec": 110.70279844569593,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=32)",
+    "prompt_id": 3,
+    "category": "general_explanation",
+    "prompt": "Explain the difference between training and inference in a language model.",
+    "generated_response": "f fontinel f fouliovetins: b pratior: for: fod fong for: fons f",
+    "full_text": "Question: Explain the difference between training and inference in a language model.\nAnswer: f fontinel f fouliovetins: b pratior: for: fod fong for: fons f",
+    "generated_token_count": 64,
+    "latency_ms": 678.2820999978867,
+    "tokens_per_sec": 94.35602089484509,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=32)",
+    "prompt_id": 4,
+    "category": "general_explanation",
+    "prompt": "What is an embedding in a neural network?",
+    "generated_response": "l tans d detsecef detef lesesere l lactinsesesesceptpr rectre r",
+    "full_text": "Question: What is an embedding in a neural network?\nAnswer: l tans d detsecef detef lesesere l lactinsesesesceptpr rectre r",
+    "generated_token_count": 64,
+    "latency_ms": 515.2859000008903,
+    "tokens_per_sec": 124.20289396602823,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=32)",
+    "prompt_id": 5,
+    "category": "machine_learning",
+    "prompt": "What is overfitting and how can it be reduced?",
+    "generated_response": "Thhlah arewemee y porser chalaceroras man r ase  mans: cmurswer",
+    "full_text": "Question: What is overfitting and how can it be reduced?\nAnswer: Thhlah arewemee y porser chalaceroras man r ase  mans: cmurswer",
+    "generated_token_count": 64,
+    "latency_ms": 543.7114000014844,
+    "tokens_per_sec": 117.70950544686991,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=32)",
+    "prompt_id": 6,
+    "category": "machine_learning",
+    "prompt": "Explain the difference between supervised and unsupervised learning.",
+    "generated_response": "pst ting ermaincupe we Trantandt t thatincontinconcoprmatincopr",
+    "full_text": "Question: Explain the difference between supervised and unsupervised learning.\nAnswer: pst ting ermaincupe we Trantandt t thatincontinconcoprmatincopr",
+    "generated_token_count": 64,
+    "latency_ms": 602.2787999972934,
+    "tokens_per_sec": 106.2630794912383,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=32)",
+    "prompt_id": 7,
+    "category": "machine_learning",
+    "prompt": "What is gradient descent and why is it used?",
+    "generated_response": "ctatr ceccs ctince t e ndentio an ntowerrstrurne Tre linte prac",
+    "full_text": "Question: What is gradient descent and why is it used?\nAnswer: ctatr ceccs ctince t e ndentio an ntowerrstrurne Tre linte prac",
+    "generated_token_count": 64,
+    "latency_ms": 688.5733999988588,
+    "tokens_per_sec": 92.94579198108157,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=32)",
+    "prompt_id": 8,
+    "category": "machine_learning",
+    "prompt": "Explain the purpose of a loss function.",
+    "generated_response": "by bhedailf in indat tithermopnthe l baconcnyurers tinanerencoc",
+    "full_text": "Question: Explain the purpose of a loss function.\nAnswer: by bhedailf in indat tithermopnthe l baconcnyurers tinanerencoc",
+    "generated_token_count": 64,
+    "latency_ms": 520.1342000000295,
+    "tokens_per_sec": 123.04516795856986,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=32)",
+    "prompt_id": 9,
+    "category": "transformer_technical",
+    "prompt": "What is the role of the MLP or FFN inside a Transformer block?",
+    "generated_response": "Anders et meramermemeamoked, miveedeen\nAnghetededen: min min me",
+    "full_text": "Question: What is the role of the MLP or FFN inside a Transformer block?\nAnswer:\nAnders et meramermemeamoked, miveedeen\nAnghetededen: min min me",
+    "generated_token_count": 64,
+    "latency_ms": 572.0135000010487,
+    "tokens_per_sec": 111.88547123430246,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=32)",
+    "prompt_id": 10,
+    "category": "transformer_technical",
+    "prompt": "What is GQA and why can it reduce attention memory?",
+    "generated_response": "Anencant    Antreprrpresf actarerrs acor mene nenteraceres atin",
+    "full_text": "Question: What is GQA and why can it reduce attention memory?\nAnswer: Anencant    Antreprrpresf actarerrs acor mene nenteraceres atin",
+    "generated_token_count": 64,
+    "latency_ms": 549.359500000719,
+    "tokens_per_sec": 116.49930509969563,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=32)",
+    "prompt_id": 11,
+    "category": "transformer_technical",
+    "prompt": "What is the purpose of RMSNorm?",
+    "generated_response": "in lans iorantiorerematcl acoreroncms e as din forg pat?\n``tora",
+    "full_text": "Question: What is the purpose of RMSNorm?\nAnswer: in lans iorantiorerematcl acoreroncms e as din forg pat?\n``tora",
+    "generated_token_count": 64,
+    "latency_ms": 533.2411000017601,
+    "tokens_per_sec": 120.02075608911008,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=32)",
+    "prompt_id": 12,
+    "category": "transformer_technical",
+    "prompt": "What is the purpose of the SwiGLU activation?",
+    "generated_response": "bereswer tisf   aront remprerng is araik  andepionedelcr: chach",
+    "full_text": "Question: What is the purpose of the SwiGLU activation?\nAnswer: bereswer tisf   aront remprerng is araik  andepionedelcr: chach",
+    "generated_token_count": 64,
+    "latency_ms": 620.818399998825,
+    "tokens_per_sec": 103.08972801083397,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=32)",
+    "prompt_id": 13,
+    "category": "programming",
+    "prompt": "Write Python code to reverse a string.",
+    "generated_response": "plof prmatites titint tituronce t iswin trareriltipatine pating",
+    "full_text": "Question: Write Python code to reverse a string.\nAnswer: plof prmatites titint tituronce t iswin trareriltipatine pating",
+    "generated_token_count": 64,
+    "latency_ms": 511.8426000008185,
+    "tokens_per_sec": 125.03843955133405,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=32)",
+    "prompt_id": 14,
+    "category": "programming",
+    "prompt": "Write Python code to find the largest number in a list.",
+    "generated_response": "dion: rsen t rn apturss tindan dsf ationer: theran titititionco",
+    "full_text": "Question: Write Python code to find the largest number in a list.\nAnswer: dion: rsen t rn apturss tindan dsf ationer: theran titititionco",
+    "generated_token_count": 64,
+    "latency_ms": 575.519499998336,
+    "tokens_per_sec": 111.2038775405265,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=32)",
+    "prompt_id": 15,
+    "category": "programming",
+    "prompt": "Write a Python function to check whether a number is prime.",
+    "generated_response": "mesctones e ions rens rel besemevons asemonsinsinstionstionswes",
+    "full_text": "Question: Write a Python function to check whether a number is prime.\nAnswer: mesctones e ions rens rel besemevons asemonsinsinstionstionswes",
+    "generated_token_count": 64,
+    "latency_ms": 618.017199998576,
+    "tokens_per_sec": 103.55698838179175,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=32)",
+    "prompt_id": 16,
+    "category": "programming",
+    "prompt": "Write Python code to reverse a singly linked list.",
+    "generated_response": "py tinclecsition ocsing tin trererveess ting catin ts tatin tin",
+    "full_text": "Question: Write Python code to reverse a singly linked list.\nAnswer: py tinclecsition ocsing tin trererveess ting catin ts tatin tin",
+    "generated_token_count": 64,
+    "latency_ms": 555.943200000911,
+    "tokens_per_sec": 115.119674096014,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=32)",
+    "prompt_id": 17,
+    "category": "reasoning",
+    "prompt": "If a model processes 100 tokens per second, how many tokens can it process in 30 seconds?",
+    "generated_response": "f bact Tren ctin tiong-tinghan tin fon\nAn fen fonghon\nAng-ng.",
+    "full_text": "Question: If a model processes 100 tokens per second, how many tokens can it process in 30 seconds?\nAnswer: f bact Tren ctin tiong-tinghan tin fon\nAn fen fonghon\nAng-ng.",
+    "generated_token_count": 62,
+    "latency_ms": 694.600700000592,
+    "tokens_per_sec": 89.2599158047885,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=32)",
+    "prompt_id": 18,
+    "category": "reasoning",
+    "prompt": "A Transformer has 4 layers and each layer contains an attention block and an MLP block. How many MLP blocks are there?",
+    "generated_response": "d-tin tin we wen: thatin whin: tin: wive win wen win windde Tr:",
+    "full_text": "Question: A Transformer has 4 layers and each layer contains an attention block and an MLP block. How many MLP blocks are there?\nAnswer: d-tin tin we wen: thatin whin: tin: wive win wen win windde Tr:",
+    "generated_token_count": 64,
+    "latency_ms": 792.8165999983321,
+    "tokens_per_sec": 80.7248485969323,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=32)",
+    "prompt_id": 19,
+    "category": "reasoning",
+    "prompt": "If an architecture reduces its MLP parameters from 3.15 million to 0.79 million, approximately what percentage reduction is achieved?",
+    "generated_response": "tioprarar: tilnr: tr telnununununununununun_nununsel = = = = ti",
+    "full_text": "Question: If an architecture reduces its MLP parameters from 3.15 million to 0.79 million, approximately what percentage reduction is achieved?\nAnswer: tioprarar: tilnr: tr telnununununununununun_nununsel = = = = ti",
+    "generated_token_count": 64,
+    "latency_ms": 928.817899999558,
+    "tokens_per_sec": 68.90478747236725,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=32)",
+    "prompt_id": 20,
+    "category": "reasoning",
+    "prompt": "Explain why fewer parameters do not necessarily mean faster inference.",
+    "generated_response": "wercracov Nons ferem, mizes, tr: thechesctiswiswis, tistiswiswi",
+    "full_text": "Question: Explain why fewer parameters do not necessarily mean faster inference.\nAnswer: wercracov Nons ferem, mizes, tr: thechesctiswiswis, tistiswiswi",
+    "generated_token_count": 64,
+    "latency_ms": 614.4108000007691,
+    "tokens_per_sec": 104.16483564403472,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=64)",
+    "prompt_id": 1,
+    "category": "general_explanation",
+    "prompt": "Explain what a Transformer model is in simple terms.",
+    "generated_response": "A Transformer is a deepaceurar:  anerk arche pen cernelyin rkea",
+    "full_text": "Question: Explain what a Transformer model is in simple terms.\nAnswer: A Transformer is a deepaceurar:  anerk arche pen cernelyin rkea",
+    "generated_token_count": 64,
+    "latency_ms": 640.3000999998767,
+    "tokens_per_sec": 99.95313135202123,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=64)",
+    "prompt_id": 2,
+    "category": "general_explanation",
+    "prompt": "What is the purpose of attention in a Transformer?",
+    "generated_response": "Ancter:\nAnder:hers Trswerer:\nAndeswisergruswer:r:\n    cerurerer",
+    "full_text": "Question: What is the purpose of attention in a Transformer?\nAnswer:\nAncter:\nAnder:hers Trswerer:\nAndeswisergruswer:r:\n    cerurerer",
+    "generated_token_count": 64,
+    "latency_ms": 863.0191999982344,
+    "tokens_per_sec": 74.15825742941864,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=64)",
+    "prompt_id": 3,
+    "category": "general_explanation",
+    "prompt": "Explain the difference between training and inference in a language model.",
+    "generated_response": "An leratis rfod ted ateran we atraterereraterateraterateratinsw",
+    "full_text": "Question: Explain the difference between training and inference in a language model.\nAnswer:\nAn leratis rfod ted ateran we atraterereraterateraterateratinsw",
+    "generated_token_count": 64,
+    "latency_ms": 719.7753000000375,
+    "tokens_per_sec": 88.91663828975051,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=64)",
+    "prompt_id": 4,
+    "category": "general_explanation",
+    "prompt": "What is an embedding in a neural network?",
+    "generated_response": "Thopracutieerererons rode mce Mmeror nd   mighorer:1hatons: der",
+    "full_text": "Question: What is an embedding in a neural network?\nAnswer: Thopracutieerererons rode mce Mmeror nd   mighorer:1hatons: der",
+    "generated_token_count": 64,
+    "latency_ms": 585.7522000005702,
+    "tokens_per_sec": 109.2612200175052,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=64)",
+    "prompt_id": 5,
+    "category": "machine_learning",
+    "prompt": "What is overfitting and how can it be reduced?",
+    "generated_response": "lpan: %.",
+    "full_text": "Question: What is overfitting and how can it be reduced?\nAnswer: lpan: %.",
+    "generated_token_count": 9,
+    "latency_ms": 75.64220000131172,
+    "tokens_per_sec": 118.9812036117925,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=64)",
+    "prompt_id": 6,
+    "category": "machine_learning",
+    "prompt": "Explain the difference between supervised and unsupervised learning.",
+    "generated_response": "celimerol thermarghormapn leang\nAn   wermernerermererererereler",
+    "full_text": "Question: Explain the difference between supervised and unsupervised learning.\nAnswer: celimerol thermarghormapn leang\nAn   wermernerermererererereler",
+    "generated_token_count": 64,
+    "latency_ms": 673.2545000013488,
+    "tokens_per_sec": 95.06063457410501,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=64)",
+    "prompt_id": 7,
+    "category": "machine_learning",
+    "prompt": "What is gradient descent and why is it used?",
+    "generated_response": "An atonf rncanditimode ptitiosweee marctomgrembercher: n t arer",
+    "full_text": "Question: What is gradient descent and why is it used?\nAnswer:\nAn atonf rncanditimode ptitiosweee marctomgrembercher: n t arer",
+    "generated_token_count": 64,
+    "latency_ms": 590.9435999965353,
+    "tokens_per_sec": 108.3013675084648,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=64)",
+    "prompt_id": 8,
+    "category": "machine_learning",
+    "prompt": "Explain the purpose of a loss function.",
+    "generated_response": "atan corfherermemeadin Mxtindendin MLd theragabereeruserercen a",
+    "full_text": "Question: Explain the purpose of a loss function.\nAnswer: atan corfherermemeadin Mxtindendin MLd theragabereeruserercen a",
+    "generated_token_count": 64,
+    "latency_ms": 522.4574000021676,
+    "tokens_per_sec": 122.49802567584358,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=64)",
+    "prompt_id": 9,
+    "category": "transformer_technical",
+    "prompt": "What is the role of the MLP or FFN inside a Transformer block?",
+    "generated_response": "paerg intionay cerodswer: iAdin Trateror wer wermonserverg inse",
+    "full_text": "Question: What is the role of the MLP or FFN inside a Transformer block?\nAnswer: paerg intionay cerodswer: iAdin Trateror wer wermonserverg inse",
+    "generated_token_count": 64,
+    "latency_ms": 617.0811999982106,
+    "tokens_per_sec": 103.71406550740095,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=64)",
+    "prompt_id": 10,
+    "category": "transformer_technical",
+    "prompt": "What is GQA and why can it reduce attention memory?",
+    "generated_response": "rerun hoseteroseseredioduee ndherar: re inserercin mererctererer",
+    "full_text": "Question: What is GQA and why can it reduce attention memory?\nAnswer:rerun hoseteroseseredioduee ndherar: re inserercin mererctererer",
+    "generated_token_count": 64,
+    "latency_ms": 645.1032000004489,
+    "tokens_per_sec": 99.20893277223779,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=64)",
+    "prompt_id": 11,
+    "category": "transformer_technical",
+    "prompt": "What is the purpose of RMSNorm?",
+    "generated_response": "imer inswel-leerorodeswer: pyised lserodrer ainser: Supeseca be",
+    "full_text": "Question: What is the purpose of RMSNorm?\nAnswer: imer inswel-leerorodeswer: pyised lserodrer ainser: Supeseca be",
+    "generated_token_count": 64,
+    "latency_ms": 572.0026000017242,
+    "tokens_per_sec": 111.88760330775959,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=64)",
+    "prompt_id": 12,
+    "category": "transformer_technical",
+    "prompt": "What is the purpose of the SwiGLU activation?",
+    "generated_response": "An Tr: ceer:\nAne an lseratratuee theramiger: ton risealor.\nAn w",
+    "full_text": "Question: What is the purpose of the SwiGLU activation?\nAnswer:\nAn Tr: ceer:\nAne an lseratratuee theramiger: ton risealor.\nAn w",
+    "generated_token_count": 64,
+    "latency_ms": 580.5088999986765,
+    "tokens_per_sec": 110.24809438777926,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=64)",
+    "prompt_id": 13,
+    "category": "programming",
+    "prompt": "Write Python code to reverse a string.",
+    "generated_response": "isereresererer and-at s an d remectod me\nAns alaturochad, inoro",
+    "full_text": "Question: Write Python code to reverse a string.\nAnswer: isereresererer and-at s an d remectod me\nAns alaturochad, inoro",
+    "generated_token_count": 64,
+    "latency_ms": 660.2296000019123,
+    "tokens_per_sec": 96.93597499993128,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=64)",
+    "prompt_id": 14,
+    "category": "programming",
+    "prompt": "Write Python code to find the largest number in a list.",
+    "generated_response": "pans ergererser lig aiserearos tor.\n lorereerrere araiterererer",
+    "full_text": "Question: Write Python code to find the largest number in a list.\nAnswer: pans ergererser lig aiserearos tor.\n lorereerrere araiterererer",
+    "generated_token_count": 64,
+    "latency_ms": 595.1191999993171,
+    "tokens_per_sec": 107.54148076565744,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=64)",
+    "prompt_id": 15,
+    "category": "programming",
+    "prompt": "Write a Python function to check whether a number is prime.",
+    "generated_response": "Anererers larniste ttern han her:\n ra din ce horn Trn hoswern s",
+    "full_text": "Question: Write a Python function to check whether a number is prime.\nAnswer: Anererers larniste ttern han her:\n ra din ce horn Trn hoswern s",
+    "generated_token_count": 64,
+    "latency_ms": 584.0582999990147,
+    "tokens_per_sec": 109.578102049244,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=64)",
+    "prompt_id": 16,
+    "category": "programming",
+    "prompt": "Write Python code to reverse a singly linked list.",
+    "generated_response": "Andtes:\nAndereses.\nAt\n``` is ch):\n ckerer:\nAn)):\n```````d\n her:",
+    "full_text": "Question: Write Python code to reverse a singly linked list.\nAnswer:\nAndtes:\nAndereses.\nAt\n``` is ch):\n ckerer:\nAn)):\n```````d\n her:",
+    "generated_token_count": 64,
+    "latency_ms": 567.1830999999656,
+    "tokens_per_sec": 112.83834091672315,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=64)",
+    "prompt_id": 17,
+    "category": "reasoning",
+    "prompt": "If a model processes 100 tokens per second, how many tokens can it process in 30 seconds?",
+    "generated_response": ": mat 2 mens whonAns cathathathathathans cer: merererer: ctind",
+    "full_text": "Question: If a model processes 100 tokens per second, how many tokens can it process in 30 seconds?\nAnswer: : mat 2 mens whonAns cathathathathathans cer: merererer: ctind ",
+    "generated_token_count": 64,
+    "latency_ms": 708.2632999990892,
+    "tokens_per_sec": 90.36187530835255,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=64)",
+    "prompt_id": 18,
+    "category": "reasoning",
+    "prompt": "A Transformer has 4 layers and each layer contains an attention block and an MLP block. How many MLP blocks are there?",
+    "generated_response": "Tr, Trins Tre Tr, Trereredins modindins man mins mans mindins T",
+    "full_text": "Question: A Transformer has 4 layers and each layer contains an attention block and an MLP block. How many MLP blocks are there?\nAnswer: Tr, Trins Tre Tr, Trereredins modindins man mins mans mindins T",
+    "generated_token_count": 64,
+    "latency_ms": 802.8037000003678,
+    "tokens_per_sec": 79.72060916008569,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=64)",
+    "prompt_id": 19,
+    "category": "reasoning",
+    "prompt": "If an architecture reduces its MLP parameters from 3.15 million to 0.79 million, approximately what percentage reduction is achieved?",
+    "generated_response": "An = pain ran = plan plan = rererackereran ransweratinsweranswe",
+    "full_text": "Question: If an architecture reduces its MLP parameters from 3.15 million to 0.79 million, approximately what percentage reduction is achieved?\nAnswer:\nAn = pain ran = plan plan = rererackereran ransweratinsweranswe",
+    "generated_token_count": 64,
+    "latency_ms": 837.6403000002028,
+    "tokens_per_sec": 76.40511088110792,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=64)",
+    "prompt_id": 20,
+    "category": "reasoning",
+    "prompt": "Explain why fewer parameters do not necessarily mean faster inference.",
+    "generated_response": "ptues f thexparcan ag bt derens ngerin ns MLP MLP blan\n tin tin",
+    "full_text": "Question: Explain why fewer parameters do not necessarily mean faster inference.\nAnswer: ptues f thexparcan ag bt derens ngerin ns MLP MLP blan\n tin tin",
+    "generated_token_count": 64,
+    "latency_ms": 664.4151999971655,
+    "tokens_per_sec": 96.32530983679037,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=128)",
+    "prompt_id": 1,
+    "category": "general_explanation",
+    "prompt": "Explain what a Transformer model is in simple terms.",
+    "generated_response": "A Transformer is a deep neural network arutaisenece rely, a Tre",
+    "full_text": "Question: Explain what a Transformer model is in simple terms.\nAnswer: A Transformer is a deep neural network arutaisenece rely, a Tre",
+    "generated_token_count": 64,
+    "latency_ms": 844.0523999997822,
+    "tokens_per_sec": 75.82467628788984,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=128)",
+    "prompt_id": 2,
+    "category": "general_explanation",
+    "prompt": "What is the purpose of attention in a Transformer?",
+    "generated_response": "Anutiz rfoistofefsfewersfe  itimemerfoorere l lsforerersfersfil",
+    "full_text": "Question: What is the purpose of attention in a Transformer?\nAnswer:\nAnutiz rfoistofefsfewersfe  itimemerfoorere l lsforerersfersfil",
+    "generated_token_count": 64,
+    "latency_ms": 769.7192000014184,
+    "tokens_per_sec": 83.14720485065472,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=128)",
+    "prompt_id": 3,
+    "category": "general_explanation",
+    "prompt": "Explain the difference between training and inference in a language model.",
+    "generated_response": "Aner:\nAr: d P?\nAt n n iearn prng nscrmansweschanswe ng nswerour",
+    "full_text": "Question: Explain the difference between training and inference in a language model.\nAnswer:\nAner:\nAr: d P?\nAt n n iearn prng nscrmansweschanswe ng nswerour",
+    "generated_token_count": 64,
+    "latency_ms": 871.5922999981558,
+    "tokens_per_sec": 73.4288267578034,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=128)",
+    "prompt_id": 4,
+    "category": "general_explanation",
+    "prompt": "What is an embedding in a neural network?",
+    "generated_response": "Thors tthpeansionspleroferets pre\nAf therswo  0\nAplivte coretre",
+    "full_text": "Question: What is an embedding in a neural network?\nAnswer: Thors tthpeansionspleroferets pre\nAf therswo  0\nAplivte coretre",
+    "generated_token_count": 64,
+    "latency_ms": 602.0577999988745,
+    "tokens_per_sec": 106.3020859460996,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=128)",
+    "prompt_id": 5,
+    "category": "machine_learning",
+    "prompt": "What is overfitting and how can it be reduced?",
+    "generated_response": "l pupes ctaretha whefetrathe ochetedels    ceurrondeathe red ct",
+    "full_text": "Question: What is overfitting and how can it be reduced?\nAnswer: l pupes ctaretha whefetrathe ochetedels    ceurrondeathe red ct",
+    "generated_token_count": 64,
+    "latency_ms": 772.6674000005005,
+    "tokens_per_sec": 82.8299472709196,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=128)",
+    "prompt_id": 6,
+    "category": "machine_learning",
+    "prompt": "Explain the difference between supervised and unsupervised learning.",
+    "generated_response": "at n lsce panutcren mes ain eantencuuren wen mcheningen cton c",
+    "full_text": "Question: Explain the difference between supervised and unsupervised learning.\nAnswer:\n at n lsce panutcren mes ain eantencuuren wen mcheningen cton c",
+    "generated_token_count": 64,
+    "latency_ms": 867.2951999978977,
+    "tokens_per_sec": 73.79263715532512,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=128)",
+    "prompt_id": 7,
+    "category": "machine_learning",
+    "prompt": "What is gradient descent and why is it used?",
+    "generated_response": "Explatig d wensfis werenrepprs s atheds he d ceuer\nAnondetreret",
+    "full_text": "Question: What is gradient descent and why is it used?\nAnswer: Explatig d wensfis werenrepprs s atheds he d ceuer\nAnondetreret",
+    "generated_token_count": 64,
+    "latency_ms": 572.0465000013064,
+    "tokens_per_sec": 111.87901682792193,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=128)",
+    "prompt_id": 8,
+    "category": "machine_learning",
+    "prompt": "Explain the purpose of a loss function.",
+    "generated_response": "Answat resiemans Trerarereroositwhest, wecwhtwisionchlalelctthe",
+    "full_text": "Question: Explain the purpose of a loss function.\nAnswer:\nAnswat resiemans Trerarereroositwhest, wecwhtwisionchlalelctthe",
+    "generated_token_count": 64,
+    "latency_ms": 570.3353999997489,
+    "tokens_per_sec": 112.21467227885236,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=128)",
+    "prompt_id": 9,
+    "category": "transformer_technical",
+    "prompt": "What is the role of the MLP or FFN inside a Transformer block?",
+    "generated_response": "rokers lilere rfs Anplile on linger plig utatatokererokerspuero",
+    "full_text": "Question: What is the role of the MLP or FFN inside a Transformer block?\nAnswer: rokers lilere rfs Anplile on linger plig utatatokererokerspuero",
+    "generated_token_count": 64,
+    "latency_ms": 705.5279999985942,
+    "tokens_per_sec": 90.71220419335239,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=128)",
+    "prompt_id": 10,
+    "category": "transformer_technical",
+    "prompt": "What is GQA and why can it reduce attention memory?",
+    "generated_response": "bedelan dis?\nAnsetotietabens.\nAnsputhocswedtitthom:\nArsizerswha",
+    "full_text": "Question: What is GQA and why can it reduce attention memory?\nAnswer: bedelan dis?\nAnsetotietabens.\nAnsputhocswedtitthom:\nArsizerswha",
+    "generated_token_count": 64,
+    "latency_ms": 671.8906999994942,
+    "tokens_per_sec": 95.25358812087767,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=128)",
+    "prompt_id": 11,
+    "category": "transformer_technical",
+    "prompt": "What is the purpose of RMSNorm?",
+    "generated_response": "totimlithonswe mlatemif be therf s pre(ren f pr:\nAnuth  welctim",
+    "full_text": "Question: What is the purpose of RMSNorm?\nAnswer: totimlithonswe mlatemif be therf s pre(ren f pr:\nAnuth  welctim",
+    "generated_token_count": 64,
+    "latency_ms": 544.9613999990106,
+    "tokens_per_sec": 117.43951039489438,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=128)",
+    "prompt_id": 12,
+    "category": "transformer_technical",
+    "prompt": "What is the purpose of the SwiGLU activation?",
+    "generated_response": "mppaieienistth linswharot rn acoreghatos iecbe min lfgr:   th",
+    "full_text": "Question: What is the purpose of the SwiGLU activation?\nAnswer:\n mppaieienistth linswharot rn acoreghatos iecbe min lfgr:   th ",
+    "generated_token_count": 64,
+    "latency_ms": 581.5746000007493,
+    "tokens_per_sec": 110.04607147546942,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=128)",
+    "prompt_id": 13,
+    "category": "programming",
+    "prompt": "Write Python code to reverse a string.",
+    "generated_response": "is lions twhplionncande the prees planen teplis nthaplingeleen",
+    "full_text": "Question: Write Python code to reverse a string.\nAnswer: is lions twhplionncande the prees planen teplis nthaplingeleen ",
+    "generated_token_count": 64,
+    "latency_ms": 598.1947000000218,
+    "tokens_per_sec": 106.98857746482486,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=128)",
+    "prompt_id": 14,
+    "category": "programming",
+    "prompt": "Write Python code to find the largest number in a list.",
+    "generated_response": "can ratratot hesswese lere.1Qupenepuemionswententhetionswhation",
+    "full_text": "Question: Write Python code to find the largest number in a list.\nAnswer: can ratratot hesswese lere.1Qupenepuemionswententhetionswhation",
+    "generated_token_count": 64,
+    "latency_ms": 688.6357000003045,
+    "tokens_per_sec": 92.93738329275072,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=128)",
+    "prompt_id": 15,
+    "category": "programming",
+    "prompt": "Write a Python function to check whether a number is prime.",
+    "generated_response": "iowed dedectiveg nsad cutcpron ivedioreg in ers ch ischonscensc",
+    "full_text": "Question: Write a Python function to check whether a number is prime.\nAnswer: iowed dedectiveg nsad cutcpron ivedioreg in ers ch ischonscensc",
+    "generated_token_count": 64,
+    "latency_ms": 635.8537000014621,
+    "tokens_per_sec": 100.65208396184977,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=128)",
+    "prompt_id": 16,
+    "category": "programming",
+    "prompt": "Write Python code to reverse a singly linked list.",
+    "generated_response": "xpannthendis?\nAntweraxd: omerar bls nlstuto intthon rand che ch",
+    "full_text": "Question: Write Python code to reverse a singly linked list.\nAnswer: xpannthendis?\nAntweraxd: omerar bls nlstuto intthon rand che ch",
+    "generated_token_count": 64,
+    "latency_ms": 607.9731000027095,
+    "tokens_per_sec": 105.26781530254344,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=128)",
+    "prompt_id": 17,
+    "category": "reasoning",
+    "prompt": "If a model processes 100 tokens per second, how many tokens can it process in 30 seconds?",
+    "generated_response": "fouranelecrore rathe ons ons ore ns ore ondere ond ond onde Tre",
+    "full_text": "Question: If a model processes 100 tokens per second, how many tokens can it process in 30 seconds?\nAnswer: fouranelecrore rathe ons ons ore ns ore ondere ond ond onde Tre",
+    "generated_token_count": 64,
+    "latency_ms": 820.8277000012458,
+    "tokens_per_sec": 77.97007825138316,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=128)",
+    "prompt_id": 18,
+    "category": "reasoning",
+    "prompt": "A Transformer has 4 layers and each layer contains an attention block and an MLP block. How many MLP blocks are there?",
+    "generated_response": "Angreswere_ngeswerede thondedederedeses Tres mesere Tres Thons",
+    "full_text": "Question: A Transformer has 4 layers and each layer contains an attention block and an MLP block. How many MLP blocks are there?\nAnswer:\nAngreswere_ngeswerede thondedederedeses Tres mesere Tres Thons ",
+    "generated_token_count": 64,
+    "latency_ms": 996.5873999972246,
+    "tokens_per_sec": 64.21915428609496,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=128)",
+    "prompt_id": 19,
+    "category": "reasoning",
+    "prompt": "If an architecture reduces its MLP parameters from 3.15 million to 0.79 million, approximately what percentage reduction is achieved?",
+    "generated_response": "(ngererond indererongerond dererongereranderermis d duching der",
+    "full_text": "Question: If an architecture reduces its MLP parameters from 3.15 million to 0.79 million, approximately what percentage reduction is achieved?\nAnswer: (ngererond indererongerond dererongereranderermis d duching der",
+    "generated_token_count": 64,
+    "latency_ms": 891.7403999985254,
+    "tokens_per_sec": 71.76976617870608,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  },
+  {
+    "model_name": "Factorized Low-Rank (r=128)",
+    "prompt_id": 20,
+    "category": "reasoning",
+    "prompt": "Explain why fewer parameters do not necessarily mean faster inference.",
+    "generated_response": "Tr Ancesweplsns fioncrmaleansdetoreturangermscthermseranderande",
+    "full_text": "Question: Explain why fewer parameters do not necessarily mean faster inference.\nAnswer: Tr Ancesweplsns fioncrmaleansdetoreturangermscthermseranderande",
+    "generated_token_count": 64,
+    "latency_ms": 677.6269000001776,
+    "tokens_per_sec": 94.44725408625784,
+    "generation_config": {
+      "max_new_tokens": 64,
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": null,
+      "seed": 42,
+      "device": "cpu"
+    }
+  }
+]

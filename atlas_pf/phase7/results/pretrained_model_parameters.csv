@@ -1,0 +1,4 @@
+model,variant,hidden_size,intermediate_size,layers,heads,kv_heads,total_parameters,mlp_parameters,mlp_percentage,mlp_reduction_pct,total_reduction_pct,memory_fp32_mb,memory_fp16_mb
+TinyLlama-1.1B,Dense SwiGLU,2048,5632,22,32,4,1100048384,761266176,69.2,0.0,0.0,4196.4,2098.2
+TinyLlama-1.1B,Reduced-Width (R=2112),2048,2112,22,32,4,624257024,285474816,45.73,62.5,43.25,2381.4,1190.7
+TinyLlama-1.1B,Factorized (r=176),2048,5632,22,32,4,427993088,89210880,20.84,88.28,61.09,1632.7,816.3

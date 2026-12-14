@@ -1,0 +1,13 @@
+scale,mlp_type,mlp_label,seed,max_steps,best_step,best_val_loss,perplexity,total_tokens_trained,training_time_sec,train_throughput,early_stopped
+Small,dense_swiglu,Dense SwiGLU,42,800,300,1.1349,3.11,714000,155.63,4587.9,True
+Small,lowrank_gated,Reduced-Width,42,800,300,1.1203,3.07,714000,118.5,6025.4,True
+Small,factorized_gated,Factorized,42,800,700,1.1256,3.08,816000,135.76,6010.8,False
+Medium,dense_swiglu,Dense SwiGLU,42,600,600,1.0788,2.94,612000,717.67,852.8,False
+Medium,lowrank_gated,Reduced-Width,42,600,500,1.0714,2.92,612000,423.95,1443.6,False
+Medium,factorized_gated,Factorized,42,600,600,1.0776,2.94,612000,381.08,1606.0,False
+Large,dense_swiglu,Dense SwiGLU,42,400,400,1.1282,3.09,408000,1048.49,389.1,False
+Large,lowrank_gated,Reduced-Width,42,400,400,1.1031,3.01,408000,761.23,536.0,False
+Large,factorized_gated,Factorized,42,400,400,1.1157,3.05,408000,832.15,490.3,False
+XL,dense_swiglu,Dense SwiGLU,42,200,200,1.427,4.17,204000,1745.53,116.9,False
+XL,lowrank_gated,Reduced-Width,42,200,200,1.3175,3.73,204000,544.17,374.9,False
+XL,factorized_gated,Factorized,42,200,200,1.4398,4.22,204000,677.23,301.2,False

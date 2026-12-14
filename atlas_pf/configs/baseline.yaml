@@ -1,0 +1,13 @@
+# ATLAS-PF Phase 1 Baseline Transformer Configuration
+vocab_size: 10000
+hidden_size: 256
+num_layers: 4
+num_attention_heads: 8
+num_kv_heads: 4
+head_dim: 32
+ffn_hidden_size: 1024
+max_sequence_length: 256
+norm_eps: 1.0e-5
+dropout: 0.0
+tie_word_embeddings: false
+initializer_range: 0.02

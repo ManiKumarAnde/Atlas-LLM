@@ -1,0 +1,13 @@
+scale,mlp_type,mlp_label,seed,quality_score,quality_retention,reasoning_score,programming_score,prog_accuracy,reason_accuracy
+Small,dense_swiglu,Dense SwiGLU,42,2.384,100.0,1.0,1.0,0.0,0.0
+Small,lowrank_gated,Reduced-Width,42,2.446,102.6,1.0,1.0,0.0,0.0
+Small,factorized_gated,Factorized,42,2.188,91.78,1.583,1.0,0.0,0.0
+Medium,dense_swiglu,Dense SwiGLU,42,2.342,100.0,1.333,1.0,0.0,8.3
+Medium,lowrank_gated,Reduced-Width,42,2.374,101.37,1.0,1.0,0.0,0.0
+Medium,factorized_gated,Factorized,42,2.345,100.13,1.0,1.0,0.0,0.0
+Large,dense_swiglu,Dense SwiGLU,42,2.293,100.0,1.25,0.714,0.0,0.0
+Large,lowrank_gated,Reduced-Width,42,2.386,104.06,1.667,0.714,0.0,8.3
+Large,factorized_gated,Factorized,42,2.115,92.24,0.917,1.0,0.0,0.0
+XL,dense_swiglu,Dense SwiGLU,42,2.191,100.0,2.0,0.286,0.0,0.0
+XL,lowrank_gated,Reduced-Width,42,2.214,101.05,0.917,1.0,0.0,0.0
+XL,factorized_gated,Factorized,42,1.472,67.18,3.083,0.143,0.0,0.0

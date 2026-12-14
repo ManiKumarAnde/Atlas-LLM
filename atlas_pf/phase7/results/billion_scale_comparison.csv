@@ -1,0 +1,7 @@
+name,compression_type,init_method,total_parameters,mlp_parameters,mlp_reduction_pct,total_reduction_pct,weight_memory_mb,runtime_rss_mb,perplexity,eval_loss,overall_quality,programming_accuracy,reasoning_accuracy,tokens_per_sec,latency_ms,first_token_latency_ms
+Dense Baseline,dense,pretrained,1100048384,761266176,0.0,0.0,4196.35,4005.71,28.23,3.3404,2.632,0.0,42.9,2.94,343.24,317.24
+Reduced-Width (Random),reduced,random,624257024,285474816,62.5,43.25,2381.35,2669.3,246495.17,12.4151,0.975,0.0,2.9,6.95,143.89,199.04
+Reduced-Width (SVD),reduced,svd,624257024,285474816,62.5,43.25,2381.35,3641.41,18808.74,9.8421,0.945,0.0,2.9,6.96,143.61,236.45
+Factorized (Random),factorized,random,427993088,89210880,88.28,61.09,1632.66,1467.38,245480.35,12.411,0.975,0.0,2.9,8.88,112.67,147.86
+Factorized (SVD),factorized,svd,427993088,89210880,88.28,61.09,1632.66,4281.06,214804.41,12.2775,0.9,0.0,0.0,9.9,101.06,137.74
+Reduced-Width (Recovered),reduced,svd_distilled,624257024,285474816,62.5,43.25,2381.35,3696.9,129643.46,11.7725,0.918,0.0,0.0,7.31,136.74,182.51

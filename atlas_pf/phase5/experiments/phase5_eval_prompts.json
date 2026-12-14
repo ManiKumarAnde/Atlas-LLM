@@ -1,0 +1,409 @@
+[
+  {
+    "id": "p5_01",
+    "category": "General Knowledge",
+    "prompt": "What is the difference between a character and a byte in text encoding?",
+    "reference_answer": "A character is a textual symbol, while a byte is an 8-bit numeric value; under UTF-8, a character can occupy from 1 to 4 bytes."
+  },
+  {
+    "id": "p5_02",
+    "category": "General Knowledge",
+    "prompt": "Explain what tokenization achieves in natural language processing.",
+    "reference_answer": "Tokenization converts raw text strings into discrete numeric token IDs from a fixed vocabulary."
+  },
+  {
+    "id": "p5_03",
+    "category": "General Knowledge",
+    "prompt": "What is the primary function of an embedding layer in neural networks?",
+    "reference_answer": "An embedding layer maps discrete token IDs into continuous, dense semantic vector spaces."
+  },
+  {
+    "id": "p5_04",
+    "category": "General Knowledge",
+    "prompt": "Why is cross-entropy loss used for training language models?",
+    "reference_answer": "Cross-entropy loss minimizes the negative log-likelihood of predicting the correct next token in the sequence."
+  },
+  {
+    "id": "p5_05",
+    "category": "General Knowledge",
+    "prompt": "What is autoregressive decoding in generative language models?",
+    "reference_answer": "Autoregressive decoding generates text token-by-token, appending each newly predicted token to the input context for subsequent predictions."
+  },
+  {
+    "id": "p5_06",
+    "category": "General Knowledge",
+    "prompt": "What causes repetition loops in greedy language model generation?",
+    "reference_answer": "Greedy generation deterministically chooses the argmax token, causing the model to get trapped in cyclic high-probability state loops."
+  },
+
+  {
+    "id": "p5_07",
+    "category": "Machine Learning",
+    "prompt": "What is overfitting and what are two common methods to prevent it?",
+    "reference_answer": "Overfitting occurs when a model memorizes training noise rather than general patterns; it is prevented using weight decay, dropout, early stopping, and data augmentation."
+  },
+  {
+    "id": "p5_08",
+    "category": "Machine Learning",
+    "prompt": "Explain the difference between Adam and AdamW optimizers.",
+    "reference_answer": "AdamW decouples L2 weight decay from gradient momentum updates, avoiding disproportionate scaling of decay for parameters with large gradients."
+  },
+  {
+    "id": "p5_09",
+    "category": "Machine Learning",
+    "prompt": "What is the purpose of learning rate warmup during early training steps?",
+    "reference_answer": "Warmup prevents large destructive gradient updates during initial steps when randomly initialized weights produce high loss volatility."
+  },
+  {
+    "id": "p5_10",
+    "category": "Machine Learning",
+    "prompt": "How does RMSNorm differ from standard LayerNorm?",
+    "reference_answer": "RMSNorm normalizes by root-mean-square without mean-centering, saving ~20% computational operations while preserving training stability."
+  },
+  {
+    "id": "p5_11",
+    "category": "Machine Learning",
+    "prompt": "What is gradient clipping and why is it necessary?",
+    "reference_answer": "Gradient clipping scales down gradient norms that exceed a threshold, preventing numerical overflow and gradient explosion."
+  },
+  {
+    "id": "p5_12",
+    "category": "Machine Learning",
+    "prompt": "Explain the role of nonlinear activation functions in deep neural networks.",
+    "reference_answer": "Nonlinear activation functions enable neural networks to approximate complex nonlinear mappings; without them, multi-layer networks collapse to a single linear transformation."
+  },
+
+  {
+    "id": "p5_13",
+    "category": "Transformers",
+    "prompt": "What is the mathematical equation for Scaled Dot-Product Attention?",
+    "reference_answer": "Attention(Q, K, V) = softmax((Q * K^T) / sqrt(d_k)) * V."
+  },
+  {
+    "id": "p5_14",
+    "category": "Transformers",
+    "prompt": "What is Grouped-Query Attention (GQA) and what problem does it solve?",
+    "reference_answer": "GQA shares Key-Value heads across groups of Query heads, reducing KV cache memory bandwidth bottlenecks during autoregressive inference."
+  },
+  {
+    "id": "p5_15",
+    "category": "Transformers",
+    "prompt": "How does SwiGLU compute its feed-forward output?",
+    "reference_answer": "SwiGLU computes: (SiLU(W_gate * x) * (W_up * x)) * W_down."
+  },
+  {
+    "id": "p5_16",
+    "category": "Transformers",
+    "prompt": "Why are causal attention masks necessary during decoder-only pretraining?",
+    "reference_answer": "Causal masks set future token attention weights to zero, ensuring next-token predictions depend strictly on preceding tokens."
+  },
+  {
+    "id": "p5_17",
+    "category": "Transformers",
+    "prompt": "What is Rotary Position Embedding (RoPE)?",
+    "reference_answer": "RoPE encodes relative token positions by rotating Query and Key vectors in 2D subspaces proportional to their sequence indices."
+  },
+  {
+    "id": "p5_18",
+    "category": "Transformers",
+    "prompt": "What is the parameter count formula for a standard dense SwiGLU MLP per layer?",
+    "reference_answer": "3 * hidden_size * ffn_hidden_size."
+  },
+
+  {
+    "id": "p5_19",
+    "category": "LLM Concepts",
+    "prompt": "Explain what the KV Cache is and why it accelerates generation.",
+    "reference_answer": "The KV cache stores precomputed Key and Value representations of prior tokens, reducing token generation step complexity from O(T^2) to O(T)."
+  },
+  {
+    "id": "p5_20",
+    "category": "LLM Concepts",
+    "prompt": "What is temperature in text sampling and how does T=0 behave?",
+    "reference_answer": "Temperature scales output logits before softmax; T=0 reduces to deterministic greedy argmax decoding."
+  },
+  {
+    "id": "p5_21",
+    "category": "LLM Concepts",
+    "prompt": "What is in-context learning?",
+    "reference_answer": "In-context learning is the ability of an LLM to execute tasks demonstrated in the input prompt without updating model weights."
+  },
+  {
+    "id": "p5_22",
+    "category": "LLM Concepts",
+    "prompt": "What is the difference between pre-training and fine-tuning?",
+    "reference_answer": "Pre-training acquires general language representations on vast raw corpora, whereas fine-tuning adapts weights to targeted tasks or aligned dialogue."
+  },
+  {
+    "id": "p5_23",
+    "category": "LLM Concepts",
+    "prompt": "What is hallucination in language models?",
+    "reference_answer": "Hallucination is the generation of plausible-sounding but factually ungrounded or contradictory statements."
+  },
+  {
+    "id": "p5_24",
+    "category": "LLM Concepts",
+    "prompt": "Why is parameter efficiency important for on-device deployment?",
+    "reference_answer": "On-device hardware has limited memory and battery bandwidth; parameter-efficient models reduce RAM footprint and memory-bound latency."
+  },
+
+  {
+    "id": "p5_25",
+    "category": "Programming",
+    "prompt": "Write a Python function to reverse a string.",
+    "reference_answer": "def reverse_string(s: str) -> str:\n    return s[::-1]",
+    "eval_type": "code_exec",
+    "test_function": "reverse_string"
+  },
+  {
+    "id": "p5_26",
+    "category": "Programming",
+    "prompt": "Write a Python function to check if a string is a palindrome.",
+    "reference_answer": "def is_palindrome(s: str) -> bool:\n    cleaned = s.lower().replace(' ', '')\n    return cleaned == cleaned[::-1]",
+    "eval_type": "code_exec",
+    "test_function": "is_palindrome"
+  },
+  {
+    "id": "p5_27",
+    "category": "Programming",
+    "prompt": "Write a Python function to find the largest number in a list.",
+    "reference_answer": "def find_largest(numbers: list) -> int:\n    if not numbers: return None\n    m = numbers[0]\n    for x in numbers:\n        if x > m: m = x\n    return m",
+    "eval_type": "code_exec",
+    "test_function": "find_largest"
+  },
+  {
+    "id": "p5_28",
+    "category": "Programming",
+    "prompt": "Write a Python function to check if a number is prime.",
+    "reference_answer": "def is_prime(n: int) -> bool:\n    if n < 2: return False\n    for i in range(2, int(n**0.5) + 1):\n        if n % i == 0: return False\n    return True",
+    "eval_type": "code_exec",
+    "test_function": "is_prime"
+  },
+  {
+    "id": "p5_29",
+    "category": "Programming",
+    "prompt": "Write a Python function to count word frequencies in a list of words.",
+    "reference_answer": "def count_frequencies(words: list) -> dict:\n    d = {}\n    for w in words:\n        d[w] = d.get(w, 0) + 1\n    return d",
+    "eval_type": "code_exec",
+    "test_function": "count_frequencies"
+  },
+  {
+    "id": "p5_30",
+    "category": "Programming",
+    "prompt": "Write a Python function implementing binary search on a sorted list.",
+    "reference_answer": "def binary_search(arr: list, target: int) -> int:\n    l, r = 0, len(arr) - 1\n    while l <= r:\n        m = (l + r) // 2\n        if arr[m] == target: return m\n        elif arr[m] < target: l = m + 1\n        else: r = m - 1\n    return -1",
+    "eval_type": "code_exec",
+    "test_function": "binary_search"
+  },
+
+  {
+    "id": "p5_31",
+    "category": "Algorithmic Reasoning",
+    "prompt": "What is the time complexity of binary search on a sorted array of size N?",
+    "reference_answer": "O(log N)."
+  },
+  {
+    "id": "p5_32",
+    "category": "Algorithmic Reasoning",
+    "prompt": "What is the time complexity of quicksort in the average and worst cases?",
+    "reference_answer": "Average case O(N log N), worst case O(N^2)."
+  },
+  {
+    "id": "p5_33",
+    "category": "Algorithmic Reasoning",
+    "prompt": "What data structure is used to implement Breadth-First Search (BFS)?",
+    "reference_answer": "A Queue (First-In, First-Out)."
+  },
+  {
+    "id": "p5_34",
+    "category": "Algorithmic Reasoning",
+    "prompt": "What is the space complexity of merge sort on an array of size N?",
+    "reference_answer": "O(N) auxiliary space."
+  },
+  {
+    "id": "p5_35",
+    "category": "Algorithmic Reasoning",
+    "prompt": "Write a Python function to compute the n-th Fibonacci number using dynamic programming.",
+    "reference_answer": "def fibonacci(n: int) -> int:\n    if n <= 0: return 0\n    if n == 1: return 1\n    a, b = 0, 1\n    for _ in range(2, n + 1): a, b = b, a + b\n    return b",
+    "eval_type": "code_exec",
+    "test_function": "fibonacci"
+  },
+  {
+    "id": "p5_36",
+    "category": "Algorithmic Reasoning",
+    "prompt": "Why can no comparison-based sort beat Omega(N log N) in the worst case?",
+    "reference_answer": "A decision tree sorting N items requires N! leaf nodes, requiring a minimum tree depth of log2(N!) = Omega(N log N)."
+  },
+
+  {
+    "id": "p5_37",
+    "category": "Mathematical Reasoning",
+    "prompt": "Calculate: 45 multiplied by 8.",
+    "reference_answer": "360",
+    "eval_type": "exact_reasoning",
+    "expected_value": "360"
+  },
+  {
+    "id": "p5_38",
+    "category": "Mathematical Reasoning",
+    "prompt": "Calculate: 25 percent of 400.",
+    "reference_answer": "100",
+    "eval_type": "exact_reasoning",
+    "expected_value": "100"
+  },
+  {
+    "id": "p5_39",
+    "category": "Mathematical Reasoning",
+    "prompt": "Solve for x: 5x + 15 = 45.",
+    "reference_answer": "6",
+    "eval_type": "exact_reasoning",
+    "expected_value": "6"
+  },
+  {
+    "id": "p5_40",
+    "category": "Mathematical Reasoning",
+    "prompt": "If a Transformer generates 150 tokens per second, how many tokens will it generate in 20 seconds?",
+    "reference_answer": "3000",
+    "eval_type": "exact_reasoning",
+    "expected_value": "3000"
+  },
+  {
+    "id": "p5_41",
+    "category": "Mathematical Reasoning",
+    "prompt": "A model has 4 layers, each with an MLP having 200,000 parameters. What is the total MLP parameter count?",
+    "reference_answer": "800000",
+    "eval_type": "exact_reasoning",
+    "expected_value": "800000"
+  },
+  {
+    "id": "p5_42",
+    "category": "Mathematical Reasoning",
+    "prompt": "If an MLP with 3,000,000 parameters is compressed to 750,000 parameters, what is the percentage reduction?",
+    "reference_answer": "75%",
+    "eval_type": "exact_reasoning",
+    "expected_value": "75"
+  },
+
+  {
+    "id": "p5_43",
+    "category": "Logical Reasoning",
+    "prompt": "All squares are rectangles. All rectangles are polygons. Are all squares polygons?",
+    "reference_answer": "Yes, by transitive deduction all squares are polygons.",
+    "eval_type": "exact_reasoning",
+    "expected_value": "yes"
+  },
+  {
+    "id": "p5_44",
+    "category": "Logical Reasoning",
+    "prompt": "If statement P implies Q, and Q is false, what can be deduced about P?",
+    "reference_answer": "P is false by Modus Tollens.",
+    "eval_type": "exact_reasoning",
+    "expected_value": "false"
+  },
+  {
+    "id": "p5_45",
+    "category": "Logical Reasoning",
+    "prompt": "If 10 items are placed into 9 boxes, does at least one box contain more than one item?",
+    "reference_answer": "Yes, by the Pigeonhole Principle.",
+    "eval_type": "exact_reasoning",
+    "expected_value": "yes"
+  },
+  {
+    "id": "p5_46",
+    "category": "Logical Reasoning",
+    "prompt": "If a set has 3 elements, how many subsets does its power set contain?",
+    "reference_answer": "8 subsets (2^3 = 8).",
+    "eval_type": "exact_reasoning",
+    "expected_value": "8"
+  },
+  {
+    "id": "p5_47",
+    "category": "Logical Reasoning",
+    "prompt": "If all cats are mammals, and all mammals breathe air, do all cats breathe air?",
+    "reference_answer": "Yes, all cats breathe air.",
+    "eval_type": "exact_reasoning",
+    "expected_value": "yes"
+  },
+  {
+    "id": "p5_48",
+    "category": "Logical Reasoning",
+    "prompt": "Is the statement 'A AND NOT A' always true or always false?",
+    "reference_answer": "Always false (contradiction).",
+    "eval_type": "exact_reasoning",
+    "expected_value": "false"
+  },
+
+  {
+    "id": "p5_49",
+    "category": "Code Debugging",
+    "prompt": "Identify the bug in: def add(a, b): return a - b",
+    "reference_answer": "The function subtracts b instead of adding b. It should be: return a + b."
+  },
+  {
+    "id": "p5_50",
+    "category": "Code Debugging",
+    "prompt": "Why does this fail with IndexError: arr = [1, 2, 3]; print(arr[3])?",
+    "reference_answer": "Python uses 0-based indexing; for a list of length 3, valid indices are 0, 1, 2. Index 3 is out of range."
+  },
+  {
+    "id": "p5_51",
+    "category": "Code Debugging",
+    "prompt": "Explain the bug: for i in range(len(arr)): arr.pop(i)",
+    "reference_answer": "Modifying a list's length during iteration shifts element indices, causing index out of bounds errors or skipped elements."
+  },
+  {
+    "id": "p5_52",
+    "category": "Code Debugging",
+    "prompt": "Why is mutable default argument `def append_to(item, target=[])` dangerous?",
+    "reference_answer": "The default list is instantiated once at function definition and persists across calls, accumulating items between calls."
+  },
+  {
+    "id": "p5_53",
+    "category": "Code Debugging",
+    "prompt": "What error occurs when dividing by zero in Python?",
+    "reference_answer": "ZeroDivisionError."
+  },
+  {
+    "id": "p5_54",
+    "category": "Code Debugging",
+    "prompt": "How do you fix UnboundLocalError when modifying a global variable inside a function?",
+    "reference_answer": "Declare the variable using the `global` keyword inside the function."
+  },
+
+  {
+    "id": "p5_55",
+    "category": "Applied Technical Questions",
+    "prompt": "Provide a JSON object describing an ATLAS model with hidden_size 256 and num_layers 4.",
+    "reference_answer": "{\"model\": \"ATLAS\", \"hidden_size\": 256, \"num_layers\": 4}"
+  },
+  {
+    "id": "p5_56",
+    "category": "Applied Technical Questions",
+    "prompt": "Format a Markdown table with columns Model, Params, and ValLoss for Dense and Reduced.",
+    "reference_answer": "| Model | Params | ValLoss |\n| :--- | :---: | :---: |\n| Dense | 5.0M | 4.60 |\n| Reduced | 3.0M | 4.60 |"
+  },
+  {
+    "id": "p5_57",
+    "category": "Applied Technical Questions",
+    "prompt": "List 3 key advantages of LowRankGatedMLP over standard dense SwiGLU.",
+    "reference_answer": "1) Slashes MLP parameters by 50-75%, 2) Reduces memory footprint, 3) Accelerates CPU inference throughput."
+  },
+  {
+    "id": "p5_58",
+    "category": "Applied Technical Questions",
+    "prompt": "List 3 key advantages of Factorized Low-Rank MLP.",
+    "reference_answer": "1) Preserves full intermediate expansion width (R=1024), 2) Slashes MLP parameters by up to 84.4%, 3) Retains high response quality."
+  },
+  {
+    "id": "p5_59",
+    "category": "Applied Technical Questions",
+    "prompt": "Explain why single-matrix ops can be faster than factorized two-matrix ops on CPU.",
+    "reference_answer": "Single large matrix multiplications maximize BLAS cache locality, whereas factorized chains add kernel dispatch overhead and intermediate memory allocations."
+  },
+  {
+    "id": "p5_60",
+    "category": "Applied Technical Questions",
+    "prompt": "Summarize the primary trade-off between parameter compression and latency on edge devices.",
+    "reference_answer": "Parameter compression reduces memory footprint and cache bandwidth pressure, but factorized decompositions may introduce sequential kernel overhead if not hardware-fused."
+  }
+]

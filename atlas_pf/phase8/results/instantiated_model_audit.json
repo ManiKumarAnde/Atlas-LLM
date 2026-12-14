@@ -1,0 +1,788 @@
+{
+    "model_id": "Qwen/Qwen2.5-7B-Instruct",
+    "instantiated_parameter_counts": {
+        "total_instantiated_parameters": 7615616512,
+        "trainable_parameters": 7615616512,
+        "theoretical_unbiased_parameters": 7615487488,
+        "qkv_attention_bias_parameters": 129024,
+        "expected_total_with_qkv_biases": 7615616512,
+        "exact_match_with_architecture": true,
+        "component_sum": 7615616512,
+        "component_sum_matches_total": true,
+        "discrepancy": 0
+    },
+    "component_breakdown": {
+        "embedding_parameters": 544997376,
+        "lm_head_parameters": 544997376,
+        "attention_parameters_total": 822212608,
+        "attention_parameters_per_layer": 29364736,
+        "normalization_parameters_total": 204288,
+        "dense_mlp_parameters_total": 5703204864,
+        "dense_mlp_parameters_per_layer": 203685888,
+        "mlp_percentage_of_model": 74.8883
+    },
+    "layer_count": 28,
+    "first_layer_mlp_details": {
+        "layer_index": 0,
+        "module_path": "model.layers.0.mlp",
+        "module_class": "Qwen2MLP",
+        "input_dimension": 3584,
+        "intermediate_dimension": 18944,
+        "output_dimension": 3584,
+        "gate_proj_shape": [
+            18944,
+            3584
+        ],
+        "gate_proj_params": 67895296,
+        "up_proj_shape": [
+            18944,
+            3584
+        ],
+        "up_proj_params": 67895296,
+        "down_proj_shape": [
+            3584,
+            18944
+        ],
+        "down_proj_params": 67895296,
+        "has_bias": false,
+        "activation_fn": "silu",
+        "layer_mlp_total_params": 203685888
+    },
+    "layer_mlp_catalog": [
+        {
+            "layer_index": 0,
+            "module_path": "model.layers.0.mlp",
+            "module_class": "Qwen2MLP",
+            "input_dimension": 3584,
+            "intermediate_dimension": 18944,
+            "output_dimension": 3584,
+            "gate_proj_shape": [
+                18944,
+                3584
+            ],
+            "gate_proj_params": 67895296,
+            "up_proj_shape": [
+                18944,
+                3584
+            ],
+            "up_proj_params": 67895296,
+            "down_proj_shape": [
+                3584,
+                18944
+            ],
+            "down_proj_params": 67895296,
+            "has_bias": false,
+            "activation_fn": "silu",
+            "layer_mlp_total_params": 203685888
+        },
+        {
+            "layer_index": 1,
+            "module_path": "model.layers.1.mlp",
+            "module_class": "Qwen2MLP",
+            "input_dimension": 3584,
+            "intermediate_dimension": 18944,
+            "output_dimension": 3584,
+            "gate_proj_shape": [
+                18944,
+                3584
+            ],
+            "gate_proj_params": 67895296,
+            "up_proj_shape": [
+                18944,
+                3584
+            ],
+            "up_proj_params": 67895296,
+            "down_proj_shape": [
+                3584,
+                18944
+            ],
+            "down_proj_params": 67895296,
+            "has_bias": false,
+            "activation_fn": "silu",
+            "layer_mlp_total_params": 203685888
+        },
+        {
+            "layer_index": 2,
+            "module_path": "model.layers.2.mlp",
+            "module_class": "Qwen2MLP",
+            "input_dimension": 3584,
+            "intermediate_dimension": 18944,
+            "output_dimension": 3584,
+            "gate_proj_shape": [
+                18944,
+                3584
+            ],
+            "gate_proj_params": 67895296,
+            "up_proj_shape": [
+                18944,
+                3584
+            ],
+            "up_proj_params": 67895296,
+            "down_proj_shape": [
+                3584,
+                18944
+            ],
+            "down_proj_params": 67895296,
+            "has_bias": false,
+            "activation_fn": "silu",
+            "layer_mlp_total_params": 203685888
+        },
+        {
+            "layer_index": 3,
+            "module_path": "model.layers.3.mlp",
+            "module_class": "Qwen2MLP",
+            "input_dimension": 3584,
+            "intermediate_dimension": 18944,
+            "output_dimension": 3584,
+            "gate_proj_shape": [
+                18944,
+                3584
+            ],
+            "gate_proj_params": 67895296,
+            "up_proj_shape": [
+                18944,
+                3584
+            ],
+            "up_proj_params": 67895296,
+            "down_proj_shape": [
+                3584,
+                18944
+            ],
+            "down_proj_params": 67895296,
+            "has_bias": false,
+            "activation_fn": "silu",
+            "layer_mlp_total_params": 203685888
+        },
+        {
+            "layer_index": 4,
+            "module_path": "model.layers.4.mlp",
+            "module_class": "Qwen2MLP",
+            "input_dimension": 3584,
+            "intermediate_dimension": 18944,
+            "output_dimension": 3584,
+            "gate_proj_shape": [
+                18944,
+                3584
+            ],
+            "gate_proj_params": 67895296,
+            "up_proj_shape": [
+                18944,
+                3584
+            ],
+            "up_proj_params": 67895296,
+            "down_proj_shape": [
+                3584,
+                18944
+            ],
+            "down_proj_params": 67895296,
+            "has_bias": false,
+            "activation_fn": "silu",
+            "layer_mlp_total_params": 203685888
+        },
+        {
+            "layer_index": 5,
+            "module_path": "model.layers.5.mlp",
+            "module_class": "Qwen2MLP",
+            "input_dimension": 3584,
+            "intermediate_dimension": 18944,
+            "output_dimension": 3584,
+            "gate_proj_shape": [
+                18944,
+                3584
+            ],
+            "gate_proj_params": 67895296,
+            "up_proj_shape": [
+                18944,
+                3584
+            ],
+            "up_proj_params": 67895296,
+            "down_proj_shape": [
+                3584,
+                18944
+            ],
+            "down_proj_params": 67895296,
+            "has_bias": false,
+            "activation_fn": "silu",
+            "layer_mlp_total_params": 203685888
+        },
+        {
+            "layer_index": 6,
+            "module_path": "model.layers.6.mlp",
+            "module_class": "Qwen2MLP",
+            "input_dimension": 3584,
+            "intermediate_dimension": 18944,
+            "output_dimension": 3584,
+            "gate_proj_shape": [
+                18944,
+                3584
+            ],
+            "gate_proj_params": 67895296,
+            "up_proj_shape": [
+                18944,
+                3584
+            ],
+            "up_proj_params": 67895296,
+            "down_proj_shape": [
+                3584,
+                18944
+            ],
+            "down_proj_params": 67895296,
+            "has_bias": false,
+            "activation_fn": "silu",
+            "layer_mlp_total_params": 203685888
+        },
+        {
+            "layer_index": 7,
+            "module_path": "model.layers.7.mlp",
+            "module_class": "Qwen2MLP",
+            "input_dimension": 3584,
+            "intermediate_dimension": 18944,
+            "output_dimension": 3584,
+            "gate_proj_shape": [
+                18944,
+                3584
+            ],
+            "gate_proj_params": 67895296,
+            "up_proj_shape": [
+                18944,
+                3584
+            ],
+            "up_proj_params": 67895296,
+            "down_proj_shape": [
+                3584,
+                18944
+            ],
+            "down_proj_params": 67895296,
+            "has_bias": false,
+            "activation_fn": "silu",
+            "layer_mlp_total_params": 203685888
+        },
+        {
+            "layer_index": 8,
+            "module_path": "model.layers.8.mlp",
+            "module_class": "Qwen2MLP",
+            "input_dimension": 3584,
+            "intermediate_dimension": 18944,
+            "output_dimension": 3584,
+            "gate_proj_shape": [
+                18944,
+                3584
+            ],
+            "gate_proj_params": 67895296,
+            "up_proj_shape": [
+                18944,
+                3584
+            ],
+            "up_proj_params": 67895296,
+            "down_proj_shape": [
+                3584,
+                18944
+            ],
+            "down_proj_params": 67895296,
+            "has_bias": false,
+            "activation_fn": "silu",
+            "layer_mlp_total_params": 203685888
+        },
+        {
+            "layer_index": 9,
+            "module_path": "model.layers.9.mlp",
+            "module_class": "Qwen2MLP",
+            "input_dimension": 3584,
+            "intermediate_dimension": 18944,
+            "output_dimension": 3584,
+            "gate_proj_shape": [
+                18944,
+                3584
+            ],
+            "gate_proj_params": 67895296,
+            "up_proj_shape": [
+                18944,
+                3584
+            ],
+            "up_proj_params": 67895296,
+            "down_proj_shape": [
+                3584,
+                18944
+            ],
+            "down_proj_params": 67895296,
+            "has_bias": false,
+            "activation_fn": "silu",
+            "layer_mlp_total_params": 203685888
+        },
+        {
+            "layer_index": 10,
+            "module_path": "model.layers.10.mlp",
+            "module_class": "Qwen2MLP",
+            "input_dimension": 3584,
+            "intermediate_dimension": 18944,
+            "output_dimension": 3584,
+            "gate_proj_shape": [
+                18944,
+                3584
+            ],
+            "gate_proj_params": 67895296,
+            "up_proj_shape": [
+                18944,
+                3584
+            ],
+            "up_proj_params": 67895296,
+            "down_proj_shape": [
+                3584,
+                18944
+            ],
+            "down_proj_params": 67895296,
+            "has_bias": false,
+            "activation_fn": "silu",
+            "layer_mlp_total_params": 203685888
+        },
+        {
+            "layer_index": 11,
+            "module_path": "model.layers.11.mlp",
+            "module_class": "Qwen2MLP",
+            "input_dimension": 3584,
+            "intermediate_dimension": 18944,
+            "output_dimension": 3584,
+            "gate_proj_shape": [
+                18944,
+                3584
+            ],
+            "gate_proj_params": 67895296,
+            "up_proj_shape": [
+                18944,
+                3584
+            ],
+            "up_proj_params": 67895296,
+            "down_proj_shape": [
+                3584,
+                18944
+            ],
+            "down_proj_params": 67895296,
+            "has_bias": false,
+            "activation_fn": "silu",
+            "layer_mlp_total_params": 203685888
+        },
+        {
+            "layer_index": 12,
+            "module_path": "model.layers.12.mlp",
+            "module_class": "Qwen2MLP",
+            "input_dimension": 3584,
+            "intermediate_dimension": 18944,
+            "output_dimension": 3584,
+            "gate_proj_shape": [
+                18944,
+                3584
+            ],
+            "gate_proj_params": 67895296,
+            "up_proj_shape": [
+                18944,
+                3584
+            ],
+            "up_proj_params": 67895296,
+            "down_proj_shape": [
+                3584,
+                18944
+            ],
+            "down_proj_params": 67895296,
+            "has_bias": false,
+            "activation_fn": "silu",
+            "layer_mlp_total_params": 203685888
+        },
+        {
+            "layer_index": 13,
+            "module_path": "model.layers.13.mlp",
+            "module_class": "Qwen2MLP",
+            "input_dimension": 3584,
+            "intermediate_dimension": 18944,
+            "output_dimension": 3584,
+            "gate_proj_shape": [
+                18944,
+                3584
+            ],
+            "gate_proj_params": 67895296,
+            "up_proj_shape": [
+                18944,
+                3584
+            ],
+            "up_proj_params": 67895296,
+            "down_proj_shape": [
+                3584,
+                18944
+            ],
+            "down_proj_params": 67895296,
+            "has_bias": false,
+            "activation_fn": "silu",
+            "layer_mlp_total_params": 203685888
+        },
+        {
+            "layer_index": 14,
+            "module_path": "model.layers.14.mlp",
+            "module_class": "Qwen2MLP",
+            "input_dimension": 3584,
+            "intermediate_dimension": 18944,
+            "output_dimension": 3584,
+            "gate_proj_shape": [
+                18944,
+                3584
+            ],
+            "gate_proj_params": 67895296,
+            "up_proj_shape": [
+                18944,
+                3584
+            ],
+            "up_proj_params": 67895296,
+            "down_proj_shape": [
+                3584,
+                18944
+            ],
+            "down_proj_params": 67895296,
+            "has_bias": false,
+            "activation_fn": "silu",
+            "layer_mlp_total_params": 203685888
+        },
+        {
+            "layer_index": 15,
+            "module_path": "model.layers.15.mlp",
+            "module_class": "Qwen2MLP",
+            "input_dimension": 3584,
+            "intermediate_dimension": 18944,
+            "output_dimension": 3584,
+            "gate_proj_shape": [
+                18944,
+                3584
+            ],
+            "gate_proj_params": 67895296,
+            "up_proj_shape": [
+                18944,
+                3584
+            ],
+            "up_proj_params": 67895296,
+            "down_proj_shape": [
+                3584,
+                18944
+            ],
+            "down_proj_params": 67895296,
+            "has_bias": false,
+            "activation_fn": "silu",
+            "layer_mlp_total_params": 203685888
+        },
+        {
+            "layer_index": 16,
+            "module_path": "model.layers.16.mlp",
+            "module_class": "Qwen2MLP",
+            "input_dimension": 3584,
+            "intermediate_dimension": 18944,
+            "output_dimension": 3584,
+            "gate_proj_shape": [
+                18944,
+                3584
+            ],
+            "gate_proj_params": 67895296,
+            "up_proj_shape": [
+                18944,
+                3584
+            ],
+            "up_proj_params": 67895296,
+            "down_proj_shape": [
+                3584,
+                18944
+            ],
+            "down_proj_params": 67895296,
+            "has_bias": false,
+            "activation_fn": "silu",
+            "layer_mlp_total_params": 203685888
+        },
+        {
+            "layer_index": 17,
+            "module_path": "model.layers.17.mlp",
+            "module_class": "Qwen2MLP",
+            "input_dimension": 3584,
+            "intermediate_dimension": 18944,
+            "output_dimension": 3584,
+            "gate_proj_shape": [
+                18944,
+                3584
+            ],
+            "gate_proj_params": 67895296,
+            "up_proj_shape": [
+                18944,
+                3584
+            ],
+            "up_proj_params": 67895296,
+            "down_proj_shape": [
+                3584,
+                18944
+            ],
+            "down_proj_params": 67895296,
+            "has_bias": false,
+            "activation_fn": "silu",
+            "layer_mlp_total_params": 203685888
+        },
+        {
+            "layer_index": 18,
+            "module_path": "model.layers.18.mlp",
+            "module_class": "Qwen2MLP",
+            "input_dimension": 3584,
+            "intermediate_dimension": 18944,
+            "output_dimension": 3584,
+            "gate_proj_shape": [
+                18944,
+                3584
+            ],
+            "gate_proj_params": 67895296,
+            "up_proj_shape": [
+                18944,
+                3584
+            ],
+            "up_proj_params": 67895296,
+            "down_proj_shape": [
+                3584,
+                18944
+            ],
+            "down_proj_params": 67895296,
+            "has_bias": false,
+            "activation_fn": "silu",
+            "layer_mlp_total_params": 203685888
+        },
+        {
+            "layer_index": 19,
+            "module_path": "model.layers.19.mlp",
+            "module_class": "Qwen2MLP",
+            "input_dimension": 3584,
+            "intermediate_dimension": 18944,
+            "output_dimension": 3584,
+            "gate_proj_shape": [
+                18944,
+                3584
+            ],
+            "gate_proj_params": 67895296,
+            "up_proj_shape": [
+                18944,
+                3584
+            ],
+            "up_proj_params": 67895296,
+            "down_proj_shape": [
+                3584,
+                18944
+            ],
+            "down_proj_params": 67895296,
+            "has_bias": false,
+            "activation_fn": "silu",
+            "layer_mlp_total_params": 203685888
+        },
+        {
+            "layer_index": 20,
+            "module_path": "model.layers.20.mlp",
+            "module_class": "Qwen2MLP",
+            "input_dimension": 3584,
+            "intermediate_dimension": 18944,
+            "output_dimension": 3584,
+            "gate_proj_shape": [
+                18944,
+                3584
+            ],
+            "gate_proj_params": 67895296,
+            "up_proj_shape": [
+                18944,
+                3584
+            ],
+            "up_proj_params": 67895296,
+            "down_proj_shape": [
+                3584,
+                18944
+            ],
+            "down_proj_params": 67895296,
+            "has_bias": false,
+            "activation_fn": "silu",
+            "layer_mlp_total_params": 203685888
+        },
+        {
+            "layer_index": 21,
+            "module_path": "model.layers.21.mlp",
+            "module_class": "Qwen2MLP",
+            "input_dimension": 3584,
+            "intermediate_dimension": 18944,
+            "output_dimension": 3584,
+            "gate_proj_shape": [
+                18944,
+                3584
+            ],
+            "gate_proj_params": 67895296,
+            "up_proj_shape": [
+                18944,
+                3584
+            ],
+            "up_proj_params": 67895296,
+            "down_proj_shape": [
+                3584,
+                18944
+            ],
+            "down_proj_params": 67895296,
+            "has_bias": false,
+            "activation_fn": "silu",
+            "layer_mlp_total_params": 203685888
+        },
+        {
+            "layer_index": 22,
+            "module_path": "model.layers.22.mlp",
+            "module_class": "Qwen2MLP",
+            "input_dimension": 3584,
+            "intermediate_dimension": 18944,
+            "output_dimension": 3584,
+            "gate_proj_shape": [
+                18944,
+                3584
+            ],
+            "gate_proj_params": 67895296,
+            "up_proj_shape": [
+                18944,
+                3584
+            ],
+            "up_proj_params": 67895296,
+            "down_proj_shape": [
+                3584,
+                18944
+            ],
+            "down_proj_params": 67895296,
+            "has_bias": false,
+            "activation_fn": "silu",
+            "layer_mlp_total_params": 203685888
+        },
+        {
+            "layer_index": 23,
+            "module_path": "model.layers.23.mlp",
+            "module_class": "Qwen2MLP",
+            "input_dimension": 3584,
+            "intermediate_dimension": 18944,
+            "output_dimension": 3584,
+            "gate_proj_shape": [
+                18944,
+                3584
+            ],
+            "gate_proj_params": 67895296,
+            "up_proj_shape": [
+                18944,
+                3584
+            ],
+            "up_proj_params": 67895296,
+            "down_proj_shape": [
+                3584,
+                18944
+            ],
+            "down_proj_params": 67895296,
+            "has_bias": false,
+            "activation_fn": "silu",
+            "layer_mlp_total_params": 203685888
+        },
+        {
+            "layer_index": 24,
+            "module_path": "model.layers.24.mlp",
+            "module_class": "Qwen2MLP",
+            "input_dimension": 3584,
+            "intermediate_dimension": 18944,
+            "output_dimension": 3584,
+            "gate_proj_shape": [
+                18944,
+                3584
+            ],
+            "gate_proj_params": 67895296,
+            "up_proj_shape": [
+                18944,
+                3584
+            ],
+            "up_proj_params": 67895296,
+            "down_proj_shape": [
+                3584,
+                18944
+            ],
+            "down_proj_params": 67895296,
+            "has_bias": false,
+            "activation_fn": "silu",
+            "layer_mlp_total_params": 203685888
+        },
+        {
+            "layer_index": 25,
+            "module_path": "model.layers.25.mlp",
+            "module_class": "Qwen2MLP",
+            "input_dimension": 3584,
+            "intermediate_dimension": 18944,
+            "output_dimension": 3584,
+            "gate_proj_shape": [
+                18944,
+                3584
+            ],
+            "gate_proj_params": 67895296,
+            "up_proj_shape": [
+                18944,
+                3584
+            ],
+            "up_proj_params": 67895296,
+            "down_proj_shape": [
+                3584,
+                18944
+            ],
+            "down_proj_params": 67895296,
+            "has_bias": false,
+            "activation_fn": "silu",
+            "layer_mlp_total_params": 203685888
+        },
+        {
+            "layer_index": 26,
+            "module_path": "model.layers.26.mlp",
+            "module_class": "Qwen2MLP",
+            "input_dimension": 3584,
+            "intermediate_dimension": 18944,
+            "output_dimension": 3584,
+            "gate_proj_shape": [
+                18944,
+                3584
+            ],
+            "gate_proj_params": 67895296,
+            "up_proj_shape": [
+                18944,
+                3584
+            ],
+            "up_proj_params": 67895296,
+            "down_proj_shape": [
+                3584,
+                18944
+            ],
+            "down_proj_params": 67895296,
+            "has_bias": false,
+            "activation_fn": "silu",
+            "layer_mlp_total_params": 203685888
+        },
+        {
+            "layer_index": 27,
+            "module_path": "model.layers.27.mlp",
+            "module_class": "Qwen2MLP",
+            "input_dimension": 3584,
+            "intermediate_dimension": 18944,
+            "output_dimension": 3584,
+            "gate_proj_shape": [
+                18944,
+                3584
+            ],
+            "gate_proj_params": 67895296,
+            "up_proj_shape": [
+                18944,
+                3584
+            ],
+            "up_proj_params": 67895296,
+            "down_proj_shape": [
+                3584,
+                18944
+            ],
+            "down_proj_params": 67895296,
+            "has_bias": false,
+            "activation_fn": "silu",
+            "layer_mlp_total_params": 203685888
+        }
+    ],
+    "loading_telemetry": {
+        "load_time_seconds": 19.02,
+        "dtype": "torch.float16",
+        "device": "cpu",
+        "ram_before_gb": 9.95,
+        "ram_after_gb": 0.03
+    }
+}

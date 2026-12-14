@@ -1,0 +1,263 @@
+{
+    "layer_0": {
+        "layer_index": 0,
+        "variants": {
+            "reduced_energy": {
+                "num_tokens_evaluated": 128,
+                "mean_relative_l2_error": 0.608801,
+                "median_relative_l2_error": 0.608621,
+                "p90_relative_l2_error": 0.645117,
+                "p95_relative_l2_error": 0.653733,
+                "max_relative_l2_error": 0.683907
+            },
+            "reduced_random": {
+                "num_tokens_evaluated": 128,
+                "mean_relative_l2_error": 1.78827,
+                "median_relative_l2_error": 1.789313,
+                "p90_relative_l2_error": 1.886261,
+                "p95_relative_l2_error": 1.936118,
+                "max_relative_l2_error": 2.057527
+            },
+            "reduced_reconstruction": {
+                "num_tokens_evaluated": 128,
+                "mean_relative_l2_error": 0.734474,
+                "median_relative_l2_error": 0.733699,
+                "p90_relative_l2_error": 0.778434,
+                "p95_relative_l2_error": 0.794591,
+                "max_relative_l2_error": 0.841905,
+                "reconstruction_training": {
+                    "num_steps": 30,
+                    "elapsed_seconds": 18.7703,
+                    "initial_train_mse": 0.768938,
+                    "final_train_mse": 0.01118,
+                    "train_relative_improvement_pct": 98.55,
+                    "initial_val_mse": 0.764331,
+                    "final_val_mse": 1.117548,
+                    "val_relative_improvement_pct": -46.21,
+                    "final_val_relative_l2_error": 0.735349,
+                    "first_step_loss": 0.768938,
+                    "last_step_loss": 0.011393
+                }
+            },
+            "factorized_50_svd": {
+                "num_tokens_evaluated": 128,
+                "mean_relative_l2_error": 0.586027,
+                "median_relative_l2_error": 0.585254,
+                "p90_relative_l2_error": 0.608447,
+                "p95_relative_l2_error": 0.612923,
+                "max_relative_l2_error": 0.635078
+            },
+            "factorized_50_reconstruction": {
+                "num_tokens_evaluated": 128,
+                "mean_relative_l2_error": 0.737276,
+                "median_relative_l2_error": 0.735993,
+                "p90_relative_l2_error": 0.781621,
+                "p95_relative_l2_error": 0.794853,
+                "max_relative_l2_error": 0.852903,
+                "reconstruction_training": {
+                    "num_steps": 30,
+                    "elapsed_seconds": 27.9696,
+                    "initial_train_mse": 0.716111,
+                    "final_train_mse": 0.051423,
+                    "train_relative_improvement_pct": 92.82,
+                    "initial_val_mse": 0.706849,
+                    "final_val_mse": 1.120415,
+                    "val_relative_improvement_pct": -58.51,
+                    "final_val_relative_l2_error": 0.736292,
+                    "first_step_loss": 0.716111,
+                    "last_step_loss": 0.051734
+                }
+            },
+            "factorized_70_svd": {
+                "num_tokens_evaluated": 128,
+                "mean_relative_l2_error": 0.773068,
+                "median_relative_l2_error": 0.773209,
+                "p90_relative_l2_error": 0.795651,
+                "p95_relative_l2_error": 0.802065,
+                "max_relative_l2_error": 0.817685
+            },
+            "factorized_84_svd": {
+                "num_tokens_evaluated": 128,
+                "mean_relative_l2_error": 0.907047,
+                "median_relative_l2_error": 0.908061,
+                "p90_relative_l2_error": 0.922427,
+                "p95_relative_l2_error": 0.926272,
+                "max_relative_l2_error": 0.932752
+            }
+        }
+    },
+    "layer_13": {
+        "layer_index": 13,
+        "variants": {
+            "reduced_energy": {
+                "num_tokens_evaluated": 128,
+                "mean_relative_l2_error": 0.657546,
+                "median_relative_l2_error": 0.659077,
+                "p90_relative_l2_error": 0.697534,
+                "p95_relative_l2_error": 0.703113,
+                "max_relative_l2_error": 0.71889
+            },
+            "reduced_random": {
+                "num_tokens_evaluated": 128,
+                "mean_relative_l2_error": 1.542625,
+                "median_relative_l2_error": 1.531696,
+                "p90_relative_l2_error": 1.663583,
+                "p95_relative_l2_error": 1.70294,
+                "max_relative_l2_error": 1.792908
+            },
+            "reduced_reconstruction": {
+                "num_tokens_evaluated": 128,
+                "mean_relative_l2_error": 0.708209,
+                "median_relative_l2_error": 0.708365,
+                "p90_relative_l2_error": 0.748379,
+                "p95_relative_l2_error": 0.760845,
+                "max_relative_l2_error": 0.779616,
+                "reconstruction_training": {
+                    "num_steps": 30,
+                    "elapsed_seconds": 18.8638,
+                    "initial_train_mse": 1.483399,
+                    "final_train_mse": 0.011936,
+                    "train_relative_improvement_pct": 99.2,
+                    "initial_val_mse": 1.433886,
+                    "final_val_mse": 1.667075,
+                    "val_relative_improvement_pct": -16.26,
+                    "final_val_relative_l2_error": 0.706013,
+                    "first_step_loss": 1.483399,
+                    "last_step_loss": 0.012208
+                }
+            },
+            "factorized_50_svd": {
+                "num_tokens_evaluated": 128,
+                "mean_relative_l2_error": 0.779268,
+                "median_relative_l2_error": 0.779547,
+                "p90_relative_l2_error": 0.804312,
+                "p95_relative_l2_error": 0.811567,
+                "max_relative_l2_error": 0.84617
+            },
+            "factorized_50_reconstruction": {
+                "num_tokens_evaluated": 128,
+                "mean_relative_l2_error": 0.815388,
+                "median_relative_l2_error": 0.816086,
+                "p90_relative_l2_error": 0.841406,
+                "p95_relative_l2_error": 0.847652,
+                "max_relative_l2_error": 0.874061,
+                "reconstruction_training": {
+                    "num_steps": 30,
+                    "elapsed_seconds": 28.4084,
+                    "initial_train_mse": 2.060235,
+                    "final_train_mse": 0.067507,
+                    "train_relative_improvement_pct": 96.72,
+                    "initial_val_mse": 2.018344,
+                    "final_val_mse": 2.213235,
+                    "val_relative_improvement_pct": -9.66,
+                    "final_val_relative_l2_error": 0.813485,
+                    "first_step_loss": 2.060235,
+                    "last_step_loss": 0.068053
+                }
+            },
+            "factorized_70_svd": {
+                "num_tokens_evaluated": 128,
+                "mean_relative_l2_error": 0.895632,
+                "median_relative_l2_error": 0.898479,
+                "p90_relative_l2_error": 0.917229,
+                "p95_relative_l2_error": 0.926587,
+                "max_relative_l2_error": 0.942585
+            },
+            "factorized_84_svd": {
+                "num_tokens_evaluated": 128,
+                "mean_relative_l2_error": 0.951685,
+                "median_relative_l2_error": 0.951907,
+                "p90_relative_l2_error": 0.966133,
+                "p95_relative_l2_error": 0.97286,
+                "max_relative_l2_error": 0.987819
+            }
+        }
+    },
+    "layer_27": {
+        "layer_index": 27,
+        "variants": {
+            "reduced_energy": {
+                "num_tokens_evaluated": 128,
+                "mean_relative_l2_error": 0.710714,
+                "median_relative_l2_error": 0.707931,
+                "p90_relative_l2_error": 0.769518,
+                "p95_relative_l2_error": 0.79513,
+                "max_relative_l2_error": 0.849086
+            },
+            "reduced_random": {
+                "num_tokens_evaluated": 128,
+                "mean_relative_l2_error": 1.496191,
+                "median_relative_l2_error": 1.495237,
+                "p90_relative_l2_error": 1.620487,
+                "p95_relative_l2_error": 1.635685,
+                "max_relative_l2_error": 1.734536
+            },
+            "reduced_reconstruction": {
+                "num_tokens_evaluated": 128,
+                "mean_relative_l2_error": 0.716385,
+                "median_relative_l2_error": 0.713456,
+                "p90_relative_l2_error": 0.760471,
+                "p95_relative_l2_error": 0.770579,
+                "max_relative_l2_error": 0.805209,
+                "reconstruction_training": {
+                    "num_steps": 30,
+                    "elapsed_seconds": 18.2712,
+                    "initial_train_mse": 2.020632,
+                    "final_train_mse": 0.009154,
+                    "train_relative_improvement_pct": 99.55,
+                    "initial_val_mse": 1.953637,
+                    "final_val_mse": 1.963121,
+                    "val_relative_improvement_pct": -0.49,
+                    "final_val_relative_l2_error": 0.720892,
+                    "first_step_loss": 2.020632,
+                    "last_step_loss": 0.009352
+                }
+            },
+            "factorized_50_svd": {
+                "num_tokens_evaluated": 128,
+                "mean_relative_l2_error": 0.834481,
+                "median_relative_l2_error": 0.841495,
+                "p90_relative_l2_error": 0.86704,
+                "p95_relative_l2_error": 0.870806,
+                "max_relative_l2_error": 0.880875
+            },
+            "factorized_50_reconstruction": {
+                "num_tokens_evaluated": 128,
+                "mean_relative_l2_error": 0.855405,
+                "median_relative_l2_error": 0.860142,
+                "p90_relative_l2_error": 0.891879,
+                "p95_relative_l2_error": 0.899661,
+                "max_relative_l2_error": 0.908518,
+                "reconstruction_training": {
+                    "num_steps": 30,
+                    "elapsed_seconds": 25.8244,
+                    "initial_train_mse": 2.645689,
+                    "final_train_mse": 0.094363,
+                    "train_relative_improvement_pct": 96.43,
+                    "initial_val_mse": 2.59542,
+                    "final_val_mse": 2.726246,
+                    "val_relative_improvement_pct": -5.04,
+                    "final_val_relative_l2_error": 0.849532,
+                    "first_step_loss": 2.645689,
+                    "last_step_loss": 0.095022
+                }
+            },
+            "factorized_70_svd": {
+                "num_tokens_evaluated": 128,
+                "mean_relative_l2_error": 0.93396,
+                "median_relative_l2_error": 0.942332,
+                "p90_relative_l2_error": 0.960009,
+                "p95_relative_l2_error": 0.963793,
+                "max_relative_l2_error": 0.971335
+            },
+            "factorized_84_svd": {
+                "num_tokens_evaluated": 128,
+                "mean_relative_l2_error": 0.972858,
+                "median_relative_l2_error": 0.980089,
+                "p90_relative_l2_error": 0.99245,
+                "p95_relative_l2_error": 0.994661,
+                "max_relative_l2_error": 1.005358
+            }
+        }
+    }
+}

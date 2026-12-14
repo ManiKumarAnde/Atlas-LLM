@@ -1,0 +1,95 @@
+{
+    "model_id": "Qwen/Qwen2.5-7B-Instruct",
+    "model_family": "Qwen2.5 (Decoder-Only Causal LM)",
+    "exact_specifications": {
+        "hidden_size": 3584,
+        "intermediate_size": 18944,
+        "num_hidden_layers": 28,
+        "num_attention_heads": 28,
+        "num_key_value_heads": 4,
+        "head_dim": 128,
+        "vocab_size": 152064,
+        "max_position_embeddings": 32768,
+        "hidden_act": "silu",
+        "rms_norm_eps": 1e-06,
+        "tie_word_embeddings": false
+    },
+    "exact_component_parameters": {
+        "attention_parameters": 822083584,
+        "normalization_parameters": 204288,
+        "embedding_parameters": 544997376,
+        "lm_head_parameters": 544997376,
+        "non_mlp_total_parameters": 1912282624,
+        "dense_mlp_parameters": 5703204864,
+        "total_model_parameters": 7615487488,
+        "mlp_percentage_of_total": 74.89,
+        "component_sum_verified": true
+    },
+    "dense_baseline": {
+        "name": "Dense SwiGLU Baseline",
+        "intermediate_size": 18944,
+        "mlp_params_per_layer": 203685888,
+        "total_mlp_params": 5703204864,
+        "total_model_params": 7615487488,
+        "mlp_percentage": 74.89,
+        "mlp_reduction_pct": 0.0,
+        "total_reduction_pct": 0.0,
+        "weight_memory_fp32_mb": 29050.8,
+        "weight_memory_fp16_mb": 14525.4
+    },
+    "reduced_width_variant": {
+        "name": "Reduced-Width (R=7104)",
+        "formula": "R = round(0.375 * I)",
+        "reduced_intermediate_size": 7104,
+        "ratio_of_original": 0.375,
+        "mlp_params_per_layer": 76382208,
+        "total_mlp_params": 2138701824,
+        "total_model_params": 4050984448,
+        "mlp_percentage": 52.79,
+        "actual_mlp_reduction_pct": 62.5,
+        "actual_total_reduction_pct": 46.806,
+        "weight_memory_fp32_mb": 15453.3,
+        "weight_memory_fp16_mb": 7726.6
+    },
+    "factorized_variants": [
+        {
+            "name": "Factorized-50% (r=1506)",
+            "target_mlp_reduction_pct": 50.0,
+            "selected_rank": 1506,
+            "mlp_params_per_layer": 101781504,
+            "total_mlp_params": 2849882112,
+            "total_model_params": 4762164736,
+            "mlp_percentage": 59.84,
+            "actual_mlp_reduction_pct": 50.0302,
+            "actual_total_reduction_pct": 37.4674,
+            "weight_memory_fp32_mb": 18166.2,
+            "weight_memory_fp16_mb": 9083.1
+        },
+        {
+            "name": "Factorized-70% (r=904)",
+            "target_mlp_reduction_pct": 70.0,
+            "selected_rank": 904,
+            "mlp_params_per_layer": 61095936,
+            "total_mlp_params": 1710686208,
+            "total_model_params": 3622968832,
+            "mlp_percentage": 47.22,
+            "actual_mlp_reduction_pct": 70.0048,
+            "actual_total_reduction_pct": 52.4263,
+            "weight_memory_fp32_mb": 13820.5,
+            "weight_memory_fp16_mb": 6910.3
+        },
+        {
+            "name": "Factorized-84% (r=482)",
+            "target_mlp_reduction_pct": 84.0,
+            "selected_rank": 482,
+            "mlp_params_per_layer": 32575488,
+            "total_mlp_params": 912113664,
+            "total_model_params": 2824396288,
+            "mlp_percentage": 32.29,
+            "actual_mlp_reduction_pct": 84.007,
+            "actual_total_reduction_pct": 62.9125,
+            "weight_memory_fp32_mb": 10774.2,
+            "weight_memory_fp16_mb": 5387.1
+        }
+    ]
+}
